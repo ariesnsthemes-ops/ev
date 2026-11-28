@@ -1,3 +1,9 @@
+/* Fonts served from our own server (assets/fonts, SIL Open Font License, see fonts/OFL.txt): Inter and Montserrat, variable
+   weight, latin + latin-ext (š č ć ž đ). No request to Google Fonts. */
+@font-face{font-family:"Inter";font-style:normal;font-display:swap;font-weight:400 800;src:url(fonts/inter-latin-ext-wght-normal.woff2) format("woff2");unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:"Inter";font-style:normal;font-display:swap;font-weight:400 800;src:url(fonts/inter-latin-wght-normal.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:"Montserrat";font-style:normal;font-display:swap;font-weight:600 800;src:url(fonts/montserrat-latin-ext-wght-normal.woff2) format("woff2");unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:"Montserrat";font-style:normal;font-display:swap;font-weight:600 800;src:url(fonts/montserrat-latin-wght-normal.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
 :root{padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}body{margin:0}img{max-width:100%}
 /* Layout: Figma homepage on a 1320px grid. Split hero (copy + rentable carousel), search with category rail,
    leaderboard ad, brand bento with "brand of the month" ad tile, model grid, partner-offer ad pair,
@@ -447,10 +453,15 @@ a.img{cursor:pointer;text-decoration:none}
 .price-more{margin:40px 0 0;border-top:1px solid var(--line);max-width:110ch}
 .price-more summary{list-style:none;cursor:pointer;display:inline-flex;align-items:center;gap:10px;padding:14px 0 4px;font-size:13px;font-weight:600;color:var(--muted)}
 .price-more summary::-webkit-details-marker{display:none}
-.price-more summary .pm{display:inline-grid;place-items:center;width:20px;height:20px;border-radius:50%;border:1px solid var(--line);font-size:13px;line-height:1;transition:transform .2s}
+.price-more summary .pm{position:relative;display:inline-block;flex:none;width:20px;height:20px;border-radius:50%;border:1px solid var(--line);font-size:0;line-height:0;transition:transform .2s}
+/* the + is drawn with two bars, so it is exactly centered in the circle (also as × when open) */
+.price-more summary .pm::before,.price-more summary .pm::after{content:"";position:absolute;left:50%;top:50%;width:8px;height:1.5px;border-radius:1px;background:currentColor;transform:translate(-50%,-50%)}
+.price-more summary .pm::after{transform:translate(-50%,-50%) rotate(90deg)}
 .price-more[open] summary .pm{transform:rotate(45deg)}
 .price-more summary:focus-visible{outline:2px solid currentColor;outline-offset:4px;border-radius:4px}
 @media (prefers-reduced-motion:reduce){.price-more summary .pm{transition:none}}
+/* phones: the price line stays as small as possible (one short row, small type) */
+@media (max-width:640px){.price-more{margin-top:24px}.price-more summary{gap:6px;padding:8px 0 0;font-size:11px;font-weight:500}.price-more summary .pm{width:14px;height:14px}.price-more summary .pm::before,.price-more summary .pm::after{width:6px;height:1px}.price-foot{font-size:11px;line-height:1.5}}
 :root[data-evtheme="dark"] .price-foot{color:var(--muted)}
 @media (prefers-color-scheme:dark){:root.sam:not([data-evtheme="light"]) .price-foot{color:var(--muted)}}
 .empty{grid-column:1/-1;text-align:center;color:var(--muted);padding:48px 16px;border:1.5px dashed var(--line);border-radius:var(--r-lg)}
