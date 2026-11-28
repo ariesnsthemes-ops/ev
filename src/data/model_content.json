@@ -556,5 +556,11 @@
  "toyota-c-hr-plus": {
   "range_text": "458 / 607 km",
   "kwh": "57,7 / 77"
+ },
+ "fiat-grande-panda": {
+  "kwh": 44,
+  "intro": [
+   "Fiat Grande Panda se proizvodi u Srbiji, u fabrici Stellantis u Kragujevcu. Dug je 4,0 m, sa baterijom od 44 kWh (LFP) i dometom do 320 km po kombinovanom WLTP ciklusu, a motor ima 83 kW (113 KS) i pokreće prednje točkove. Na brzom punjaču snage do 100 kW od 20 do 80 % puni za oko 27 minuta. Zanimljivo rešenje je spiralni kabl za punjenje kod kuće, ugrađen u sam auto, pa ne zauzima mesto u prtljažniku. Prtljažnik ima 361 litar, više nego kod Renaulta 5 ili Hyundai Instera. Za česte duže vožnje auto-putem 320 km je na granici. Tehnički je srodan Citroënu ë-C3."
+  ]
  }
 }

@@ -71,7 +71,6 @@
   ],
   "notes": "Audi MediaCenter eTD (Germany, 10/2023) e-tron GT quattro 350 kW, battery 93.4 / 83.7 kWh gross/net, WLTP 458 - 501 km (matches audi.rs): length 4989; width 1964 without mirrors / 2158 with mirrors; height 1413 steel springs / 1396 air springs; wheelbase 2900; doors/seats 4/5. This is the pre-2025 version; the 2025 e-tron GT quattro (370 kW) has a 105 / 97 kWh battery."
  },
-
  {
   "id": "bmw-ix1",
   "length_mm": 4500,
@@ -506,7 +505,8 @@
   ],
   "notes": "Ford EU factsheet: width 1872 no mirrors (NL price list says 1871) / 1946 folded / 2063 with mirrors; height 1630 RWD, 1639 AWD. Clearance 141 RWD (148 AWD) is AT MAX LOAD (laden); unladen not stated. Seats 5 per ford.rs.",
   "clearance_laden": true
- }, {
+ },
+ {
   "id": "ford-capri",
   "length_mm": 4634,
   "width_mm": 1872,
@@ -520,7 +520,6 @@
   ],
   "notes": "Ford EU factsheet: length 4634 without towbar (4734 with); width 1872 no mirrors / 1946 folded / 2063 with mirrors; height 1626 unladen (NL price list MY2027.25: 1627). Collection trim is 4690 long per NL list. Clearance unladen 187 RWD / 190 AWD per NL price list (laden 135 / 138). Seats 5 per NL price list ('Aantal zitplaatsen: 5')."
  },
-
  {
   "id": "foton-etunland",
   "length_mm": null,
@@ -1398,5 +1397,18 @@
    "https://www.toyota.com.cy/new-cars/toyota-c-hr-plus/specifications",
    "https://newsroom.toyota.eu/the-all-new-toyota-chr-stand-out-design-and-superior-bev-credentials/"
   ]
+ },
+ {
+  "id": "fiat-grande-panda",
+  "length_mm": 3999,
+  "width_mm": 1763,
+  "width_note": "bez retrovizora (2017 sa otvorenim retrovizorima)",
+  "height_mm": 1576,
+  "clearance_mm": null,
+  "seats": 5,
+  "sources": [
+   "https://www.fiat.rs/omni/konfigurator"
+  ],
+  "notes": "fiat.rs konfigurator, tehnički podaci (Bojan, 2026-11-28)"
  }
 ]

@@ -2346,5 +2346,82 @@
     "hours": "Ponedeljak-Petak 08:00-19:00, subota 09:00-15:00"
    }
   ]
+ },
+ "fiat": {
+  "name": "Fiat",
+  "data_slug": "fiat",
+  "logo": "fiat.svg",
+  "founded": "1899",
+  "hq": "Torino, Italija",
+  "importer": "Crossroad Adria d.o.o.",
+  "about": [
+   "Fiat je italijanski proizvođač automobila osnovan 1899. u Torinu, danas deo grupe Stellantis.",
+   "U Srbiji ga zastupa Crossroad Adria d.o.o. Električni model u ponudi je Grande Panda, koja se proizvodi u fabrici Stellantis u Kragujevcu."
+  ],
+  "dealers": [
+   {
+    "city": "Beograd",
+    "name": "AK KOMPRESOR",
+    "role": "Ovlašćeni diler",
+    "address": "Žorža Klemansoa 19",
+    "phone": "011 7155 577"
+   },
+   {
+    "city": "Beograd",
+    "name": "ADA MOTORS",
+    "role": "Ovlašćeni diler",
+    "address": "Radnička 22",
+    "phone": "066 806 86 73"
+   },
+   {
+    "city": "Novi Sad",
+    "name": "STOJANOV",
+    "role": "Ovlašćeni diler",
+    "address": "Zrenjaninski put 16",
+    "phone": "021 2100 490"
+   },
+   {
+    "city": "Kragujevac",
+    "name": "NIKOM AUTO",
+    "role": "Ovlašćeni diler",
+    "address": "Lepenički bulevar 47",
+    "phone": "034 355 810"
+   },
+   {
+    "city": "Niš",
+    "name": "NIKOM AUTO",
+    "role": "Ovlašćeni diler",
+    "address": "Bulevar Nikole Tesle 11",
+    "phone": "060 64 33 103"
+   },
+   {
+    "city": "Čačak",
+    "name": "AUTOGARANT",
+    "role": "Ovlašćeni diler",
+    "address": "Ibarski put 100",
+    "phone": "032 380 050"
+   },
+   {
+    "city": "Subotica",
+    "name": "ANNUS",
+    "role": "Ovlašćeni diler",
+    "address": "Vareška 18",
+    "phone": "024 41 55 366"
+   },
+   {
+    "city": "Zrenjanin",
+    "name": "PSC ĆIRCOM",
+    "role": "Ovlašćeni diler",
+    "address": "Ognjeslava Kostovića 5",
+    "phone": "063 56 06 07"
+   },
+   {
+    "city": "Šabac",
+    "name": "AKS AUTOMOTIVE",
+    "role": "Ovlašćeni diler",
+    "address": "Obilazni put bb",
+    "phone": "015 376 411"
+   }
+  ]
  }
 }

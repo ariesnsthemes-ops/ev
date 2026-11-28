@@ -2052,6 +2052,33 @@
       "logo_file": "logos/volvo.svg",
       "phone_roadside": null,
       "showrooms": []
+    },
+    {
+      "slug": "fiat",
+      "name": "Fiat",
+      "website": "https://www.fiat.rs/",
+      "importer": "Crossroad Adria d.o.o.",
+      "address": null,
+      "phone": null,
+      "email": null,
+      "dealer_locator": null,
+      "logo_url": null,
+      "description_sr": "Fiat je italijanski proizvođač automobila, deo grupe Stellantis.",
+      "social": {},
+      "gaps": [],
+      "logo_file": "logos/fiat.svg",
+      "phone_roadside": null,
+      "showrooms": [],
+      "models": [
+        {
+          "name": "Grande Panda",
+          "powertrain": "EV",
+          "body": "Hečbek",
+          "range_wltp_km": 320,
+          "battery_kwh": 44.0,
+          "range_note": "fiat.rs konfigurator: Electric 83 kW (113 KS), 320 km WLTP kombinovano, 16,8 kWh/100 km (Bojan, 2026-11-28)"
+        }
+      ]
     }
   ]
 }

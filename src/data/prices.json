@@ -29,7 +29,8 @@
     "opel": "https://www.opel.rs/",
     "peugeot": "https://www.peugeot.rs/",
     "skoda": "https://www.skoda.rs/",
-    "volvo": "https://www.volvocars.com/rs/"
+    "volvo": "https://www.volvocars.com/rs/",
+    "fiat": "https://www.fiat.rs/"
   },
   "_brand_sites_verified": [
     "byd",
@@ -1529,6 +1530,23 @@
       ],
       "dealer_urls": {},
       "source": "uvoznik"
+    },
+    "fiat-grande-panda": {
+      "name": "Fiat Grande Panda",
+      "match": "Grande Panda",
+      "url": "https://www.fiat.rs/modeli/grande-panda-elektricni",
+      "price_eur": 23990,
+      "checked": "2026-11-28",
+      "changed": "2026-11-28",
+      "status": "ok",
+      "note": "RUČNO ZAKLJUČANO 23.990 € (od 2026-11-28)",
+      "lock": {
+        "price_eur": 23990,
+        "since": "2026-11-28",
+        "source": "uvoznik",
+        "note": "ručno uneo Bojan: fiat.rs konfigurator, Electric 83 kW (113 KS), oprema Pop, cena vozila od 23.990 €"
+      },
+      "dealer_urls": {}
     }
   }
 }
