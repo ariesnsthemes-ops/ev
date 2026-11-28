@@ -48,14 +48,9 @@
       "checked": "2026-11-28",
       "changed": "2026-11-28",
       "status": "ok",
-      "note": "RUČNO ZAKLJUČANO 70.567 € (od 2026-11-28)",
+      "note": "samo uvoznik; ručna cena 70.567 € potvrđena sa sajta, zaključavanje skinuto",
       "dealer_urls": {},
-      "lock": {
-        "price_eur": 70567,
-        "since": "2026-11-28",
-        "source": "uvoznik",
-        "note": "ručno uneo Bojan: konfigurator.audi.rs: A6 Avant e-tron od 70.567 EUR"
-      }
+      "source": "uvoznik"
     },
     "audi-a6-sportback-e-tron": {
       "name": "Audi A6 Sportback e-tron",
@@ -302,7 +297,7 @@
       "price_eur": 33490,
       "checked": "2026-10-15",
       "changed": "2026-10-15",
-      "status": "not-found",
+      "status": "skip",
       "note": "html, nema cene u EUR; pregledano linkova: 1",
       "source": "uvoznik",
       "dealer_urls": {},
@@ -480,7 +475,7 @@
       "checked": "2026-11-28",
       "changed": "2026-11-28",
       "status": "ok",
-      "note": "RUČNO ZAKLJUČANO 45.990 € (od 2026-11-28)",
+      "note": "samo jedan diler, nema potvrde; RUČNO ZAKLJUČANO 45.990 € (od 2026-11-28); izvori se slažu",
       "pdf_label": "CAPRI",
       "row_anchor": "Elektro",
       "column": 2,
@@ -502,7 +497,7 @@
       "checked": "2026-11-28",
       "changed": "2026-11-28",
       "status": "ok",
-      "note": "RUČNO ZAKLJUČANO 43.990 € (od 2026-11-28)",
+      "note": "samo jedan diler, nema potvrde; RUČNO ZAKLJUČANO 43.990 € (od 2026-11-28); izvori se slažu",
       "pdf_label": "EXPLORER EV",
       "row_anchor": "Elektro",
       "column": 2,
@@ -524,7 +519,7 @@
       "checked": "2026-11-28",
       "changed": "2026-11-28",
       "status": "ok",
-      "note": "RUČNO ZAKLJUČANO 65.990 € (od 2026-11-28)",
+      "note": "samo jedan diler, nema potvrde; RUČNO ZAKLJUČANO 65.990 € (od 2026-11-28); izvori se slažu",
       "pdf_label": "MUSTANG MACH-E",
       "row_anchor": "Elektro",
       "column": 2,
@@ -1227,8 +1222,8 @@
       "price_eur": 30990,
       "checked": "2026-11-28",
       "changed": "2026-11-28",
-      "status": "ok",
-      "note": "samo uvoznik",
+      "status": "not-found",
+      "note": "greška (RuntimeError: HTTP 403; običan HTTP: greška (HTTPError: HTTP Error 403: Forbidden))",
       "column": 3,
       "row_anchor": "električna energija",
       "dealer_urls": {},
@@ -1277,8 +1272,8 @@
       "price_eur": 41900,
       "checked": "2026-11-28",
       "changed": "2026-11-28",
-      "status": "ok",
-      "note": "RUČNO ZAKLJUČANO 41.900 € (od 2026-11-28)",
+      "status": "review",
+      "note": "4/4 dilera se slažu (uvoznik bez cene); RUČNO ZAKLJUČANO 41.900 € (od 2026-11-28); izvori kažu 38.988 €",
       "dealer_urls": {
         "autocacak-promet.rs": "https://www.autocacak-promet.rs/models/elroq/elroq.php",
         "skoda-alpros.rs": "https://skoda-alpros.rs/skoda-automobil/novi-skoda-elroq/",
@@ -1303,8 +1298,8 @@
       "price_eur": 47300,
       "checked": "2026-11-28",
       "changed": "2026-11-28",
-      "status": "ok",
-      "note": "RUČNO ZAKLJUČANO 47.300 € (od 2026-11-28)",
+      "status": "review",
+      "note": "2/2 dilera se slažu (uvoznik bez cene); RUČNO ZAKLJUČANO 47.300 € (od 2026-11-28); izvori kažu 47.004 €",
       "dealer_urls": {
         "autocentarstojanovic.rs": "https://autocentarstojanovic.rs/automobili/enyaq/",
         "aks-drive.co.rs": "https://www.aks-drive.co.rs/modeli/Enyaq.html"
@@ -1323,11 +1318,11 @@
       "name": "Škoda Enyaq Coupé",
       "match": "Enyaq Coupé",
       "url": "https://www.skoda-auto.rs/kontakti/cenovnik",
-      "price_eur": 49800,
+      "price_eur": 49776,
       "checked": "2026-11-28",
       "changed": "2026-11-28",
       "status": "ok",
-      "note": "RUČNO ZAKLJUČANO 49.800 € (od 2026-11-28)",
+      "note": "2/3 dilera se slažu (uvoznik bez cene); ručna cena 49.800 € potvrđena sa sajta, zaključavanje skinuto",
       "dealer_urls": {
         "skoda-alpros.rs": "https://skoda-alpros.rs/skoda-automobil/skoda-enyaq-coupe",
         "autocentarstojanovic.rs": "https://autocentarstojanovic.rs/automobili/enyaq-coupe/",
@@ -1335,12 +1330,6 @@
         "aks-drive.co.rs": "https://www.aks-drive.co.rs/modeli/enyaq-coupe.html"
       },
       "source": "dileri",
-      "lock": {
-        "price_eur": 49800,
-        "since": "2026-11-28",
-        "source": "uvoznik",
-        "note": "ručno uneo Bojan: skoda-auto.rs/kontakti/cenovnik, Novi Enyaq Coupé MY2027 Selection 60"
-      },
       "pdf_label": "Enyaq Coupé",
       "link_word": "preuzmi|doc|cenovnik"
     },
