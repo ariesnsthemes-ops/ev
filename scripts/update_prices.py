@@ -16,9 +16,12 @@ Per model, in src/data/prices.json -> models:
              on the brand's site (_brand_sites), saves the page it found and marks the model "review".
   dealer_urls {dealer host: page} found the same way on the dealer sites; fix or delete by hand if wrong.
   match      the model name as the importer writes it (used to find the right price on pages with several models)
-  lock       optional: {"price_eur": 26890, "since": "2026-11-27", "note": "..."} = price set by hand. The script still
-             reads the sources and reports what they say, but never changes the price; a difference is "review".
-             Delete "lock" to let the script take over again.
+  lock       optional: {"price_eur": 26890, "since": "2026-11-27", "source": "uvoznik", "note": "..."} = price set by
+             hand (since = day it was seen; the site hides it 120 days later). The script still reads the sources and
+             reports what they say; when they confirm the same price the lock is removed and the script takes over
+             (add "keep": true to stop that). Delete "lock" to let the script take over at once.
+  price_note optional: text written right after the price, e.g. "sa uračunatom državnom subvencijom"
+             (lock.source "lager" = price of a stock car at a dealer, the footnote says so)
   pdf_label  optional: url is a page with many identical price-list buttons; take the one under the card titled
              exactly this (e.g. "NOVI Ë-C3 AIRCROSS"; "novi" is ignored). Citroën: alati/preuzmite-cenovnik.html
   pdf_match  optional: like pdf_label, but by words in the PDF address / button text / card heading (e.g. "308",
@@ -673,6 +676,11 @@ def main():
                 except Exception as ex: print('debug nije snimljen:', err(ex))  # noqa: BLE001
             notes = []
             lock = e.get('lock')
+            if lock and price is not None and same(price, lock['price_eur']) and status == 'ok' and not lock.get('keep'):
+                # the sources now say the same as the hand-entered price: the script takes over from here on
+                notes.append(f'ručna cena {eur(lock["price_eur"])} potvrđena sa sajta, zaključavanje skinuto')
+                e['source'] = e.get('source_override') or lock.get('source') or 'uvoznik'
+                del e['lock']; lock = None
             if lock:   # price set by hand: report what the sources say, never change it
                 lp = lock['price_eur']
                 found = price

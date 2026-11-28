@@ -43,13 +43,19 @@
     "audi-a6-avant-e-tron": {
       "name": "Audi A6 Avant e-tron",
       "match": "A6 Avant e-tron",
-      "url": "https://www.audi.rs/elektromobilnost/svi-elektro-modeli-audi?categories=electric",
-      "price_eur": null,
-      "checked": null,
-      "changed": null,
-      "status": "new",
-      "note": null,
-      "multi": true
+      "url": "https://konfigurator.audi.rs/cc-rs/sr_RS_AUDI23/A/auv/444?variant=A6A%20E-TRON",
+      "price_eur": 70567,
+      "checked": "2026-11-28",
+      "changed": "2026-11-28",
+      "status": "ok",
+      "note": "RUČNO ZAKLJUČANO 70.567 € (od 2026-11-28)",
+      "dealer_urls": {},
+      "lock": {
+        "price_eur": 70567,
+        "since": "2026-11-28",
+        "source": "uvoznik",
+        "note": "ručno uneo Bojan: konfigurator.audi.rs: A6 Avant e-tron od 70.567 EUR"
+      }
     },
     "audi-a6-sportback-e-tron": {
       "name": "Audi A6 Sportback e-tron",
@@ -58,42 +64,49 @@
       "price_eur": null,
       "checked": null,
       "changed": null,
-      "status": "new",
-      "note": null,
-      "multi": true
+      "status": "not-found",
+      "note": "html, model \"A6 Sportback e-tron\" nije pronađen pored cene",
+      "multi": true,
+      "dealer_urls": {}
     },
     "audi-e-tron-gt-quattro": {
       "name": "Audi e-tron GT quattro",
       "match": "e-tron GT quattro",
       "url": "https://www.audi.rs/elektromobilnost/svi-elektro-modeli-audi?categories=electric",
-      "price_eur": null,
-      "checked": null,
-      "changed": null,
-      "status": "new",
-      "note": null,
-      "multi": true
+      "price_eur": 116147,
+      "checked": "2026-11-28",
+      "changed": "2026-11-28",
+      "status": "ok",
+      "note": "samo uvoznik",
+      "multi": true,
+      "dealer_urls": {},
+      "source": "uvoznik"
     },
     "audi-q6-suv-e-tron": {
       "name": "Audi Q6 SUV e-tron",
       "match": "Q6 SUV e-tron",
       "url": "https://www.audi.rs/elektromobilnost/svi-elektro-modeli-audi?categories=electric",
-      "price_eur": null,
-      "checked": null,
-      "changed": null,
-      "status": "new",
-      "note": null,
-      "multi": true
+      "price_eur": 72489,
+      "checked": "2026-11-28",
+      "changed": "2026-11-28",
+      "status": "ok",
+      "note": "samo uvoznik",
+      "multi": true,
+      "dealer_urls": {},
+      "source": "uvoznik"
     },
     "audi-rs-e-tron-gt": {
       "name": "Audi RS e-tron GT",
       "match": "RS e-tron GT",
       "url": "https://www.audi.rs/elektromobilnost/svi-elektro-modeli-audi?categories=electric",
-      "price_eur": null,
-      "checked": null,
-      "changed": null,
-      "status": "new",
-      "note": null,
-      "multi": true
+      "price_eur": 155746,
+      "checked": "2026-11-28",
+      "changed": "2026-11-28",
+      "status": "ok",
+      "note": "samo uvoznik",
+      "multi": true,
+      "dealer_urls": {},
+      "source": "uvoznik"
     },
     "bmw-i3": {
       "name": "BMW i3",
@@ -102,7 +115,7 @@
       "price_eur": null,
       "checked": null,
       "changed": null,
-      "status": "new",
+      "status": "skip",
       "note": null,
       "skip": "nema saglasnosti brenda"
     },
@@ -113,7 +126,7 @@
       "price_eur": null,
       "checked": null,
       "changed": null,
-      "status": "new",
+      "status": "skip",
       "note": null,
       "skip": "nema saglasnosti brenda"
     },
@@ -124,7 +137,7 @@
       "price_eur": null,
       "checked": null,
       "changed": null,
-      "status": "new",
+      "status": "skip",
       "note": null,
       "skip": "nema saglasnosti brenda"
     },
@@ -135,7 +148,7 @@
       "price_eur": null,
       "checked": null,
       "changed": null,
-      "status": "new",
+      "status": "skip",
       "note": null,
       "skip": "nema saglasnosti brenda"
     },
@@ -146,7 +159,7 @@
       "price_eur": null,
       "checked": null,
       "changed": null,
-      "status": "new",
+      "status": "skip",
       "note": null,
       "skip": "nema saglasnosti brenda"
     },
@@ -157,7 +170,7 @@
       "price_eur": null,
       "checked": null,
       "changed": null,
-      "status": "new",
+      "status": "skip",
       "note": null,
       "skip": "nema saglasnosti brenda"
     },
@@ -168,7 +181,7 @@
       "price_eur": null,
       "checked": null,
       "changed": null,
-      "status": "new",
+      "status": "skip",
       "note": null,
       "skip": "nema saglasnosti brenda"
     },
@@ -179,7 +192,7 @@
       "price_eur": null,
       "checked": null,
       "changed": null,
-      "status": "new",
+      "status": "skip",
       "note": null,
       "skip": "nema saglasnosti brenda"
     },
@@ -190,7 +203,7 @@
       "price_eur": null,
       "checked": null,
       "changed": null,
-      "status": "new",
+      "status": "skip",
       "note": null,
       "skip": "nema saglasnosti brenda"
     },
@@ -201,7 +214,7 @@
       "price_eur": null,
       "checked": null,
       "changed": null,
-      "status": "new",
+      "status": "skip",
       "note": null,
       "skip": "nema saglasnosti brenda"
     },
@@ -212,7 +225,7 @@
       "price_eur": null,
       "checked": null,
       "changed": null,
-      "status": "new",
+      "status": "skip",
       "note": null,
       "skip": "nema saglasnosti brenda"
     },
@@ -221,55 +234,66 @@
       "match": "Atto 2",
       "url": "https://byd-auto.rs/modeli/byd-atto-2-comfort/",
       "price_eur": 32250,
-      "checked": "2026-10-15",
+      "checked": "2026-11-28",
       "changed": "2026-10-15",
       "status": "ok",
-      "note": "početni podatak iz brands.json",
-      "source": "uvoznik"
+      "note": "samo uvoznik",
+      "source": "uvoznik",
+      "dealer_urls": {}
     },
     "byd-atto-3-evo": {
       "name": "BYD Atto 3 Evo",
       "match": "Atto 3 Evo",
       "url": "https://byd-auto.rs/modeli/byd-atto-3-evo/",
       "price_eur": 36250,
-      "checked": "2026-10-15",
+      "checked": "2026-11-28",
       "changed": "2026-10-15",
       "status": "ok",
-      "note": "početni podatak iz brands.json",
-      "source": "uvoznik"
+      "note": "samo uvoznik",
+      "source": "uvoznik",
+      "dealer_urls": {}
     },
     "byd-dolphin-surf": {
       "name": "BYD Dolphin Surf",
       "match": "Dolphin Surf",
       "url": "https://byd-auto.rs/modeli/byd-dolphin-surf/",
       "price_eur": 23990,
-      "checked": "2026-10-15",
+      "checked": "2026-11-28",
       "changed": "2026-10-15",
       "status": "ok",
-      "note": "početni podatak iz brands.json",
-      "source": "uvoznik"
+      "note": "samo uvoznik",
+      "source": "uvoznik",
+      "dealer_urls": {}
     },
     "byd-seal": {
       "name": "BYD Seal",
       "match": "Seal",
       "url": "https://byd-auto.rs/modeli/byd-seal/",
       "price_eur": 40490,
-      "checked": "2026-10-15",
+      "checked": "2026-11-28",
       "changed": "2026-10-15",
       "status": "ok",
-      "note": "početni podatak iz brands.json",
-      "source": "uvoznik"
+      "note": "samo uvoznik",
+      "source": "uvoznik",
+      "dealer_urls": {}
     },
     "byd-sealion-7": {
       "name": "BYD Sealion 7",
       "match": "Sealion 7",
       "url": "https://byd-auto.rs/modeli/byd-sealion-7/",
       "price_eur": 44590,
-      "checked": "2026-10-15",
+      "checked": "2026-11-28",
       "changed": "2026-10-15",
       "status": "ok",
-      "note": "početni podatak iz brands.json",
-      "source": "uvoznik"
+      "note": "RUČNO ZAKLJUČANO 44.590 € (od 2026-11-28)",
+      "source": "uvoznik",
+      "dealer_urls": {},
+      "lock": {
+        "price_eur": 44590,
+        "since": "2026-11-28",
+        "source": "uvoznik",
+        "note": "ručno uneo Bojan: byd-auto.rs, stranica modela: od 44.590 €"
+      }
     },
     "changan-deepal-s05": {
       "name": "Changan Deepal S05",
@@ -278,129 +302,164 @@
       "price_eur": 33490,
       "checked": "2026-10-15",
       "changed": "2026-10-15",
-      "status": "ok",
-      "note": "početni podatak iz brands.json",
-      "source": "uvoznik"
+      "status": "not-found",
+      "note": "html, nema cene u EUR; pregledano linkova: 1",
+      "source": "uvoznik",
+      "dealer_urls": {},
+      "skip": "preskočeno (Bojan)"
     },
     "changan-deepal-s07": {
       "name": "Changan Deepal S07",
       "match": "Deepal S07",
       "url": "https://changanbalkans.com/rs/wp-content/uploads/2026/11/S07-MY26-BEV-CENOVNIK-1.pdf",
-      "price_eur": null,
-      "checked": null,
-      "changed": null,
-      "status": "new",
-      "note": null
+      "price_eur": 41990,
+      "checked": "2026-11-28",
+      "changed": "2026-11-28",
+      "status": "ok",
+      "note": "samo uvoznik",
+      "dealer_urls": {},
+      "source": "uvoznik"
     },
     "citroen-e-c3": {
       "name": "Citroën ë-C3",
       "match": "ë-C3",
       "url": "https://www.citroen.rs/alati/preuzmite-cenovnik.html",
       "price_eur": 26890,
-      "checked": "2026-11-27",
+      "checked": "2026-11-28",
       "changed": "2026-11-27",
       "status": "ok",
-      "note": "ručno zaključano",
+      "note": "RUČNO ZAKLJUČANO 26.890 € (od 2026-11-27)",
       "lock": {
         "price_eur": 26890,
         "since": "2026-11-27",
-        "note": "ručno ispravio Bojan; citroen.rs stranica modela kaže \"već od 26.690 €\""
+        "note": "ručno ispravio Bojan; citroen.rs stranica modela kaže \"već od 26.690 €\"",
+        "source": "uvoznik"
       },
       "pdf_label": "Ë-C3",
       "row_anchor": "ELEKTRIČNI MOTOR",
-      "column": 2
+      "column": 2,
+      "dealer_urls": {}
     },
     "citroen-e-c3-aircross": {
       "name": "Citroën ë-C3 Aircross",
       "match": "ë-C3 Aircross",
       "url": "https://www.citroen.rs/alati/preuzmite-cenovnik.html",
       "price_eur": 28990,
-      "checked": "2026-11-27",
+      "checked": "2026-11-28",
       "changed": "2026-11-27",
       "status": "ok",
-      "note": "ručno zaključano",
+      "note": "RUČNO ZAKLJUČANO 28.990 € (od 2026-11-27)",
       "lock": {
         "price_eur": 28990,
         "since": "2026-11-27",
-        "note": "ručno ispravio Bojan; skripta je sa citroen.rs pročitala 28.490 €"
+        "note": "ručno ispravio Bojan; skripta je sa citroen.rs pročitala 28.490 €",
+        "source": "uvoznik"
       },
       "pdf_label": "NOVI Ë-C3 AIRCROSS",
       "row_anchor": "ELEKTRIČNI MOTOR",
-      "column": 2
+      "column": 2,
+      "dealer_urls": {}
     },
     "citroen-e-c4": {
       "name": "Citroën ë-C4",
       "match": "ë-C4",
       "url": "https://www.citroen.rs/alati/preuzmite-cenovnik.html",
-      "price_eur": null,
-      "checked": null,
-      "changed": null,
-      "status": "new",
-      "note": null,
+      "price_eur": 40190,
+      "checked": "2026-11-28",
+      "changed": "2026-11-28",
+      "status": "ok",
+      "note": "RUČNO ZAKLJUČANO 40.190 € (od 2026-11-28)",
       "pdf_label": "Ë-C4",
       "row_anchor": "ELEKTRIČNI MOTOR",
-      "column": 2
+      "column": 2,
+      "dealer_urls": {},
+      "lock": {
+        "price_eur": 40190,
+        "since": "2026-11-28",
+        "source": "uvoznik",
+        "note": "ručno uneo Bojan: Novi-C4-Cenovnik-13-10-26.pdf (od 01.09.2026), cena vozila (promotivna 36.590 €)"
+      }
     },
     "citroen-e-c4-x": {
       "name": "Citroën ë-C4 X",
       "match": "ë-C4 X",
       "url": "https://www.citroen.rs/alati/preuzmite-cenovnik.html",
-      "price_eur": null,
-      "checked": null,
-      "changed": null,
-      "status": "new",
-      "note": null,
+      "price_eur": 41390,
+      "checked": "2026-11-28",
+      "changed": "2026-11-28",
+      "status": "ok",
+      "note": "RUČNO ZAKLJUČANO 41.390 € (od 2026-11-28)",
       "pdf_label": "Ë-C4 X",
       "row_anchor": "ELEKTRIČNI MOTOR",
-      "column": 2
+      "column": 2,
+      "dealer_urls": {},
+      "lock": {
+        "price_eur": 41390,
+        "since": "2026-11-28",
+        "source": "uvoznik",
+        "note": "ručno uneo Bojan: C4X_010926.pdf (od 01.09.2026), cena vozila (promotivna 37.390 €)"
+      }
     },
     "citroen-e-c5-aircross": {
       "name": "Citroën ë-C5 Aircross",
       "match": "ë-C5 Aircross",
       "url": "https://www.citroen.rs/alati/preuzmite-cenovnik.html",
-      "price_eur": null,
-      "checked": null,
-      "changed": null,
-      "status": "new",
-      "note": null,
+      "price_eur": 49490,
+      "checked": "2026-11-28",
+      "changed": "2026-11-28",
+      "status": "ok",
+      "note": "RUČNO ZAKLJUČANO 49.490 € (od 2026-11-28)",
       "pdf_label": "Ë-C5 AIRCROSS",
       "row_anchor": "ELEKTRIČNI MOTOR",
-      "column": 2
+      "column": 2,
+      "dealer_urls": {},
+      "lock": {
+        "price_eur": 49490,
+        "since": "2026-11-28",
+        "source": "uvoznik",
+        "note": "ručno uneo Bojan: cenovnik Novi C5 Aircross od 01.09.2026, cena vozila (promotivna 46.490 €)"
+      }
     },
     "cupra-raval": {
       "name": "Cupra Raval",
       "match": "Raval",
       "url": "https://www.cupraofficial.rs/svi-modeli",
-      "price_eur": null,
-      "checked": null,
-      "changed": null,
-      "status": "new",
-      "note": null,
-      "multi": true
+      "price_eur": 29990,
+      "checked": "2026-11-28",
+      "changed": "2026-11-28",
+      "status": "ok",
+      "note": "samo uvoznik",
+      "multi": true,
+      "dealer_urls": {},
+      "source": "uvoznik"
     },
     "cupra-tavascan": {
       "name": "Cupra Tavascan",
       "match": "Tavascan",
       "url": "https://www.cupraofficial.rs/svi-modeli",
-      "price_eur": null,
-      "checked": null,
-      "changed": null,
-      "status": "new",
-      "note": null,
-      "multi": true
+      "price_eur": 58397,
+      "checked": "2026-11-28",
+      "changed": "2026-11-28",
+      "status": "ok",
+      "note": "samo uvoznik",
+      "multi": true,
+      "dealer_urls": {},
+      "source": "uvoznik"
     },
     "dacia-spring": {
       "name": "Dacia Spring",
       "match": "Spring",
       "url": "https://www.dacia.rs/cars/spring/otkrijte.html",
-      "price_eur": null,
-      "checked": null,
-      "changed": null,
-      "status": "new",
-      "note": null,
+      "price_eur": 17990,
+      "checked": "2026-11-28",
+      "changed": "2026-11-28",
+      "status": "ok",
+      "note": "samo uvoznik",
       "pdf_match": "spring",
       "row_anchor": "Električna struja",
-      "column": 2
+      "column": 2,
+      "dealer_urls": {},
+      "source": "uvoznik"
     },
     "dongfeng-box": {
       "name": "Dongfeng Box",
@@ -409,7 +468,7 @@
       "price_eur": null,
       "checked": null,
       "changed": null,
-      "status": "new",
+      "status": "skip",
       "note": null,
       "skip": "preskočeno (cena samo u dinarima)"
     },
@@ -417,327 +476,488 @@
       "name": "Ford Capri",
       "match": "Capri",
       "url": "https://ford.rs/brochures_and_pricelists/",
-      "price_eur": null,
-      "checked": null,
-      "changed": null,
-      "status": "new",
-      "note": null,
+      "price_eur": 45990,
+      "checked": "2026-11-28",
+      "changed": "2026-11-28",
+      "status": "ok",
+      "note": "RUČNO ZAKLJUČANO 45.990 € (od 2026-11-28)",
       "pdf_label": "CAPRI",
       "row_anchor": "Elektro",
-      "column": 2
+      "column": 2,
+      "dealer_urls": {
+        "fordsabac.rs": "https://fordsabac.rs/storage/catalogs/pdfs/50-capri-cenovnik.pdf"
+      },
+      "lock": {
+        "price_eur": 45990,
+        "since": "2026-11-28",
+        "source": "uvoznik",
+        "note": "ručno uneo Bojan: Capri Cenovnik, Style, cena sa PDV (akcijska 40.990 €)"
+      }
     },
     "ford-explorer-ev": {
       "name": "Ford Explorer EV",
       "match": "Explorer EV",
       "url": "https://ford.rs/brochures_and_pricelists/",
-      "price_eur": null,
-      "checked": null,
-      "changed": null,
-      "status": "new",
-      "note": null,
+      "price_eur": 43990,
+      "checked": "2026-11-28",
+      "changed": "2026-11-28",
+      "status": "ok",
+      "note": "RUČNO ZAKLJUČANO 43.990 € (od 2026-11-28)",
       "pdf_label": "EXPLORER EV",
       "row_anchor": "Elektro",
-      "column": 2
+      "column": 2,
+      "dealer_urls": {
+        "fordsabac.rs": "https://fordsabac.rs/storage/catalogs/pdfs/31-cenovik-explorer-ev.pdf"
+      },
+      "lock": {
+        "price_eur": 43990,
+        "since": "2026-11-28",
+        "source": "uvoznik",
+        "note": "ručno uneo Bojan: Cenovnik Explorer EV (važi od juna 2026), Style, cena sa PDV (akcijska 38.990 €)"
+      }
     },
     "ford-mustang-mach-e": {
       "name": "Ford Mustang Mach-E",
       "match": "Mustang Mach-E",
       "url": "https://ford.rs/brochures_and_pricelists/",
-      "price_eur": null,
-      "checked": null,
-      "changed": null,
-      "status": "new",
-      "note": null,
+      "price_eur": 65990,
+      "checked": "2026-11-28",
+      "changed": "2026-11-28",
+      "status": "ok",
+      "note": "RUČNO ZAKLJUČANO 65.990 € (od 2026-11-28)",
       "pdf_label": "MUSTANG MACH-E",
       "row_anchor": "Elektro",
-      "column": 2
+      "column": 2,
+      "dealer_urls": {
+        "fordsabac.rs": "https://fordsabac.rs/storage/catalogs/pdfs/7-mustang-mach-e-cenovnik.pdf"
+      },
+      "lock": {
+        "price_eur": 65990,
+        "since": "2026-11-28",
+        "source": "uvoznik",
+        "note": "ručno uneo Bojan: Cenovnik Mach-E 02-2025, cena sa PDV (akcijska 63.990 €)"
+      }
     },
     "ford-puma-gen-e": {
       "name": "Ford Puma Gen-E",
       "match": "Puma Gen-E",
       "url": "https://ford.rs/brochures_and_pricelists/",
-      "price_eur": null,
-      "checked": null,
-      "changed": null,
-      "status": "new",
-      "note": null,
+      "price_eur": 34990,
+      "checked": "2026-11-28",
+      "changed": "2026-11-28",
+      "status": "ok",
+      "note": "RUČNO ZAKLJUČANO 34.990 € (od 2026-11-28)",
       "pdf_label": "PUMA GEN-E",
       "row_anchor": "Elektro",
-      "column": 2
+      "column": 2,
+      "dealer_urls": {},
+      "lock": {
+        "price_eur": 34990,
+        "since": "2026-11-28",
+        "source": "uvoznik",
+        "note": "ručno uneo Bojan: Puma Gen E Cenovnik (važi od jula 2026), cena sa PDV (akcijska 29.990 €)"
+      }
     },
     "foton-etunland": {
       "name": "Foton eTunland",
       "match": "eTunland",
       "url": "https://fotonserbia.rs/cenovnici/FotonSrbija-cenovnik.pdf",
-      "price_eur": null,
-      "checked": null,
-      "changed": null,
-      "status": "new",
-      "note": null
+      "price_eur": 38990,
+      "checked": "2026-11-28",
+      "changed": "2026-11-28",
+      "status": "ok",
+      "note": "samo uvoznik",
+      "dealer_urls": {},
+      "source": "uvoznik"
     },
     "geely-e5": {
       "name": "Geely E5",
       "match": "E5",
       "url": "https://www.geelyauto.rs/vozila/e5",
-      "price_eur": null,
-      "checked": null,
-      "changed": null,
-      "status": "new",
-      "note": null,
+      "price_eur": 36990,
+      "checked": "2026-11-28",
+      "changed": "2026-11-28",
+      "status": "ok",
+      "note": "RUČNO ZAKLJUČANO 36.990 € (od 2026-11-28)",
       "pdf_match": "E5",
       "row_anchor": "Potpuno električni",
-      "column": 1
+      "column": 1,
+      "dealer_urls": {},
+      "lock": {
+        "price_eur": 36990,
+        "since": "2026-11-28",
+        "source": "uvoznik",
+        "note": "ručno uneo Bojan: SRB Geely E5 Cenovnik 01.09.2026"
+      }
     },
     "hyundai-inster": {
       "name": "Hyundai Inster",
       "match": "Inster",
       "url": null,
-      "price_eur": null,
-      "checked": null,
-      "changed": null,
-      "status": "new",
-      "note": null
+      "price_eur": 26990,
+      "checked": "2026-11-28",
+      "changed": "2026-11-28",
+      "status": "ok",
+      "note": "RUČNO ZAKLJUČANO 26.990 € (od 2026-11-28)",
+      "dealer_urls": {},
+      "lock": {
+        "price_eur": 26990,
+        "since": "2026-11-28",
+        "source": "uvoznik",
+        "note": "ručno uneo Bojan: Hyundai cenovnik 03/26 važi od 12.08.2026"
+      }
     },
     "hyundai-ioniq-5": {
       "name": "Hyundai IONIQ 5",
       "match": "IONIQ 5",
       "url": null,
-      "price_eur": null,
-      "checked": null,
-      "changed": null,
-      "status": "new",
-      "note": null
+      "price_eur": 48990,
+      "checked": "2026-11-28",
+      "changed": "2026-11-28",
+      "status": "ok",
+      "note": "RUČNO ZAKLJUČANO 48.990 € (od 2026-11-28)",
+      "dealer_urls": {},
+      "lock": {
+        "price_eur": 48990,
+        "since": "2026-11-28",
+        "source": "uvoznik",
+        "note": "ručno uneo Bojan: Hyundai cenovnik 04/25 važi od 11.09.2025"
+      }
     },
     "hyundai-ioniq-6": {
       "name": "Hyundai IONIQ 6",
       "match": "IONIQ 6",
       "url": null,
-      "price_eur": null,
-      "checked": null,
-      "changed": null,
-      "status": "new",
-      "note": null
+      "price_eur": 47990,
+      "checked": "2026-11-28",
+      "changed": "2026-11-28",
+      "status": "ok",
+      "note": "RUČNO ZAKLJUČANO 47.990 € (od 2026-11-28)",
+      "dealer_urls": {},
+      "lock": {
+        "price_eur": 47990,
+        "since": "2026-11-28",
+        "source": "uvoznik",
+        "note": "ručno uneo Bojan: Hyundai cenovnik 04/25 važi od 11.09.2025"
+      }
     },
     "hyundai-ioniq-6-n": {
       "name": "Hyundai IONIQ 6 N",
       "match": "IONIQ 6 N",
       "url": null,
-      "price_eur": null,
-      "checked": null,
-      "changed": null,
-      "status": "new",
-      "note": null
+      "price_eur": 84990,
+      "checked": "2026-11-28",
+      "changed": "2026-11-28",
+      "status": "ok",
+      "note": "RUČNO ZAKLJUČANO 84.990 € (od 2026-11-28)",
+      "dealer_urls": {},
+      "lock": {
+        "price_eur": 84990,
+        "since": "2026-11-28",
+        "source": "uvoznik",
+        "note": "ručno uneo Bojan: Hyundai cenovnik 03/26 važi od 12.08.2026"
+      }
     },
     "hyundai-ioniq-9": {
       "name": "Hyundai IONIQ 9",
       "match": "IONIQ 9",
       "url": null,
-      "price_eur": null,
-      "checked": null,
-      "changed": null,
-      "status": "new",
-      "note": null
+      "price_eur": 84990,
+      "checked": "2026-11-28",
+      "changed": "2026-11-28",
+      "status": "ok",
+      "note": "RUČNO ZAKLJUČANO 84.990 € (od 2026-11-28)",
+      "dealer_urls": {},
+      "lock": {
+        "price_eur": 84990,
+        "since": "2026-11-28",
+        "source": "uvoznik",
+        "note": "ručno uneo Bojan: Hyundai cenovnik 03/26 važi od 12.08.2026"
+      }
     },
     "jac-e30x": {
       "name": "JAC E30X",
       "match": "E30X",
       "url": "https://jacmotors.rs/putnicka-vozila/cenovnik/",
-      "price_eur": null,
-      "checked": null,
-      "changed": null,
-      "status": "new",
-      "note": null
+      "price_eur": 25990,
+      "checked": "2026-11-28",
+      "changed": "2026-11-28",
+      "status": "ok",
+      "note": "samo uvoznik",
+      "dealer_urls": {},
+      "source": "uvoznik"
     },
     "jac-t9-ev": {
       "name": "JAC T9 EV",
       "match": "T9 EV",
       "url": "https://jacmotors.rs/putnicka-vozila/cenovnik/",
-      "price_eur": null,
-      "checked": null,
-      "changed": null,
-      "status": "new",
-      "note": null
+      "price_eur": 38325,
+      "checked": "2026-11-28",
+      "changed": "2026-11-28",
+      "status": "ok",
+      "note": "samo uvoznik",
+      "dealer_urls": {},
+      "source": "uvoznik"
     },
     "jmev-elight": {
       "name": "JMEV Elight",
       "match": "Elight",
       "url": "https://www.jmev.rs/elight.html",
-      "price_eur": null,
-      "checked": null,
-      "changed": null,
-      "status": "new",
-      "note": null
+      "price_eur": 26000,
+      "checked": "2026-11-28",
+      "changed": "2026-11-28",
+      "status": "ok",
+      "note": "RUČNO ZAKLJUČANO 26.000 € (od 2026-11-28)",
+      "dealer_urls": {},
+      "lock": {
+        "price_eur": 26000,
+        "since": "2026-11-28",
+        "source": "uvoznik",
+        "note": "ručno uneo Bojan: jmev.rs/elight.html, Karakteristike vozila (subvencija je uračunata)"
+      },
+      "price_note": "sa uračunatom državnom subvencijom"
     },
     "jmev-ev3": {
       "name": "JMEV EV3",
       "match": "EV3",
       "url": "https://www.jmev.rs/ev3.html",
-      "price_eur": null,
-      "checked": null,
-      "changed": null,
-      "status": "new",
-      "note": null
+      "price_eur": 18000,
+      "checked": "2026-11-28",
+      "changed": "2026-11-28",
+      "status": "ok",
+      "note": "RUČNO ZAKLJUČANO 18.000 € (od 2026-11-28)",
+      "dealer_urls": {},
+      "lock": {
+        "price_eur": 18000,
+        "since": "2026-11-28",
+        "source": "uvoznik",
+        "note": "ručno uneo Bojan: jmev.rs/ev3.html, Karakteristike vozila (subvencija nije uračunata)"
+      }
     },
     "jmev-ewind": {
       "name": "JMEV Ewind",
       "match": "Ewind",
       "url": "https://www.jmev.rs/ewind.html",
-      "price_eur": null,
-      "checked": null,
-      "changed": null,
-      "status": "new",
-      "note": null
+      "price_eur": 32000,
+      "checked": "2026-11-28",
+      "changed": "2026-11-28",
+      "status": "ok",
+      "note": "RUČNO ZAKLJUČANO 32.000 € (od 2026-11-28)",
+      "dealer_urls": {},
+      "lock": {
+        "price_eur": 32000,
+        "since": "2026-11-28",
+        "source": "uvoznik",
+        "note": "ručno uneo Bojan: jmev.rs/ewind.html, Karakteristike vozila (subvencija nije uračunata)"
+      }
     },
     "kia-ev2": {
       "name": "Kia EV2",
       "match": "EV2",
       "url": "https://www.kia.rs/ev2",
-      "price_eur": null,
-      "checked": null,
-      "changed": null,
-      "status": "new",
-      "note": null,
+      "price_eur": 31999,
+      "checked": "2026-11-28",
+      "changed": "2026-11-28",
+      "status": "ok",
+      "note": "RUČNO ZAKLJUČANO 31.999 € (od 2026-11-28)",
       "pdf_match": "EV2",
       "row_anchor": "Modeli sa električnim motorom",
-      "column": 2
+      "column": 2,
+      "dealer_urls": {},
+      "lock": {
+        "price_eur": 31999,
+        "since": "2026-11-28",
+        "source": "uvoznik",
+        "note": "ručno uneo Bojan: cenovnik KIA_SRB_EV2 MY27 23.10.2026, redovna cena (akcijska 29.999 €)"
+      }
     },
     "kia-ev3": {
       "name": "Kia EV3",
       "match": "EV3",
       "url": "https://www.kia.rs/ev3",
-      "price_eur": null,
-      "checked": null,
-      "changed": null,
-      "status": "new",
-      "note": null,
+      "price_eur": 41999,
+      "checked": "2026-11-28",
+      "changed": "2026-11-28",
+      "status": "ok",
+      "note": "RUČNO ZAKLJUČANO 41.999 € (od 2026-11-28)",
       "pdf_match": "EV3",
       "row_anchor": "Modeli sa električnim motorom",
-      "column": 2
+      "column": 2,
+      "dealer_urls": {},
+      "lock": {
+        "price_eur": 41999,
+        "since": "2026-11-28",
+        "source": "uvoznik",
+        "note": "ručno uneo Bojan: cenovnik KIA_SRB_EV3 MY27 05.10.2026, redovna cena (akcijska 37.999 €)"
+      }
     },
     "kia-ev4": {
       "name": "Kia EV4",
       "match": "EV4",
       "url": "https://www.kia.rs/ev4",
-      "price_eur": null,
-      "checked": null,
-      "changed": null,
-      "status": "new",
-      "note": null,
+      "price_eur": 38999,
+      "checked": "2026-11-28",
+      "changed": "2026-11-28",
+      "status": "ok",
+      "note": "RUČNO ZAKLJUČANO 38.999 € (od 2026-11-28)",
       "pdf_match": "EV4",
       "row_anchor": "Modeli sa električnim motorom",
-      "column": 2
+      "column": 2,
+      "dealer_urls": {},
+      "lock": {
+        "price_eur": 38999,
+        "since": "2026-11-28",
+        "source": "uvoznik",
+        "note": "ručno uneo Bojan: cenovnik KIA_SRB_EV4 19.08.2026, redovna cena (akcijska 36.999 €)"
+      }
     },
     "kia-ev6": {
       "name": "Kia EV6",
       "match": "EV6",
       "url": "https://www.kia.rs/ev6",
-      "price_eur": null,
-      "checked": null,
-      "changed": null,
-      "status": "new",
-      "note": null,
+      "price_eur": 54499,
+      "checked": "2026-11-28",
+      "changed": "2026-11-28",
+      "status": "ok",
+      "note": "RUČNO ZAKLJUČANO 54.499 € (od 2026-11-28)",
       "pdf_match": "EV6",
       "row_anchor": "Modeli sa električnim motorom",
-      "column": 2
+      "column": 2,
+      "dealer_urls": {},
+      "lock": {
+        "price_eur": 54499,
+        "since": "2026-11-28",
+        "source": "uvoznik",
+        "note": "ručno uneo Bojan: cenovnik KIA_SRB_EV6 MY27 25.08.2026, redovna cena (akcijska 52.499 €)"
+      }
     },
     "kia-ev9": {
       "name": "Kia EV9",
       "match": "EV9",
       "url": "https://www.kia.rs/ev9",
-      "price_eur": null,
-      "checked": null,
-      "changed": null,
-      "status": "new",
-      "note": null,
+      "price_eur": 88999,
+      "checked": "2026-11-28",
+      "changed": "2026-11-28",
+      "status": "ok",
+      "note": "RUČNO ZAKLJUČANO 88.999 € (od 2026-11-28)",
       "pdf_match": "EV9",
       "row_anchor": "Modeli sa električnim motorom",
-      "column": 2
+      "column": 2,
+      "dealer_urls": {},
+      "lock": {
+        "price_eur": 88999,
+        "since": "2026-11-28",
+        "source": "uvoznik",
+        "note": "ručno uneo Bojan: cenovnik KIA_SRB_EV9 MY26 01.04.2026, redovna cena"
+      }
     },
     "leapmotor-b03x": {
       "name": "Leapmotor B03X",
       "match": "B03X",
       "url": "https://www.leapmotor.net/rs/b03x-full",
-      "price_eur": null,
-      "checked": null,
-      "changed": null,
-      "status": "new",
-      "note": null
+      "price_eur": 21490,
+      "checked": "2026-11-28",
+      "changed": "2026-11-28",
+      "status": "ok",
+      "note": "samo uvoznik",
+      "dealer_urls": {},
+      "source": "uvoznik"
     },
     "leapmotor-b05": {
       "name": "Leapmotor B05",
       "match": "B05",
       "url": "https://www.leapmotor.net/rs/b05-full",
-      "price_eur": null,
-      "checked": null,
-      "changed": null,
-      "status": "new",
-      "note": null
+      "price_eur": 26590,
+      "checked": "2026-11-28",
+      "changed": "2026-11-28",
+      "status": "ok",
+      "note": "samo uvoznik",
+      "dealer_urls": {},
+      "source": "uvoznik"
     },
     "leapmotor-b10": {
       "name": "Leapmotor B10",
       "match": "B10",
       "url": "https://www.leapmotor.net/rs/b10",
-      "price_eur": null,
-      "checked": null,
-      "changed": null,
-      "status": "new",
-      "note": null
+      "price_eur": 27990,
+      "checked": "2026-11-28",
+      "changed": "2026-11-28",
+      "status": "ok",
+      "note": "samo uvoznik",
+      "dealer_urls": {},
+      "source": "uvoznik"
     },
     "leapmotor-c10": {
       "name": "Leapmotor C10",
       "match": "C10",
       "url": "https://www.leapmotor.net/rs/c10",
-      "price_eur": null,
-      "checked": null,
-      "changed": null,
-      "status": "new",
-      "note": null
+      "price_eur": 31990,
+      "checked": "2026-11-28",
+      "changed": "2026-11-28",
+      "status": "ok",
+      "note": "samo uvoznik",
+      "dealer_urls": {},
+      "source": "uvoznik"
     },
     "leapmotor-t03": {
       "name": "Leapmotor T03",
       "match": "T03",
       "url": "https://www.leapmotor.net/rs/t03",
-      "price_eur": null,
-      "checked": null,
-      "changed": null,
-      "status": "new",
-      "note": null
+      "price_eur": 16990,
+      "checked": "2026-11-28",
+      "changed": "2026-11-28",
+      "status": "ok",
+      "note": "samo uvoznik",
+      "dealer_urls": {},
+      "source": "uvoznik"
     },
     "lynk-co-02": {
       "name": "Lynk & Co 02",
       "match": "02",
       "url": "https://www.lynkco-see.com/rs/vozila/02",
-      "price_eur": 26990,
-      "checked": "2026-10-15",
-      "changed": "2026-10-15",
+      "price_eur": 35990,
+      "checked": "2026-11-28",
+      "changed": "2026-11-28",
       "status": "ok",
-      "note": "početni podatak iz brands.json",
+      "note": "RUČNO ZAKLJUČANO 35.990 € (od 2026-11-28)",
       "source": "uvoznik",
       "pdf_match": "02",
       "row_anchor": "Srbija",
-      "column": 2
+      "column": 2,
+      "dealer_urls": {},
+      "lock": {
+        "price_eur": 35990,
+        "since": "2026-11-28",
+        "source": "uvoznik",
+        "note": "ručno uneo Bojan: lynkco-see.com/rs: 35.990 € - 4.000 € premijerni popust - 5.000 € subvencija = 26.990 €"
+      },
+      "price_note": "26.990 € uz premijerni popust i državnu subvenciju"
     },
     "mazda-6e": {
       "name": "Mazda 6e",
       "match": "6e",
       "url": "https://www.mazda.rs/modeli",
-      "price_eur": null,
-      "checked": null,
-      "changed": null,
-      "status": "new",
-      "note": null,
+      "price_eur": 44790,
+      "checked": "2026-11-28",
+      "changed": "2026-11-28",
+      "status": "ok",
+      "note": "samo uvoznik",
       "pdf_label": "MAZDA 6E",
-      "link_word": "konfigurator"
+      "link_word": "konfigurator",
+      "dealer_urls": {},
+      "source": "uvoznik"
     },
     "mazda-cx-6e": {
       "name": "Mazda CX-6e",
       "match": "CX-6e",
       "url": "https://www.mazda.rs/konfigurator/MAZDA%20CX-6e/5WGN/engine",
-      "price_eur": null,
-      "checked": null,
-      "changed": null,
-      "status": "new",
-      "note": null
+      "price_eur": 46150,
+      "checked": "2026-11-28",
+      "changed": "2026-11-28",
+      "status": "ok",
+      "note": "samo uvoznik",
+      "dealer_urls": {},
+      "source": "uvoznik"
     },
     "mg-mg4-electric": {
       "name": "MG4 Electric",
@@ -746,7 +966,7 @@
       "price_eur": null,
       "checked": null,
       "changed": null,
-      "status": "new",
+      "status": "skip",
       "note": null,
       "skip": "nije u ponudi na mgmotor.rs (novembar 2026)"
     },
@@ -757,7 +977,7 @@
       "price_eur": null,
       "checked": null,
       "changed": null,
-      "status": "new",
+      "status": "skip",
       "note": null,
       "skip": "nije u ponudi na mgmotor.rs (novembar 2026)"
     },
@@ -765,11 +985,13 @@
       "name": "MGS5 EV",
       "match": "MGS5 EV",
       "url": "https://www.mgmotor.rs/model/mgs5-ev",
-      "price_eur": null,
-      "checked": null,
-      "changed": null,
-      "status": "new",
-      "note": null
+      "price_eur": 29990,
+      "checked": "2026-11-28",
+      "changed": "2026-11-28",
+      "status": "ok",
+      "note": "samo uvoznik",
+      "dealer_urls": {},
+      "source": "uvoznik"
     },
     "mini-aceman": {
       "name": "MINI Aceman",
@@ -778,7 +1000,7 @@
       "price_eur": null,
       "checked": null,
       "changed": null,
-      "status": "new",
+      "status": "skip",
       "note": null,
       "skip": "nema saglasnosti brenda"
     },
@@ -789,7 +1011,7 @@
       "price_eur": null,
       "checked": null,
       "changed": null,
-      "status": "new",
+      "status": "skip",
       "note": null,
       "skip": "nema saglasnosti brenda"
     },
@@ -800,7 +1022,7 @@
       "price_eur": null,
       "checked": null,
       "changed": null,
-      "status": "new",
+      "status": "skip",
       "note": null,
       "skip": "nema saglasnosti brenda"
     },
@@ -808,53 +1030,76 @@
       "name": "Opel Astra Electric",
       "match": "Astra Electric",
       "url": "https://www.opel.rs/tools/opel-trazite-brosuru/overview.html",
-      "price_eur": null,
-      "checked": null,
-      "changed": null,
-      "status": "new",
-      "note": null,
+      "price_eur": 45090,
+      "checked": "2026-11-28",
+      "changed": "2026-11-28",
+      "status": "ok",
+      "note": "RUČNO ZAKLJUČANO 45.090 € (od 2026-11-28)",
       "pdf_match": "Astra",
       "row_anchor": "Electric",
-      "column": 1
+      "column": 1,
+      "dealer_urls": {},
+      "lock": {
+        "price_eur": 45090,
+        "since": "2026-11-28",
+        "source": "uvoznik",
+        "note": "ručno uneo Bojan: Opel_Astra_cenovnik+Sports_Tourer, Astra 5 door Start Electric"
+      }
     },
     "opel-frontera-electric": {
       "name": "Opel Frontera Electric",
       "match": "Frontera Electric",
       "url": "https://www.opel.rs/tools/opel-trazite-brosuru/overview.html",
-      "price_eur": null,
-      "checked": null,
-      "changed": null,
-      "status": "new",
-      "note": null,
+      "price_eur": 31990,
+      "checked": "2026-11-28",
+      "changed": "2026-11-28",
+      "status": "ok",
+      "note": "RUČNO ZAKLJUČANO 31.990 € (od 2026-11-28)",
       "pdf_match": "Frontera",
       "row_anchor": "Electric",
-      "column": 1
+      "column": 1,
+      "dealer_urls": {},
+      "lock": {
+        "price_eur": 31990,
+        "since": "2026-11-28",
+        "source": "uvoznik",
+        "note": "ručno uneo Bojan: Opel_Frontera_cenovnik (važi od novembra 2026), Start Electric 44 kWh"
+      }
     },
     "opel-mokka-electric": {
       "name": "Opel Mokka Electric",
       "match": "Mokka Electric",
       "url": "https://www.opel.rs/tools/opel-trazite-brosuru/overview.html",
-      "price_eur": null,
-      "checked": null,
-      "changed": null,
-      "status": "new",
-      "note": null,
+      "price_eur": 41190,
+      "checked": "2026-11-28",
+      "changed": "2026-11-28",
+      "status": "ok",
+      "note": "RUČNO ZAKLJUČANO 41.190 € (od 2026-11-28)",
       "pdf_match": "Mokka",
       "row_anchor": "Electric",
-      "column": 1
+      "column": 1,
+      "dealer_urls": {},
+      "lock": {
+        "price_eur": 41190,
+        "since": "2026-11-28",
+        "source": "uvoznik",
+        "note": "ručno uneo Bojan: Opel_Mokka_cenovnik (važi od novembra 2026), Start Electric"
+      }
     },
     "peugeot-e-2008": {
       "name": "Peugeot e-2008",
       "match": "e-2008",
       "url": "https://www.peugeot.rs/alati/brosure.html",
-      "price_eur": null,
-      "checked": null,
-      "changed": null,
-      "status": "new",
-      "note": null,
+      "price_eur": 44090,
+      "checked": "2026-11-28",
+      "changed": "2026-11-28",
+      "status": "ok",
+      "note": "samo uvoznik",
       "pdf_match": "2008",
       "row_anchor": "ELEKTRO",
-      "column": "min"
+      "column": "min",
+      "dealer_urls": {},
+      "source": "uvoznik"
     },
     "peugeot-e-208": {
       "name": "Peugeot e-208",
@@ -863,24 +1108,27 @@
       "price_eur": null,
       "checked": null,
       "changed": null,
-      "status": "new",
-      "note": null,
+      "status": "not-found",
+      "note": "html, cenovnik se bira po naslovu; pregledano linkova: 2",
       "pdf_match": "208",
       "row_anchor": "ELEKTRO",
-      "column": "min"
+      "column": "min",
+      "dealer_urls": {}
     },
     "peugeot-e-3008": {
       "name": "Peugeot e-3008",
       "match": "e-3008",
       "url": "https://www.peugeot.rs/alati/brosure.html",
-      "price_eur": null,
-      "checked": null,
-      "changed": null,
-      "status": "new",
-      "note": null,
+      "price_eur": 56590,
+      "checked": "2026-11-28",
+      "changed": "2026-11-28",
+      "status": "ok",
+      "note": "samo uvoznik",
       "pdf_match": "3008",
       "row_anchor": "ELEKTRO",
-      "column": "min"
+      "column": "min",
+      "dealer_urls": {},
+      "source": "uvoznik"
     },
     "peugeot-e-308": {
       "name": "Peugeot e-308",
@@ -889,289 +1137,402 @@
       "price_eur": null,
       "checked": null,
       "changed": null,
-      "status": "new",
-      "note": null,
+      "status": "not-found",
+      "note": "html, cenovnik se bira po naslovu; pregledano linkova: 1",
       "pdf_match": "308",
       "row_anchor": "ELEKTRO",
-      "column": "min"
+      "column": "min",
+      "dealer_urls": {}
     },
     "porsche-cayenne-turbo-electric": {
       "name": "Porsche Cayenne Turbo Electric",
       "match": "Cayenne Turbo Electric",
       "url": "https://finder.porsche.com/rs/sr-RS/search?condition=new",
-      "price_eur": null,
-      "checked": null,
-      "changed": null,
-      "status": "new",
-      "note": null,
+      "price_eur": 209372,
+      "checked": "2026-11-28",
+      "changed": "2026-11-28",
+      "status": "ok",
+      "note": "RUČNO ZAKLJUČANO 209.372 € (od 2026-11-28)",
       "multi": true,
-      "source_override": "dileri"
+      "source_override": "lager",
+      "dealer_urls": {},
+      "lock": {
+        "price_eur": 209372,
+        "since": "2026-11-28",
+        "source": "lager",
+        "note": "ručno uneo Bojan: finder.porsche.com, vozilo sa zaliha, Porsche Center Belgrade"
+      }
     },
     "porsche-macan-4": {
       "name": "Porsche Macan 4",
       "match": "Macan 4",
       "url": "https://finder.porsche.com/rs/sr-RS/search?condition=new",
-      "price_eur": null,
-      "checked": null,
-      "changed": null,
-      "status": "new",
-      "note": null,
+      "price_eur": 113913,
+      "checked": "2026-11-28",
+      "changed": "2026-11-28",
+      "status": "ok",
+      "note": "RUČNO ZAKLJUČANO 113.913 € (od 2026-11-28)",
       "multi": true,
-      "source_override": "dileri"
+      "source_override": "lager",
+      "dealer_urls": {},
+      "lock": {
+        "price_eur": 113913,
+        "since": "2026-11-28",
+        "source": "lager",
+        "note": "ručno uneo Bojan: finder.porsche.com, vozilo sa zaliha, Porsche Center Belgrade"
+      }
     },
     "porsche-macan-4s": {
       "name": "Porsche Macan 4S",
       "match": "Macan 4S",
       "url": "https://finder.porsche.com/rs/sr-RS/search?condition=new",
-      "price_eur": null,
-      "checked": null,
-      "changed": null,
-      "status": "new",
-      "note": null,
+      "price_eur": 127302,
+      "checked": "2026-11-28",
+      "changed": "2026-11-28",
+      "status": "ok",
+      "note": "RUČNO ZAKLJUČANO 127.302 € (od 2026-11-28)",
       "multi": true,
-      "source_override": "dileri"
+      "source_override": "lager",
+      "dealer_urls": {},
+      "lock": {
+        "price_eur": 127302,
+        "since": "2026-11-28",
+        "source": "lager",
+        "note": "ručno uneo Bojan: finder.porsche.com, vozilo sa zaliha, Porsche Center Belgrade"
+      }
     },
     "porsche-taycan-4": {
       "name": "Porsche Taycan 4",
       "match": "Taycan 4",
       "url": "https://finder.porsche.com/rs/sr-RS/search?condition=new",
-      "price_eur": null,
-      "checked": null,
-      "changed": null,
-      "status": "new",
-      "note": null,
+      "price_eur": 144788,
+      "checked": "2026-11-28",
+      "changed": "2026-11-28",
+      "status": "ok",
+      "note": "RUČNO ZAKLJUČANO 144.788 € (od 2026-11-28)",
       "multi": true,
-      "source_override": "dileri"
+      "source_override": "lager",
+      "dealer_urls": {},
+      "lock": {
+        "price_eur": 144788,
+        "since": "2026-11-28",
+        "source": "lager",
+        "note": "ručno uneo Bojan: finder.porsche.com, Taycan 4 Black Edition sa zaliha, Porsche Center Belgrade"
+      }
     },
     "renault-4-e-tech": {
       "name": "Renault 4 E-Tech",
       "match": "Renault 4",
       "url": "https://cdn.group.renault.com/ren/rs/cenovnik/renault4-pricelist.pdf.asset.pdf/955fb7ad89.pdf",
-      "price_eur": null,
-      "checked": null,
-      "changed": null,
-      "status": "new",
-      "note": null,
+      "price_eur": 30990,
+      "checked": "2026-11-28",
+      "changed": "2026-11-28",
+      "status": "ok",
+      "note": "samo uvoznik",
       "column": 3,
-      "row_anchor": "električna energija"
+      "row_anchor": "električna energija",
+      "dealer_urls": {},
+      "source": "uvoznik"
     },
     "renault-5-e-tech": {
       "name": "Renault 5 E-Tech",
       "match": "Renault 5",
-      "url": "https://www.renault.rs/CountriesData/Serbia/images/pdf/pricelist/renault-5-pricelist.pdf",
-      "price_eur": null,
-      "checked": null,
-      "changed": null,
-      "status": "new",
-      "note": null,
-      "column": 3,
-      "row_anchor": "električna energija"
+      "url": "https://www.renault.rs/",
+      "price_eur": 28990,
+      "checked": "2026-11-28",
+      "changed": "2026-11-28",
+      "status": "ok",
+      "note": "RUČNO ZAKLJUČANO 28.990 € (od 2026-11-28)",
+      "dealer_urls": {},
+      "lock": {
+        "price_eur": 28990,
+        "since": "2026-11-28",
+        "source": "uvoznik",
+        "note": "ručno uneo Bojan: renault.rs, naša vozila: Renault 5 od 28.990 €"
+      },
+      "multi": true
     },
     "renault-twingo-e-tech": {
       "name": "Renault Twingo E-Tech",
       "match": "Twingo",
-      "url": "https://www.renault.rs/CountriesData/Serbia/images/pdf/pricelist/twingo-pricelist.pdf",
-      "price_eur": null,
-      "checked": null,
-      "changed": null,
-      "status": "new",
-      "note": null,
-      "row_anchor": "električna energija",
-      "column": 3
+      "url": "https://www.renault.rs/",
+      "price_eur": 19990,
+      "checked": "2026-11-28",
+      "changed": "2026-11-28",
+      "status": "ok",
+      "note": "RUČNO ZAKLJUČANO 19.990 € (od 2026-11-28)",
+      "dealer_urls": {},
+      "lock": {
+        "price_eur": 19990,
+        "since": "2026-11-28",
+        "source": "uvoznik",
+        "note": "ručno uneo Bojan: renault.rs, naša vozila: Twingo od 19.990 €"
+      },
+      "multi": true
     },
     "skoda-elroq": {
       "name": "Škoda Elroq",
       "match": "Elroq",
-      "url": null,
-      "price_eur": null,
-      "checked": null,
-      "changed": null,
-      "status": "new",
-      "note": null
+      "url": "https://www.skoda-auto.rs/kontakti/cenovnik",
+      "price_eur": 41900,
+      "checked": "2026-11-28",
+      "changed": "2026-11-28",
+      "status": "ok",
+      "note": "RUČNO ZAKLJUČANO 41.900 € (od 2026-11-28)",
+      "dealer_urls": {
+        "autocacak-promet.rs": "https://www.autocacak-promet.rs/models/elroq/elroq.php",
+        "skoda-alpros.rs": "https://skoda-alpros.rs/skoda-automobil/novi-skoda-elroq/",
+        "autocentarstojanovic.rs": "https://autocentarstojanovic.rs/automobili/elroq/",
+        "intersrem.co.rs": "https://www.intersrem.co.rs/elroq/",
+        "aks-drive.co.rs": "https://www.aks-drive.co.rs/modeli/elroq.html"
+      },
+      "source": "dileri",
+      "lock": {
+        "price_eur": 41900,
+        "since": "2026-11-28",
+        "source": "uvoznik",
+        "note": "ručno uneo Bojan: skoda-auto.rs/kontakti/cenovnik, Elroq MY2027 Essence 60"
+      },
+      "pdf_label": "Elroq",
+      "link_word": "preuzmi|doc|cenovnik"
     },
     "skoda-enyaq": {
       "name": "Škoda Enyaq",
       "match": "Enyaq",
-      "url": null,
-      "price_eur": null,
-      "checked": null,
-      "changed": null,
-      "status": "new",
-      "note": null
+      "url": "https://www.skoda-auto.rs/kontakti/cenovnik",
+      "price_eur": 47300,
+      "checked": "2026-11-28",
+      "changed": "2026-11-28",
+      "status": "ok",
+      "note": "RUČNO ZAKLJUČANO 47.300 € (od 2026-11-28)",
+      "dealer_urls": {
+        "autocentarstojanovic.rs": "https://autocentarstojanovic.rs/automobili/enyaq/",
+        "aks-drive.co.rs": "https://www.aks-drive.co.rs/modeli/Enyaq.html"
+      },
+      "source": "dileri",
+      "lock": {
+        "price_eur": 47300,
+        "since": "2026-11-28",
+        "source": "uvoznik",
+        "note": "ručno uneo Bojan: skoda-auto.rs/kontakti/cenovnik, Novi Enyaq MY2027 Selection 60"
+      },
+      "pdf_label": "Enyaq",
+      "link_word": "preuzmi|doc|cenovnik"
     },
     "skoda-enyaq-coupe": {
       "name": "Škoda Enyaq Coupé",
       "match": "Enyaq Coupé",
-      "url": null,
-      "price_eur": null,
-      "checked": null,
-      "changed": null,
-      "status": "new",
-      "note": null
+      "url": "https://www.skoda-auto.rs/kontakti/cenovnik",
+      "price_eur": 49800,
+      "checked": "2026-11-28",
+      "changed": "2026-11-28",
+      "status": "ok",
+      "note": "RUČNO ZAKLJUČANO 49.800 € (od 2026-11-28)",
+      "dealer_urls": {
+        "skoda-alpros.rs": "https://skoda-alpros.rs/skoda-automobil/skoda-enyaq-coupe",
+        "autocentarstojanovic.rs": "https://autocentarstojanovic.rs/automobili/enyaq-coupe/",
+        "intersrem.co.rs": "https://www.intersrem.co.rs/enyaq/",
+        "aks-drive.co.rs": "https://www.aks-drive.co.rs/modeli/enyaq-coupe.html"
+      },
+      "source": "dileri",
+      "lock": {
+        "price_eur": 49800,
+        "since": "2026-11-28",
+        "source": "uvoznik",
+        "note": "ručno uneo Bojan: skoda-auto.rs/kontakti/cenovnik, Novi Enyaq Coupé MY2027 Selection 60"
+      },
+      "pdf_label": "Enyaq Coupé",
+      "link_word": "preuzmi|doc|cenovnik"
     },
     "suzuki-e-vitara": {
       "name": "Suzuki e Vitara",
       "match": "e Vitara",
       "url": "https://suzuki-novisad.rs/modeli/evitara/",
-      "price_eur": null,
-      "checked": null,
-      "changed": null,
-      "status": "new",
-      "note": null,
-      "source_override": "dileri"
+      "price_eur": 26250,
+      "checked": "2026-11-28",
+      "changed": "2026-11-28",
+      "status": "ok",
+      "note": "samo uvoznik",
+      "source_override": "dileri",
+      "dealer_urls": {},
+      "source": "dileri"
     },
     "toyota-bz4x": {
       "name": "Toyota bZ4X",
       "match": "bZ4X",
       "url": "https://www.toyota.rs/new-cars/bz4x",
-      "price_eur": null,
-      "checked": null,
-      "changed": null,
-      "status": "new",
-      "note": null
+      "price_eur": 40490,
+      "checked": "2026-11-28",
+      "changed": "2026-11-28",
+      "status": "ok",
+      "note": "samo uvoznik",
+      "dealer_urls": {},
+      "source": "uvoznik"
     },
     "toyota-bz4x-touring": {
       "name": "Toyota bZ4X Touring",
       "match": "bZ4X Touring",
       "url": "https://www.toyota.rs/new-cars/bz4x-touring",
-      "price_eur": null,
-      "checked": null,
-      "changed": null,
-      "status": "new",
-      "note": null
+      "price_eur": 47490,
+      "checked": "2026-11-28",
+      "changed": "2026-11-28",
+      "status": "ok",
+      "note": "samo uvoznik",
+      "dealer_urls": {},
+      "source": "uvoznik"
     },
     "toyota-c-hr-plus": {
       "name": "Toyota C-HR+",
       "match": "C-HR+",
       "url": "https://www.toyota.rs/new-cars/toyota-c-hr-plus",
-      "price_eur": null,
-      "checked": null,
-      "changed": null,
-      "status": "new",
-      "note": null
+      "price_eur": 38990,
+      "checked": "2026-11-28",
+      "changed": "2026-11-28",
+      "status": "ok",
+      "note": "samo uvoznik",
+      "dealer_urls": {},
+      "source": "uvoznik"
     },
     "volkswagen-id-3-neo": {
       "name": "Volkswagen ID.3 Neo",
       "match": "ID.3 Neo",
       "url": "https://www.volkswagen.rs/modeli-i-konfigurator/svi-modeli?FUEL=Elektro",
-      "price_eur": null,
-      "checked": null,
-      "changed": null,
-      "status": "new",
-      "note": null,
-      "multi": true
+      "price_eur": 38826,
+      "checked": "2026-11-28",
+      "changed": "2026-11-28",
+      "status": "ok",
+      "note": "samo uvoznik",
+      "multi": true,
+      "dealer_urls": {},
+      "source": "uvoznik"
     },
     "volkswagen-id-4": {
       "name": "Volkswagen ID.4",
       "match": "ID.4",
       "url": "https://www.volkswagen.rs/modeli-i-konfigurator/svi-modeli?FUEL=Elektro",
-      "price_eur": null,
-      "checked": null,
-      "changed": null,
-      "status": "new",
-      "note": null,
-      "multi": true
+      "price_eur": 41674,
+      "checked": "2026-11-28",
+      "changed": "2026-11-28",
+      "status": "ok",
+      "note": "samo uvoznik",
+      "multi": true,
+      "dealer_urls": {},
+      "source": "uvoznik"
     },
     "volkswagen-id-5": {
       "name": "Volkswagen ID.5",
       "match": "ID.5",
       "url": "https://www.volkswagen.rs/modeli-i-konfigurator/svi-modeli?FUEL=Elektro",
-      "price_eur": null,
-      "checked": null,
-      "changed": null,
-      "status": "new",
-      "note": null,
-      "multi": true
+      "price_eur": 52565,
+      "checked": "2026-11-28",
+      "changed": "2026-11-28",
+      "status": "ok",
+      "note": "samo uvoznik",
+      "multi": true,
+      "dealer_urls": {},
+      "source": "uvoznik"
     },
     "volkswagen-id-7": {
       "name": "Volkswagen ID.7",
       "match": "ID.7",
       "url": "https://www.volkswagen.rs/modeli-i-konfigurator/svi-modeli?FUEL=Elektro",
-      "price_eur": null,
-      "checked": null,
-      "changed": null,
-      "status": "new",
-      "note": null,
-      "multi": true
+      "price_eur": 56849,
+      "checked": "2026-11-28",
+      "changed": "2026-11-28",
+      "status": "ok",
+      "note": "samo uvoznik",
+      "multi": true,
+      "dealer_urls": {},
+      "source": "uvoznik"
     },
     "volkswagen-id-polo": {
       "name": "Volkswagen ID. Polo",
       "match": "ID. Polo",
       "url": "https://www.volkswagen.rs/modeli-i-konfigurator/svi-modeli?FUEL=Elektro",
-      "price_eur": null,
-      "checked": null,
-      "changed": null,
-      "status": "new",
-      "note": null,
-      "multi": true
+      "price_eur": 24995,
+      "checked": "2026-11-28",
+      "changed": "2026-11-28",
+      "status": "ok",
+      "note": "samo uvoznik",
+      "multi": true,
+      "dealer_urls": {},
+      "source": "uvoznik"
     },
     "volvo-es90": {
       "name": "Volvo ES90",
       "match": "ES90",
       "url": "https://beograd.volvocars.rs/akcijska_ponuda/details?series=recharge",
-      "price_eur": null,
-      "checked": null,
-      "changed": null,
-      "status": "new",
-      "note": null,
+      "price_eur": 66140,
+      "checked": "2026-11-28",
+      "changed": "2026-11-28",
+      "status": "ok",
+      "note": "samo uvoznik",
       "multi": true,
       "extra_sources": [
         {
           "label": "volvocentar.rs (zalihe)",
           "url": "https://www.volvocentar.rs/volvo_sa_zalihe"
         }
-      ]
+      ],
+      "dealer_urls": {},
+      "source": "uvoznik"
     },
     "volvo-ex30": {
       "name": "Volvo EX30",
       "match": "EX30",
       "url": "https://beograd.volvocars.rs/akcijska_ponuda/details?series=recharge",
-      "price_eur": null,
-      "checked": null,
-      "changed": null,
-      "status": "new",
-      "note": null,
+      "price_eur": 34990,
+      "checked": "2026-11-28",
+      "changed": "2026-11-28",
+      "status": "ok",
+      "note": "samo uvoznik",
       "multi": true,
       "extra_sources": [
         {
           "label": "volvocentar.rs (zalihe)",
           "url": "https://www.volvocentar.rs/volvo_sa_zalihe"
         }
-      ]
+      ],
+      "dealer_urls": {},
+      "source": "uvoznik"
     },
     "volvo-ex60": {
       "name": "Volvo EX60",
       "match": "EX60",
       "url": "https://beograd.volvocars.rs/akcijska_ponuda/details?series=recharge",
-      "price_eur": null,
-      "checked": null,
-      "changed": null,
-      "status": "new",
-      "note": null,
+      "price_eur": 62213,
+      "checked": "2026-11-28",
+      "changed": "2026-11-28",
+      "status": "ok",
+      "note": "samo uvoznik",
       "multi": true,
       "extra_sources": [
         {
           "label": "volvocentar.rs (zalihe)",
           "url": "https://www.volvocentar.rs/volvo_sa_zalihe"
         }
-      ]
+      ],
+      "dealer_urls": {},
+      "source": "uvoznik"
     },
     "volvo-ex90": {
       "name": "Volvo EX90",
       "match": "EX90",
       "url": "https://beograd.volvocars.rs/akcijska_ponuda/details?series=recharge",
-      "price_eur": null,
-      "checked": null,
-      "changed": null,
-      "status": "new",
-      "note": null,
+      "price_eur": 79287,
+      "checked": "2026-11-28",
+      "changed": "2026-11-28",
+      "status": "ok",
+      "note": "samo uvoznik",
       "multi": true,
       "extra_sources": [
         {
           "label": "volvocentar.rs (zalihe)",
           "url": "https://www.volvocentar.rs/volvo_sa_zalihe"
         }
-      ]
+      ],
+      "dealer_urls": {},
+      "source": "uvoznik"
     }
   }
 }

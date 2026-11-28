@@ -129,16 +129,19 @@ export const byRangeDesc = (ids: string[]) => [...ids].sort((a, b) => (models[b]
 
 /** Price footnote: shown only when a price exists and was checked within PRICE_MAX_AGE_DAYS (scripts/update_prices.py, monthly). */
 export const PRICE_MAX_AGE_DAYS = 120;
-export interface Price { eur: number; checked: string; changed: string | null; source: 'uvoznik' | 'dileri' | null }
+export interface Price { eur: number; checked: string; changed: string | null; source: 'uvoznik' | 'dileri' | 'lager' | null; note: string | null }
 export function priceOf(id: string, today = new Date()): Price | null {
   const p = (pricesJson as any).models[id];
   if (!p || !p.price_eur || !p.checked) return null;
-  // a price set by hand ("lock") is dated by the day it was set, not by the monthly check
+  // a price set by hand ("lock") is dated by the day it was seen, not by the monthly check, and it ages from that day:
+  // a hand-entered price older than PRICE_MAX_AGE_DAYS disappears until it is entered again
   const day: string = p.lock?.since || p.checked;
-  const age = (today.getTime() - new Date(p.checked + 'T00:00:00Z').getTime()) / 86400000;
+  const age = (today.getTime() - new Date(day + 'T00:00:00Z').getTime()) / 86400000;
   if (age > PRICE_MAX_AGE_DAYS) return null;
-  const source = p.lock ? null : p.source === 'dileri' ? 'dileri' : p.source === 'uvoznik' || !p.source ? 'uvoznik' : null;
-  return { eur: p.lock?.price_eur ?? p.price_eur, checked: day, changed: p.changed ?? null, source };
+  const src = p.lock ? p.lock.source : p.source || 'uvoznik';
+  const source = src === 'uvoznik' || src === 'dileri' || src === 'lager' ? src : null;
+  // price_note: e.g. "sa uračunatom državnom subvencijom" - written right after the price
+  return { eur: p.lock?.price_eur ?? p.price_eur, checked: day, changed: p.changed ?? null, source, note: p.price_note || null };
 }
 /** Day the model page last changed in substance (price change), for the sitemap; null = unknown. */
 export const changedOf = (id: string): string | null => (pricesJson as any).models[id]?.changed ?? null;
