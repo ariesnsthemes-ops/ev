@@ -44,7 +44,7 @@ const dimRows: [string, string | null | undefined][] = [
 specs.push(...dimRows.filter(([, v]) => v));
 const keys: [string, string][] = [['DOMET (WLTP)', rangeTxt(m) || 'Na upit'], ['BATERIJA', kwhTxt(m) || 'Na upit'], ['KLASA', m.cls || 'Na upit'], ['POGON', 'Električni']];
 const rel = b.models.filter((i) => i !== mid);
-// "Slični modeli": 4 models of OTHER brands, same class (SUV, hečbek…) first, then the closest by price (both known)
+// "Slični modeli": 4 models of OTHER brands (CSS shows 3 in a 3-column or 1-column grid, all 4 in the 2-column grid, so no row is half empty), same class (SUV, hečbek…) first, then the closest by price (both known)
 // or else by range; only if fewer than 4 share the class, the closest of other classes fill the rest
 const near = (i: string) => {
   const o = models[i], pa = price?.eur, pb = priceOf(i)?.eur;
@@ -129,7 +129,7 @@ const relHtml = rel.length ? rel.map((i) => card(i, pre)).join('')
   <section class="sec alt">
     <div class="wrap">
       <div class="head"><div><h2 style="font-size:clamp(24px,2.6vw,32px)">Slični električni modeli drugih brendova</h2></div><a class="link" href="../modeli">Svi modeli →</a></div>
-      <div class="models"><Fragment set:html={similar.map((i) => card(i, pre)).join('')} /></div>
+      <div class="models sim"><Fragment set:html={similar.map((i) => card(i, pre)).join('')} /></div>
     </div>
   </section>
 
