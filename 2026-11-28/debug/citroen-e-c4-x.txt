@@ -155,7 +155,7 @@ https://www.citroen.rs/modeli/novi-c5-aircross.html | NOVI C5 AIRCROSS |
 https://www.citroen.rs/modeli/c5-x.html | C5 X | 
 https://www.citroen.rs/modeli/nov-c3-van.html | C3 VAN | 
 https://www.citroen.rs/modeli/novi-e-c3-van.html | Ë-C3 VAN | 
-https://www.citroen.rs/modeli/new-berlingo-van.html | NOVI BERLINGO VAN | 
+https://www.citroen.rs/modeli/novi-berlingo-furgon.html | NOVI BERLINGO VAN | 
 https://www.citroen.rs/modeli/novi-e-berlingo-furgon.html | NOVI Ë-BERLINGO VAN | 
 https://www.citroen.rs/modeli/novi-jumpy.html | NOVI JUMPY | 
 https://www.citroen.rs/modeli/novi-e-Jumpy.html | NOVI Ë-JUMPY | 
@@ -174,7 +174,7 @@ https://www.citroen.rs/modeli/novi-c5-aircross.html | NOVI    NOVI C5 AIRCROSS |
 https://www.citroen.rs/modeli/c5-x.html | C5 X | Vozila
 https://www.citroen.rs/modeli/nov-c3-van.html | NOVI    C3 VAN | Vozila
 https://www.citroen.rs/modeli/novi-e-c3-van.html | NOVI    Ë-C3 VAN | Vozila
-https://www.citroen.rs/modeli/new-berlingo-van.html | NOVI    NOVI BERLINGO VAN | Vozila
+https://www.citroen.rs/modeli/novi-berlingo-furgon.html | NOVI    NOVI BERLINGO VAN | Vozila
 https://www.citroen.rs/modeli/novi-e-berlingo-furgon.html | NOVI    NOVI Ë-BERLINGO VAN | Vozila
 https://www.citroen.rs/modeli/novi-jumpy.html | NOVI    NOVI JUMPY | Vozila
 https://www.citroen.rs/modeli/novi-e-Jumpy.html | NOVI    NOVI Ë-JUMPY | Vozila

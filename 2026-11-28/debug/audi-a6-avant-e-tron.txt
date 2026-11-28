@@ -1,188 +1,64 @@
 # audi-a6-avant-e-tron  2026-11-28
 
-izvor uvoznik: https://www.audi.rs/elektromobilnost/svi-elektro-modeli-audi?categories=electric -> not-found: html, model "A6 Avant e-tron" nije pronađen pored cene
+izvor uvoznik: https://konfigurator.audi.rs/cc-rs/sr_RS_AUDI23/A/auv/444?variant=A6A%20E-TRON -> ok: html, uz "od/cena"
 izvor porsche-ada.rs: None -> no-url: model nije pronađen na sajtu
 
 ====================================================================================================
-https://www.audi.rs/elektromobilnost/svi-elektro-modeli-audi?categories=electric
-[html, 3051 znakova]
-Skip to main content
-Skip to main search
-Skip to footer
-Modeli
-E-mobilnost
-Saveti i kupovina
-Servis i oprema
-Audi svet
-Stories of Progress
-E-mobilnost
-Svi elektro modeli Audi
-
-Pregled
-
-Svi elektro modeli Audi
-
-Punjenje
-
-Domet
-
-Održivost
-
-Svi elektro modeli na prvi pogled
-
-Odani sloganu "Vorsprung durch Technik" - sa dinamičnim dizajnom, efikasnim pogonom i pionirskim tehnologijama.
-
-Pronađite svoj Audi!
-
-Elektro modeli
-Modeli
-A2 e-tron
-A3
-A5
-A6
-A6 e-tron
-A8
-Q3
-Q4 e-tron
-Q5
-Q6 e-tron
-Q7
-Q8
-e-tron GT
-Q9
-Tip automobila
-Elektro
-Compact
-Sportback
-Limuzina
-Avant
-Sportski auto
-Hybrid
-Allroad quattro
-SUV
-Kupe
-Cena
-
-up to 250.000,00 €
-
-Price filter
-250.000,00 €
-25.000,00 €
-250.000,00 €
-CO₂
-
-up to 320 g/km
-
-CO₂ filter
-320 g/km
-160 g/km
-320 g/km
-Resetovati filter
-
-Results (8)
-
-A2 e-tron
-
-od 34.900,00 €
-
-Potrošnja energije kombinovano: 13,67-14,67 kWh/100 km
-Co₂-emisija kombinovano: 0 g/km
-Saznajte više
-Konfigurator
+https://konfigurator.audi.rs/cc-rs/sr_RS_AUDI23/A/auv/444?variant=A6A%20E-TRON
+[html, 2246 znakova]
+Model
+Linija opreme
+Motor/Pogon
+Dizajn
+Oprema
+Moj Audi
+Linija opreme
+Uporediti
+FILTRIRATI
 A6 Avant e-tron
-Potrošnja energije kombinovano: 14,3-15,61 kWh/100 km
-Co₂-emisija kombinovano: 0 g/km
-Saznajte više
-Konfigurator
-A6 Sportback e-tron
-Potrošnja energije kombinovano: 13,51-14,73 kWh/100 km
-Co₂-emisija kombinovano: 0 g/km
-Saznajte više
-Q4 SUV e-tron
+Istaknuta oprema
+Detalji vozila
+⁠
+Elektro
+Zadnja vuča / quattro®
+od 70.567,- EUR
+od 966,- EUR mesečno
+⁠
+S6 Avant e-tron
+Istaknuta oprema
+Detalji vozila
+⁠
+Elektro
+quattro®
+od 102.872,- EUR
+od 1.409,- EUR mesečno
+⁠
 
-od 56.768,00 €
+U retkim slučajevima postoji mogućnost da cene nisu aktuelne. Molimo kontaktirajte Vašeg trgovca za detaljnu kalkulaciju cene. Zadržavamo pravo promena u modelima, varijantama opreme, konstrukciji, opremi, tehničkim podacima, cenama i greškama prilikom unosa podataka. Prikazana vozila u nekim slučajevima prikazuju dodatnu opremu koju je moguće naručiti uz doplatu i koja nije dostupna za sve varijante modela. Molimo Vas informišite se pre zaključivanja ugovora o dodatnoj i serijskoj opremi kao i o tačnoj ceni vozila. Sve navedene cene su neobavezujuće, maloprodajne cene i uključuju PDV.
 
-Potrošnja energije kombinovano: 15,79-16,75 kWh/100 km
-Co₂-emisija kombinovano: 0 g/km
-Saznajte više
-Q4 Sportback e-tron
 
-od 58.803,00 €
 
-Potrošnja energije kombinovano: 15,39-16,34 kWh/100 km
-Co₂-emisija kombinovano: 0 g/km
-Saznajte više
-Q6 SUV e-tron
 
-od 72.489,00 €
+Od 1. septembra 2017 nova vozila prolaze širom sveta usaglašenu metodu ispitivanja za putnička i laka komercijalna vozila (World Harmonised Light Vehicle Test Procedure, WLTP), nova, realnija metoda ispitivanja za merenje potrošnje goriva i CO2 emisije. Od 1. septembra 2018. WLTP je zamenio prethodne metode ispitivanja, (novi evropski ciklus vožnje NEDC). Tokom ove prelazne faze u WLTP, NEDC vrednosti su i dalje zakonski obavezujuće. Zbog realnijih uslova testa, izmerene vrednosti nakon WLTP, potrošnja goriva i emisija CO2 u mnogim slučajevima su veće od NEDC vrednosti. Više informacija o WLTP pogledajte na www.audi.at/kundenbereich/audi-service/umwelt-technik/wltp ili kod ovlašćenih dilera.
 
-Potrošnja energije kombinovano: 16,5-16,83 kWh/100 km
-Co₂-emisija kombinovano: 0 g/km
-Saznajte više
-Konfigurator
-e-tron GT quattro
-
-od 116.147,00 €
-
-Potrošnja energije kombinovano: 18,17-18,46 kWh/100 km
-Co₂-emisija kombinovano: 0 g/km
-Više informacija
-RS e-tron GT
-
-od 155.746,00 €
-
-Potrošnja energije kombinovano: 18,6-18,98 kWh/100 km
-Co₂-emisija kombinovano: 0 g/km
-Više informacija
-
-Punjenje
-
-Saznajte više
-
-E pogon
-
-Saznajte više
-
-E mobilnost
-
-Saznajte više
-Modeli
-Svi modeli
-Audi sport modeli
-Elektro modeli
-E-Mobilnost
-Odmah dostupno
-Saveti i kupovina
-Finasiranje
-Aktuelne Audi akcije
-Polovna vozila Das WeltAuto
-Audi varijante karoserije
-Cenovnici i katalozi
-Audi video uputstva
-Servis i oprema
-Pretraga partnera
-Audi originalna oprema
-Audi servis
-myAudi
-Audi digitalne usluge
-Audi connect
-Uputstvo za hitne službe
-Audi svet
-Karijera Audi
-Audi u Srbiji
-Podrška
-Vodič o ekonomičnosti potrošnje goriva i emisiji CO2
-Izjave o usaglašenosti
-Kontakt
-Sistem uzbunjivanja - Whistleblower system
-@2026 Porsche SCG d.o.o.
-Copyright
-Zaštita podataka
+A6 Avant e-tron
+A6 Avant e-tron
+Ukupna cena
+70.567,- EUR
+Mes. od
+od 966,- EUR mesečno
+⁠
+Dalje
 Impressum
-Pravno obaveštenje
-Smernice za Cookies
-Zaštita uzbunjivača
+⁠
+Copyright
+⁠
 Informacije o bezbednosti proizvoda
+⁠
+Zaštita podataka
+⁠
+Smernice za cookies
+⁠
 Користимо колачиће како бисмо омогућили исправан рад веб локације, прилагођавање садржаја и огласа, пружање функција за друштвене мреже и анализу саобраћаја. Информације о томе како користите нашу веб локацију делимо с партнерима за друштвене мреже, оглашавање и аналитику.
 01_Strogo potrebni kolačići
 Увек активно
@@ -192,166 +68,13 @@ Informacije o bezbednosti proizvoda
 Сачувај изборе Прихвати све колачиће
 
 --- linkovi (href | tekst | naslov kartice) ---
-https://www.audi.rs/elektromobilnost/svi-elektro-modeli-audi?categories=electric#mainContent | Skip to main content | Svi elektro modeli na prvi pogled
-https://www.audi.rs/elektromobilnost/svi-elektro-modeli-audi?categories=electric#mainSearch | Skip to main search | Svi elektro modeli na prvi pogled
-https://www.audi.rs/elektromobilnost/svi-elektro-modeli-audi?categories=electric#footer | Skip to footer | Svi elektro modeli na prvi pogled
-https://www.audi.rs/ |  | Svi elektro modeli na prvi pogled
-https://www.audi.rs/modeli/svi-modeli |  | 
-https://www.audi.rs/modeli/Audi-Q-modeli |  | 
-https://www.audi.rs/modeli/audi-e-vozila |  | 
-https://www.audi.rs/modeli/audi-sport-modeli |  | 
-https://www.audi.rs/modeli/quattro |  | 
-https://www.dasweltauto.rs/s/audi |  | 
-https://odmah-dostupno.audi.rs/ |  | 
-https://groupcms-services-api.porsche-holding.com/urls/cc/A/rs?modelCode=494&variant=A5+SB |  | 
-https://www.audi.rs/elektromobilnost/pregled |  | 
-https://www.audi.rs/elektromobilnost/svi-elektro-modeli-audi |  | 
-https://www.audi.rs/elektromobilnost/punjenje |  | 
-https://www.audi.rs/elektromobilnost/domet |  | 
-https://www.audi.rs/elektromobilnost/odrzivost |  | 
-https://www.audi.rs/saveti-i-kupovina/pregled |  | 
-https://www.audi.rs/saveti-i-kupovina/finansiranje |  | 
-https://groupcms-services-api.porsche-holding.com/urls/cc/A/rs? |  | 
-https://groupcms-services-api.porsche-holding.com/urls/svn/A/rs? |  | 
-https://www.dasweltauto.rs/ |  | 
-https://www.audi.rs/saveti-i-kupovina/akcije-i-ponude |  | 
-https://www.audi.rs/saveti-i-kupovina/audi-rok-isporuke |  | 
-https://www.audi.rs/saveti-i-kupovina/audi-video-uputstva |  | 
-https://www.audi.rs/kontakt/info-materijal/cenovnici-pdf |  | 
-https://www.audi.rs/kontakt/pretraga-partnera |  | 
-https://www.audi.rs/servis-i-oprema/pregled |  | 
-https://www.audi.rs/servis-i-oprema/akcije-i-saveti |  | 
-https://www.audi.rs/servis-i-oprema/audi-servis |  | 
-https://www.audi.rs/servis-i-oprema/audi-servis/my-audi |  | 
-https://www.audi.rs/servis-i-oprema/audi-servis/audi-originalna-oprema |  | 
-https://www.audi.rs/servis-i-oprema/audi-servis/audi-digitalne-usluge |  | 
-https://www.audi.rs/servis-i-oprema/audi-servis/garancija |  | 
-https://www.audi.rs/servis-i-oprema/uputstvo-za-hitne-sluzbe |  | 
-https://www.audi.rs/servis-i-oprema/software-updates |  | 
-https://www.audi.rs/audi-svet/f1-revolut |  | 
-https://www.audi.rs/audi-svet/audi-svet-pregled |  | 
-https://experience.audi.at/event |  | 
-https://www.audi.rs/audi-svet/audi-u-srbiji-i-crnoj-gori |  | 
-https://www.audi.rs/audi-svet/house-of-progress |  | 
-https://www.audi.rs/audi-svet/audi-karijera |  | 
-https://www.audi.rs/audi-svet/kodeks-ponasanja |  | 
-https://www.audi.rs/stories-of-progress/lifestyle |  | 
-https://www.audi.rs/stories-of-progress/audi-sport |  | 
-https://www.audi.rs/stories-of-progress/buducnost |  | 
-https://www.audi.rs/stories-of-progress/odrzivost |  | 
-https://www.audi.rs/stories-of-progress/dogadjanja |  | 
-https://www.audi.rs/stories-of-progress/tehnologija |  | 
-https://experience.audi.at/event |  | 
-https://www.audi.rs/stories-of-progress/dizajn |  | 
-https://www.audi.rs/stories-of-progress/pregled |  | 
-https://www.audi.rs/modeli/svi-modeli | Svi modeli | 
-https://www.audi.rs/modeli/Audi-Q-modeli | Audi Q modeli | 
-https://www.audi.rs/modeli/audi-e-vozila | Audi E-modeli | 
-https://www.audi.rs/modeli/audi-sport-modeli | Audi Sport modeli | 
-https://www.audi.rs/modeli/quattro | quattro | 
-https://www.dasweltauto.rs/s/audi | Audi polovna vozila | 
-https://odmah-dostupno.audi.rs/ | Odmah dostupna vozila | 
-https://groupcms-services-api.porsche-holding.com/urls/cc/A/rs?modelCode=494&variant=A5+SB | Audi konfigurator | 
-https://www.audi.rs/elektromobilnost/pregled | Pregled | 
-https://www.audi.rs/elektromobilnost/svi-elektro-modeli-audi | Svi elektro modeli Audi | 
-https://www.audi.rs/elektromobilnost/punjenje | Punjenje | 
-https://www.audi.rs/elektromobilnost/domet | Domet | 
-https://www.audi.rs/elektromobilnost/odrzivost | Održivost | 
-https://www.audi.rs/saveti-i-kupovina/pregled | Pregled | 
-https://www.audi.rs/saveti-i-kupovina/finansiranje | Finansiranje | 
-https://groupcms-services-api.porsche-holding.com/urls/cc/A/rs? | Konfigurator | 
-https://groupcms-services-api.porsche-holding.com/urls/svn/A/rs? | Odmah dostupna vozila | 
-https://www.dasweltauto.rs/ | Polovna vozila: Das Weltauto | 
-https://www.audi.rs/saveti-i-kupovina/akcije-i-ponude | Akcije i ponude | 
-https://www.audi.rs/saveti-i-kupovina/audi-rok-isporuke | Audi rok isporuke | 
-https://www.audi.rs/saveti-i-kupovina/audi-video-uputstva | Audi video uputstva | 
-https://www.audi.rs/kontakt/info-materijal/cenovnici-pdf | Cenovnici i katalozi | 
-https://www.audi.rs/kontakt/pretraga-partnera | Pretraga partnera | 
-https://www.audi.rs/servis-i-oprema/pregled | Pregled | 
-https://www.audi.rs/servis-i-oprema/akcije-i-saveti | Akcije i saveti | 
-https://www.audi.rs/servis-i-oprema/audi-servis | Audi servis | 
-https://www.audi.rs/servis-i-oprema/audi-servis/my-audi | myAudi | 
-https://www.audi.rs/servis-i-oprema/audi-servis/audi-originalna-oprema | Audi originalna oprema | 
-https://www.audi.rs/servis-i-oprema/audi-servis/audi-digitalne-usluge | Audi digitalne usluge | 
-https://www.audi.rs/servis-i-oprema/audi-servis/garancija | Audi garancija | 
-https://www.audi.rs/servis-i-oprema/uputstvo-za-hitne-sluzbe | Uputstvo za hitne službe | 
-https://www.audi.rs/servis-i-oprema/software-updates | Software-Updates | 
-https://www.audi.rs/audi-svet/f1-revolut | Audi Revolut F1® Team | 
-https://www.audi.rs/audi-svet/audi-svet-pregled | Pregled | 
-https://experience.audi.at/event | Audi experience | 
-https://www.audi.rs/audi-svet/audi-u-srbiji-i-crnoj-gori | Audi u Srbiji i Crnoj Gori | 
-https://www.audi.rs/audi-svet/house-of-progress | House of Progress | 
-https://www.audi.rs/audi-svet/audi-karijera | Audi karijera | 
-https://www.audi.rs/audi-svet/kodeks-ponasanja | Kodeks ponašanja | 
-https://www.audi.rs/stories-of-progress/lifestyle | Lifestyle | 
-https://www.audi.rs/stories-of-progress/audi-sport | Audi Sport | 
-https://www.audi.rs/stories-of-progress/buducnost | Budućnost | 
-https://www.audi.rs/stories-of-progress/odrzivost | Održivost | 
-https://www.audi.rs/stories-of-progress/dogadjanja | Događanja | 
-https://www.audi.rs/stories-of-progress/tehnologija | Tehnologija | 
-https://experience.audi.at/event | Audi experience | 
-https://www.audi.rs/stories-of-progress/dizajn | Dizajn | 
-https://www.audi.rs/stories-of-progress/pregled | Pregled | 
-https://www.audi.rs/elektromobilnost | E-mobilnost | Svi elektro modeli na prvi pogled
-https://www.audi.rs/elektromobilnost/pregled | Pregled | Svi elektro modeli na prvi pogled
-https://www.audi.rs/elektromobilnost/svi-elektro-modeli-audi | Svi elektro modeli Audi | Svi elektro modeli na prvi pogled
-https://www.audi.rs/elektromobilnost/punjenje | Punjenje | Svi elektro modeli na prvi pogled
-https://www.audi.rs/elektromobilnost/domet | Domet | Svi elektro modeli na prvi pogled
-https://www.audi.rs/elektromobilnost/odrzivost | Održivost | Svi elektro modeli na prvi pogled
-https://www.audi.rs/elektromobilnost | E-mobilnost | 
-https://www.audi.rs/elektromobilnost/pregled | Pregled | 
-https://www.audi.rs/elektromobilnost/svi-elektro-modeli-audi | Svi elektro modeli Audi | 
-https://www.audi.rs/elektromobilnost/punjenje | Punjenje | 
-https://www.audi.rs/elektromobilnost/domet | Domet | 
-https://www.audi.rs/elektromobilnost/odrzivost | Održivost | 
-https://www.audi.rs/a2-e-tron/a2-e-tron/fascinacija | Saznajte više | Modeli
-https://groupcms-services-api.porsche-holding.com/urls/cc/A/rs?modelCode=516&variant=Basis | Konfigurator | Modeli
-https://www.audi.rs/a6-e-tron/a6-avant-e-tron/fascinacija | Saznajte više | Modeli
-https://groupcms-services-api.porsche-holding.com/urls/cc/A/rs?modelCode=444 | Konfigurator | Modeli
-https://www.audi.rs/a6-e-tron/a6-sportback-e-tron/fascinacija | Saznajte više | Modeli
-https://www.audi.rs/q4-e-tron/q4-suv-e-tron/fascinacija | Saznajte više | Modeli
-https://www.audi.rs/q4-e-tron/q4-sportback-e-tron/fascinacija | Saznajte više | Modeli
-https://www.audi.rs/q6-e-tron/q6-suv-e-tron/fascinacija | Saznajte više | Modeli
-https://groupcms-services-api.porsche-holding.com/urls/cc/A/rs?modelCode=505 | Konfigurator | Modeli
-https://www.audi.rs/e-tron-gt/e-tron-gt-quattro/fascinacija | Više informacija | Modeli
-https://www.audi.rs/e-tron-gt/rs-e-tron-gt/fascinacija | Više informacija | Modeli
-https://www.audi.rs/elektromobilnost/svi-elektro-modeli-audi?categories=electric | Saznajte više | Svi elektro modeli na prvi pogled
-https://www.audi.rs/elektromobilnost/svi-elektro-modeli-audi?categories=electric | Saznajte više | Svi elektro modeli na prvi pogled
-https://www.audi.rs/elektromobilnost/svi-elektro-modeli-audi?categories=electric | Saznajte više | Svi elektro modeli na prvi pogled
-https://www.audi.rs/modeli/svi-modeli | Svi modeli | 
-https://www.audi.rs/modeli/audi-sport-modeli | Audi sport modeli | 
-https://www.audi.rs/modeli/audi-e-vozila | Elektro modeli | 
-https://www.audi.rs/elektromobilnost | E-Mobilnost | 
-https://groupcms-services-api.porsche-holding.com/urls/svn/A/rs?stockCar=true | Odmah dostupno | 
-https://www.audi.rs/saveti-i-kupovina/finansiranje | Finasiranje | 
-https://www.audi.rs/saveti-i-kupovina/akcije-i-ponude | Aktuelne Audi akcije | 
-https://www.dasweltauto.rs/s/audi | Polovna vozila Das WeltAuto | 
-https://www.audi.rs/modeli/audi-varijante-karoserije | Audi varijante karoserije | 
-https://www.audi.rs/kontakt/info-materijal/cenovnici-pdf | Cenovnici i katalozi | 
-https://www.audi.rs/saveti-i-kupovina/audi-video-uputstva | Audi video uputstva | 
-https://www.audi.rs/kontakt/pretraga-partnera | Pretraga partnera | 
-https://www.audi.rs/servis-i-oprema/audi-servis/audi-originalna-oprema | Audi originalna oprema | 
-https://www.audi.rs/servis-i-oprema/audi-servis | Audi servis | 
-https://www.audi.rs/servis-i-oprema/audi-servis/my-audi | myAudi | 
-https://www.audi.rs/servis-i-oprema/audi-servis/audi-digitalne-usluge | Audi digitalne usluge | 
-https://www.audi.rs/servis-i-oprema/audi-servis/audi-digitalne-usluge/audi-connect | Audi connect | 
-https://www.audi.rs/servis-i-oprema/uputstvo-za-hitne-sluzbe | Uputstvo za hitne službe | 
-https://www.audi.rs/audi-svet/audi-karijera | Karijera Audi | 
-https://www.audi.rs/audi-svet/audi-u-srbiji-i-crnoj-gori | Audi u Srbiji | 
-https://www.abs.gov.rs/rsc/nova_vozila/podacioekonomicnostipotrosnjegorivaiemisijamaco2 | Vodič o ekonomičnosti potrošnje goriva i emisiji CO2 | 
-https://www.audi.de/de/brand/de/general-info/serbian.html#layer=/de/brand/de/general-info/serbian/customer-area.html | Izjave o usaglašenosti | 
-https://www.audi.rs/kontakt | Kontakt | 
-https://www.porschescg.rs/sr/kontakt-1/usaglasenost-i-integritet/zastita-uzbunjivaca-1 | Sistem uzbunjivanja - Whistleblower system | 
-https://www.facebook.com/AudiSrbija | Facebook | 
-https://www.instagram.com/audisrb/?hl=en | Instagram | 
-https://www.youtube.com/user/AudiSrbija | YouTube | 
-https://www.audi.rs/copyright | Copyright | 
-https://www.audi.rs/elektromobilnost/svi-elektro-modeli-audi#lightbox=6a85e602-b76e-4808-8a97-ced7238ac52e | Zaštita podataka | 
-https://www.audi.rs/elektromobilnost/svi-elektro-modeli-audi#lightbox=a6bb5150-7a73-4f26-bcc9-5066ff6e9ac9 | Impressum | 
-https://www.audi.rs/elektromobilnost/svi-elektro-modeli-audi#lightbox=1c1846b5-2267-42bf-b6ec-be86d6d78324 | Pravno obaveštenje | 
-https://www.audi.rs/elektromobilnost/svi-elektro-modeli-audi#lightbox=33ee0677-97a3-4877-97ea-eb84ee19e1aa | Smernice za Cookies | 
-https://www.audi.rs/elektromobilnost/svi-elektro-modeli-audi#lightbox=0eca359e-ba19-4c32-b04a-7eb44aa097eb | Zaštita uzbunjivača | 
-https://www.audi.rs/informacije-o-bezbednosti-proizvoda | Informacije o bezbednosti proizvoda | 
+https://www.audi.rs/ |  | Model
+https://www.audi.at/kundenbereich/audi-service/umwelt-technik/wltp | www.audi.at/kundenbereich/audi-service/umwelt-technik/wltp | Model
+https://www.audi.rs/impressum | Impressum ⁠ | Model
+https://www.audi.rs/copyright | Copyright ⁠ | Model
+https://www.audi.rs/informacije-o-bezbednosti-proizvoda | Informacije o bezbednosti proizvoda ⁠ | Model
+https://www.audi.rs/#lightbox=6a85e602-b76e-4808-8a97-ced7238ac52e | Zaštita podataka ⁠ | Model
+https://www.audi.rs/#lightbox=33ee0677-97a3-4877-97ea-eb84ee19e1aa | Smernice za cookies ⁠ | Model
 https://www.onetrust.com/products/cookie-consent/ |  | 01_Strogo potrebni kolačići
 https://cookiepedia.co.uk/giving-consent-to-cookies | Додатне информације | Центар за жељене опције о приватности
 https://www.onetrust.com/products/cookie-consent/ |  | Центар за жељене опције о приватности
@@ -694,63 +417,63 @@ https://www.porsche-ada.rs/zastita-podataka#tab-GTC | Opšti uslovi poslovanja |
 https://www.onetrust.com/products/cookie-consent/ |  | 01_Strogo potrebni kolačići
 https://cookiepedia.co.uk/giving-consent-to-cookies | Додатне информације | Центар за жељене опције о приватности
 https://www.onetrust.com/products/cookie-consent/ |  | Центар за жељене опције о приватности
-https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2026-0937990-RS&country=RS&inter |  | Nova vozila odmah dostupna Porsche Ada
-https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2026-0937990-RS&country=RS&inter | Detaljni pregled | 
-https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2026-0937154-RS&country=RS&inter |  | Nova vozila odmah dostupna Porsche Ada
-https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2026-0937154-RS&country=RS&inter | Detaljni pregled | 
-https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=S-2025-0336196-RS&country=RS&inter |  | Nova vozila odmah dostupna Porsche Ada
-https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=S-2025-0336196-RS&country=RS&inter | Detaljni pregled | 
-https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2026-0937568-RS&country=RS&inter |  | Nova vozila odmah dostupna Porsche Ada
-https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2026-0937568-RS&country=RS&inter | Detaljni pregled | 
-https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2026-0937417-RS&country=RS&inter |  | Nova vozila odmah dostupna Porsche Ada
-https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2026-0937417-RS&country=RS&inter | Detaljni pregled | 
-https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2026-0937615-RS&country=RS&inter |  | Nova vozila odmah dostupna Porsche Ada
-https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2026-0937615-RS&country=RS&inter | Detaljni pregled | 
-https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2026-0938003-RS&country=RS&inter |  | Nova vozila odmah dostupna Porsche Ada
-https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2026-0938003-RS&country=RS&inter | Detaljni pregled | 
-https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2026-0936923-RS&country=RS&inter |  | Nova vozila odmah dostupna Porsche Ada
-https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2026-0936923-RS&country=RS&inter | Detaljni pregled | 
-https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=S-2026-0336538-RS&country=RS&inter |  | Nova vozila odmah dostupna Porsche Ada
-https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=S-2026-0336538-RS&country=RS&inter | Detaljni pregled | 
-https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2026-0938118-RS&country=RS&inter |  | Nova vozila odmah dostupna Porsche Ada
-https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2026-0938118-RS&country=RS&inter | Detaljni pregled | 
-https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2026-0937419-RS&country=RS&inter |  | Nova vozila odmah dostupna Porsche Ada
-https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2026-0937419-RS&country=RS&inter | Detaljni pregled | 
-https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2026-0937564-RS&country=RS&inter |  | Nova vozila odmah dostupna Porsche Ada
-https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2026-0937564-RS&country=RS&inter | Detaljni pregled | 
-https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2026-0937153-RS&country=RS&inter |  | Nova vozila odmah dostupna Porsche Ada
-https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2026-0937153-RS&country=RS&inter | Detaljni pregled | 
-https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=S-2026-0336388-RS&country=RS&inter |  | Nova vozila odmah dostupna Porsche Ada
-https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=S-2026-0336388-RS&country=RS&inter | Detaljni pregled | 
-https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2026-0938107-RS&country=RS&inter |  | Nova vozila odmah dostupna Porsche Ada
-https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2026-0938107-RS&country=RS&inter | Detaljni pregled | 
-https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=S-2026-0336349-RS&country=RS&inter |  | Nova vozila odmah dostupna Porsche Ada
-https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=S-2026-0336349-RS&country=RS&inter | Detaljni pregled | 
-https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2026-0937760-RS&country=RS&inter |  | Nova vozila odmah dostupna Porsche Ada
-https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2026-0937760-RS&country=RS&inter | Detaljni pregled | 
-https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=S-2026-0336351-RS&country=RS&inter |  | Nova vozila odmah dostupna Porsche Ada
-https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=S-2026-0336351-RS&country=RS&inter | Detaljni pregled | 
-https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=S-2026-0336496-RS&country=RS&inter |  | Nova vozila odmah dostupna Porsche Ada
-https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=S-2026-0336496-RS&country=RS&inter | Detaljni pregled | 
-https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2026-0938119-RS&country=RS&inter |  | Nova vozila odmah dostupna Porsche Ada
-https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2026-0938119-RS&country=RS&inter | Detaljni pregled | 
-https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2026-0937617-RS&country=RS&inter |  | Nova vozila odmah dostupna Porsche Ada
-https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2026-0937617-RS&country=RS&inter | Detaljni pregled | 
-https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=S-2026-0336387-RS&country=RS&inter |  | Nova vozila odmah dostupna Porsche Ada
-https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=S-2026-0336387-RS&country=RS&inter | Detaljni pregled | 
-https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2026-0937618-RS&country=RS&inter |  | Nova vozila odmah dostupna Porsche Ada
-https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2026-0937618-RS&country=RS&inter | Detaljni pregled | 
-https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2026-0937846-RS&country=RS&inter |  | Nova vozila odmah dostupna Porsche Ada
-https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2026-0937846-RS&country=RS&inter | Detaljni pregled | 
-https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2026-0937989-RS&country=RS&inter |  | Nova vozila odmah dostupna Porsche Ada
-https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2026-0937989-RS&country=RS&inter | Detaljni pregled | 
-https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2026-0937975-RS&country=RS&inter |  | Nova vozila odmah dostupna Porsche Ada
-https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2026-0937975-RS&country=RS&inter | Detaljni pregled | 
 https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2026-0937809-RS&country=RS&inter |  | Nova vozila odmah dostupna Porsche Ada
 https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2026-0937809-RS&country=RS&inter | Detaljni pregled | 
-https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2026-0937172-RS&country=RS&inter |  | Nova vozila odmah dostupna Porsche Ada
-https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2026-0937172-RS&country=RS&inter | Detaljni pregled | 
-https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=S-2026-0336318-RS&country=RS&inter |  | Nova vozila odmah dostupna Porsche Ada
-https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=S-2026-0336318-RS&country=RS&inter | Detaljni pregled | 
+https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2026-0938119-RS&country=RS&inter |  | Nova vozila odmah dostupna Porsche Ada
+https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2026-0938119-RS&country=RS&inter | Detaljni pregled | 
+https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=S-2026-0336538-RS&country=RS&inter |  | Nova vozila odmah dostupna Porsche Ada
+https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=S-2026-0336538-RS&country=RS&inter | Detaljni pregled | 
+https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2026-0937154-RS&country=RS&inter |  | Nova vozila odmah dostupna Porsche Ada
+https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2026-0937154-RS&country=RS&inter | Detaljni pregled | 
+https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2026-0937760-RS&country=RS&inter |  | Nova vozila odmah dostupna Porsche Ada
+https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2026-0937760-RS&country=RS&inter | Detaljni pregled | 
+https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2026-0937989-RS&country=RS&inter |  | Nova vozila odmah dostupna Porsche Ada
+https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2026-0937989-RS&country=RS&inter | Detaljni pregled | 
 https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2026-0937984-RS&country=RS&inter |  | Nova vozila odmah dostupna Porsche Ada
 https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2026-0937984-RS&country=RS&inter | Detaljni pregled | 
+https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2026-0937990-RS&country=RS&inter |  | Nova vozila odmah dostupna Porsche Ada
+https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2026-0937990-RS&country=RS&inter | Detaljni pregled | 
+https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2026-0937846-RS&country=RS&inter |  | Nova vozila odmah dostupna Porsche Ada
+https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2026-0937846-RS&country=RS&inter | Detaljni pregled | 
+https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2026-0938118-RS&country=RS&inter |  | Nova vozila odmah dostupna Porsche Ada
+https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2026-0938118-RS&country=RS&inter | Detaljni pregled | 
+https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=S-2026-0336496-RS&country=RS&inter |  | Nova vozila odmah dostupna Porsche Ada
+https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=S-2026-0336496-RS&country=RS&inter | Detaljni pregled | 
+https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2026-0937153-RS&country=RS&inter |  | Nova vozila odmah dostupna Porsche Ada
+https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2026-0937153-RS&country=RS&inter | Detaljni pregled | 
+https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=S-2026-0336349-RS&country=RS&inter |  | Nova vozila odmah dostupna Porsche Ada
+https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=S-2026-0336349-RS&country=RS&inter | Detaljni pregled | 
+https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2026-0937975-RS&country=RS&inter |  | Nova vozila odmah dostupna Porsche Ada
+https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2026-0937975-RS&country=RS&inter | Detaljni pregled | 
+https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2026-0937417-RS&country=RS&inter |  | Nova vozila odmah dostupna Porsche Ada
+https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2026-0937417-RS&country=RS&inter | Detaljni pregled | 
+https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2026-0937419-RS&country=RS&inter |  | Nova vozila odmah dostupna Porsche Ada
+https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2026-0937419-RS&country=RS&inter | Detaljni pregled | 
+https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=S-2026-0336351-RS&country=RS&inter |  | Nova vozila odmah dostupna Porsche Ada
+https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=S-2026-0336351-RS&country=RS&inter | Detaljni pregled | 
+https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2026-0937618-RS&country=RS&inter |  | Nova vozila odmah dostupna Porsche Ada
+https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2026-0937618-RS&country=RS&inter | Detaljni pregled | 
+https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=S-2025-0336196-RS&country=RS&inter |  | Nova vozila odmah dostupna Porsche Ada
+https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=S-2025-0336196-RS&country=RS&inter | Detaljni pregled | 
+https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2026-0937564-RS&country=RS&inter |  | Nova vozila odmah dostupna Porsche Ada
+https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2026-0937564-RS&country=RS&inter | Detaljni pregled | 
+https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2026-0937172-RS&country=RS&inter |  | Nova vozila odmah dostupna Porsche Ada
+https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2026-0937172-RS&country=RS&inter | Detaljni pregled | 
+https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=S-2026-0336388-RS&country=RS&inter |  | Nova vozila odmah dostupna Porsche Ada
+https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=S-2026-0336388-RS&country=RS&inter | Detaljni pregled | 
+https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2026-0937615-RS&country=RS&inter |  | Nova vozila odmah dostupna Porsche Ada
+https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2026-0937615-RS&country=RS&inter | Detaljni pregled | 
+https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2026-0936923-RS&country=RS&inter |  | Nova vozila odmah dostupna Porsche Ada
+https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2026-0936923-RS&country=RS&inter | Detaljni pregled | 
+https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2026-0937617-RS&country=RS&inter |  | Nova vozila odmah dostupna Porsche Ada
+https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2026-0937617-RS&country=RS&inter | Detaljni pregled | 
+https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2026-0937568-RS&country=RS&inter |  | Nova vozila odmah dostupna Porsche Ada
+https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2026-0937568-RS&country=RS&inter | Detaljni pregled | 
+https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=S-2026-0336387-RS&country=RS&inter |  | Nova vozila odmah dostupna Porsche Ada
+https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=S-2026-0336387-RS&country=RS&inter | Detaljni pregled | 
+https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=S-2026-0336318-RS&country=RS&inter |  | Nova vozila odmah dostupna Porsche Ada
+https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=S-2026-0336318-RS&country=RS&inter | Detaljni pregled | 
+https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2026-0938003-RS&country=RS&inter |  | Nova vozila odmah dostupna Porsche Ada
+https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2026-0938003-RS&country=RS&inter | Detaljni pregled | 
+https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2026-0938107-RS&country=RS&inter |  | Nova vozila odmah dostupna Porsche Ada
+https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2026-0938107-RS&country=RS&inter | Detaljni pregled | 
