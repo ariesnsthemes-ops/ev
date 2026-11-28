@@ -18,7 +18,7 @@ Per model, in src/data/prices.json -> models:
   match      the model name as the importer writes it (used to find the right price on pages with several models)
   lock       optional: {"price_eur": 26890, "since": "2026-11-27", "source": "uvoznik", "note": "..."} = price set by
              hand (since = day it was seen; the site hides it 120 days later). The script still reads the sources and
-             reports what they say; when they confirm the same price the lock is removed and the script takes over
+             reports what they say; when the importer's page confirms the same price the lock is removed and the script takes over
              (add "keep": true to stop that). Delete "lock" to let the script take over at once.
   price_note optional: text written right after the price, e.g. "sa uračunatom državnom subvencijom"
              (lock.source "lager" = price of a stock car at a dealer, the footnote says so)
@@ -676,7 +676,8 @@ def main():
                 except Exception as ex: print('debug nije snimljen:', err(ex))  # noqa: BLE001
             notes = []
             lock = e.get('lock')
-            if lock and price is not None and same(price, lock['price_eur']) and status == 'ok' and not lock.get('keep'):
+            imp_ok = any(x['src'] == 'uvoznik' and x['price'] and same(x['price'], lock['price_eur']) for x in srcs) if lock else False
+            if lock and imp_ok and status == 'ok' and not lock.get('keep'):   # only the importer's own page can release a hand price
                 # the sources now say the same as the hand-entered price: the script takes over from here on
                 notes.append(f'ručna cena {eur(lock["price_eur"])} potvrđena sa sajta, zaključavanje skinuto')
                 e['source'] = e.get('source_override') or lock.get('source') or 'uvoznik'

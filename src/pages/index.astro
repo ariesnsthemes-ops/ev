@@ -118,9 +118,9 @@ const js = cmpbar + consentSrc.replace('__GA__', GA_ID);
 <meta name="theme-color" content="#16202e">
 <Fragment set:html={lds} /><meta name="claude:viewport-fit-sides" content="cover">
 <meta name="description" content="Električni automobili u Srbiji na jednom mestu: modeli, domet, baterija, klasa vozila i kontakti zvaničnih distributera. Samo 100% električna vozila.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Montserrat:wght@600;700;800&display=swap">
+<!-- fonts from our own server (assets/fonts, declared in site.css); the two Inter files every page needs load first -->
+<link rel="preload" href="assets/fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/inter-latin-ext-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href={`assets/site.css?v=${CSS_V}`}><style is:inline>/* logo masks resolve against the page, not the stylesheet */.blogo{-webkit-mask:var(--l) center/contain no-repeat;mask:var(--l) center/contain no-repeat}</style><Fragment set:html={photoOnlyCss} />
 
 

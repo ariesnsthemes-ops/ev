@@ -18,8 +18,8 @@
           "powertrain": "EV",
           "body": "Hečbek",
           "price_from_eur": 23990,
-          "range_wltp_km": 507,
-          "range_note": "507 km per site owner (byd-auto.rs lists 507 km WLTP urban for Boost; WLTP combined is 322 km)"
+          "range_wltp_km": 322,
+          "range_note": "WLTP combined, Boost 43.2 kWh (BYD UK: 200 mi; ev-database 322 km). byd-auto.rs lists 507 km = WLTP urban, mentioned in the model intro. Changed 2026-11-28 (Bojan)."
         },
         {
           "name": "Atto 2 DM-i",
@@ -852,6 +852,8 @@
         },
         {
           "name": "MG4 Electric",
+          "listed_on_site": false,
+          "hidden_note": "sakriveno 2026-11-28: ne prodaje se u Srbiji (Bojan). Vraćanje: obrisati listed_on_site i red u public/_redirects",
           "powertrain": "EV",
           "body": "Hečbek",
           "price_from_eur": null,
@@ -861,6 +863,8 @@
         },
         {
           "name": "MG5 Electric",
+          "listed_on_site": false,
+          "hidden_note": "sakriveno 2026-11-28: ne prodaje se u Srbiji (Bojan). Vraćanje: obrisati listed_on_site i red u public/_redirects",
           "powertrain": "EV",
           "body": "Karavan",
           "price_from_eur": null,

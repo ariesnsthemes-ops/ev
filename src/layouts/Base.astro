@@ -63,9 +63,9 @@ const js = core + '\n' + cmpbar + '\n' + consent + extraJs;
 <link rel="icon" href={`${pre}img/favicon-32.png?v=${FAV_V}`} type="image/png" sizes="32x32">
 <link rel="apple-touch-icon" href={`${pre}img/apple-touch-icon.png?v=${FAV_V}`}>
 <meta name="theme-color" content="#16202e">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Montserrat:wght@600;700;800&display=swap">
+<!-- fonts from our own server (assets/fonts, declared in site.css); the two Inter files every page needs load first -->
+<link rel="preload" href={`${pre}assets/fonts/inter-latin-wght-normal.woff2`} as="font" type="font/woff2" crossorigin>
+<link rel="preload" href={`${pre}assets/fonts/inter-latin-ext-wght-normal.woff2`} as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href={`${pre}assets/site.css?v=${CSS_V}`}>
 <style is:inline>/* logo masks resolve against the page, not the stylesheet */.blogo{-webkit-mask:var(--l) center/contain no-repeat;mask:var(--l) center/contain no-repeat}</style>
 <Fragment set:html={notFound ? '<meta name="robots" content="noindex">\n' : ''} /><slot name="head" /><Fragment set:html={lds} /></head>

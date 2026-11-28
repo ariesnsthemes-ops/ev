@@ -301,19 +301,20 @@
       "note": "html, nema cene u EUR; pregledano linkova: 1",
       "source": "uvoznik",
       "dealer_urls": {},
-      "skip": "preskočeno (Bojan)"
+      "skip": "brend na pauzi: čeka se saglasnost (Bojan, 2026-11-28)"
     },
     "changan-deepal-s07": {
       "name": "Changan Deepal S07",
       "match": "Deepal S07",
       "url": "https://changanbalkans.com/rs/wp-content/uploads/2026/11/S07-MY26-BEV-CENOVNIK-1.pdf",
-      "price_eur": 41990,
+      "price_eur": null,
       "checked": "2026-11-28",
       "changed": "2026-11-28",
-      "status": "ok",
+      "status": "skip",
       "note": "samo uvoznik",
       "dealer_urls": {},
-      "source": "uvoznik"
+      "source": "uvoznik",
+      "skip": "brend na pauzi: čeka se saglasnost (Bojan, 2026-11-28)"
     },
     "citroen-e-c3": {
       "name": "Citroën ë-C3",
@@ -1218,16 +1219,15 @@
     "renault-4-e-tech": {
       "name": "Renault 4 E-Tech",
       "match": "Renault 4",
-      "url": "https://cdn.group.renault.com/ren/rs/cenovnik/renault4-pricelist.pdf.asset.pdf/955fb7ad89.pdf",
+      "url": "https://www.renault.rs/",
       "price_eur": 30990,
       "checked": "2026-11-28",
       "changed": "2026-11-28",
       "status": "not-found",
       "note": "greška (RuntimeError: HTTP 403; običan HTTP: greška (HTTPError: HTTP Error 403: Forbidden))",
-      "column": 3,
-      "row_anchor": "električna energija",
       "dealer_urls": {},
-      "source": "uvoznik"
+      "source": "uvoznik",
+      "multi": true
     },
     "renault-5-e-tech": {
       "name": "Renault 5 E-Tech",
@@ -1318,7 +1318,7 @@
       "name": "Škoda Enyaq Coupé",
       "match": "Enyaq Coupé",
       "url": "https://www.skoda-auto.rs/kontakti/cenovnik",
-      "price_eur": 49776,
+      "price_eur": 49800,
       "checked": "2026-11-28",
       "changed": "2026-11-28",
       "status": "ok",
@@ -1331,7 +1331,14 @@
       },
       "source": "dileri",
       "pdf_label": "Enyaq Coupé",
-      "link_word": "preuzmi|doc|cenovnik"
+      "link_word": "preuzmi|doc|cenovnik",
+      "lock": {
+        "price_eur": 49800,
+        "since": "2026-11-28",
+        "source": "uvoznik",
+        "note": "ručno uneo Bojan: skoda-auto.rs/kontakti/cenovnik, Novi Enyaq Coupé MY2027 Selection 60 (dileri 49.776 €)",
+        "keep": true
+      }
     },
     "suzuki-e-vitara": {
       "name": "Suzuki e Vitara",

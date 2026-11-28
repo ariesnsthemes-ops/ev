@@ -44,6 +44,17 @@ const dimRows: [string, string | null | undefined][] = [
 specs.push(...dimRows.filter(([, v]) => v));
 const keys: [string, string][] = [['DOMET (WLTP)', rangeTxt(m) || 'Na upit'], ['BATERIJA', kwhTxt(m) || 'Na upit'], ['KLASA', m.cls || 'Na upit'], ['POGON', 'Električni']];
 const rel = b.models.filter((i) => i !== mid);
+// "Slični modeli": 4 models of OTHER brands, same class (SUV, hečbek…) first, then the closest by price (both known)
+// or else by range; only if fewer than 4 share the class, the closest of other classes fill the rest
+const near = (i: string) => {
+  const o = models[i], pa = price?.eur, pb = priceOf(i)?.eur;
+  if (pa && pb) return Math.abs(pa - pb) / pa;
+  if (m.r && o.r) return Math.abs(m.r - o.r) / m.r + 0.5;   // range: a weaker signal than price
+  return 9;
+};
+const others = ALL_IDS.filter((i) => models[i].b !== m.b);
+const sameCls = others.filter((i) => m.cls && models[i].cls === m.cls).sort((x, y) => near(x) - near(y));
+const similar = [...sameCls, ...others.filter((i) => !sameCls.includes(i)).sort((x, y) => near(x) - near(y))].slice(0, 4);
 const crumb: Crumb[] = [['Početna', 'index.html'], ['Brendovi', 'brendovi.html'], [b.name, `brendovi/${m.b}.html`], [m.full, `modeli/${mid}.html`]];
 const fq = m.faq || {};
 const qa: QA[] = [];
@@ -116,6 +127,13 @@ const relHtml = rel.length ? rel.map((i) => card(i, pre)).join('')
   </section>
 
   <section class="sec alt">
+    <div class="wrap">
+      <div class="head"><div><h2 style="font-size:clamp(24px,2.6vw,32px)">Slični električni modeli drugih brendova</h2></div><a class="link" href="../modeli">Svi modeli →</a></div>
+      <div class="models"><Fragment set:html={similar.map((i) => card(i, pre)).join('')} /></div>
+    </div>
+  </section>
+
+  <section class="sec">
     <div class="wrap">
       <div class="head"><div><h2 style="font-size:clamp(24px,2.6vw,32px)">Ostali električni modeli {b.name}</h2></div><a class="link" href={`../brendovi/${m.b}`}>Stranica brenda →</a></div>
       <div class={`models${rel.length > 6 ? ' many' : ''}`}><Fragment set:html={relHtml} /></div>

@@ -5,6 +5,9 @@
   "desc": [
    "BYD Dolphin Surf je kompaktni gradski električni automobil, napravljen za svakodnevnu vožnju po gradu i kraća putovanja.",
    "Male spoljne mere olakšavaju parkiranje, a verzija sa baterijom od 43,2 kWh prema podacima uvoznika ima domet do 507 km po WLTP normi u gradskoj vožnji."
+  ],
+  "intro": [
+   "Kod BYD Dolphin Surfa vredi pažljivo pročitati podatak o dometu. Uvoznik ističe do 507 km, ali to važi za gradsku vožnju; po kombinovanom WLTP ciklusu verzija sa baterijom od 43,2 kWh prelazi do 322 km. Za grad i kraće relacije to je i više nego dovoljno, a za češće vožnje auto-putem treba računati na stajanje. Auto je dug 3,99 m, baterija je LFP tipa, a brzo punjenje ide do 85 kW, pa od 10 do 80 % traje oko 30 minuta. Prtljažnik ima 308 litara, uz prostor za kablove ispod poda. Najbliži konkurenti po veličini i nameni su Hyundai Inster, Leapmotor T03 i Dacia Spring."
   ]
  },
  "byd-atto-2-comfort": {
@@ -12,6 +15,9 @@
   "desc": [
    "BYD Atto 2 je kompaktni električni SUV za grad i porodicu, sa povišenim položajem sedenja i praktičnom kabinom.",
    "Verzija Comfort ima bateriju upotrebnog kapaciteta 64,8 kWh i prema podacima proizvođača domet do 430 km po WLTP normi."
+  ],
+  "intro": [
+   "BYD Atto 2 je gradski SUV dužine 4,31 m, sa višim položajem sedenja nego kod klasičnog hečbeka. Kod nas se prodaje verzija Comfort, sa baterijom od 64,8 kWh i dometom do 430 km po WLTP normi, što je natprosečno mnogo za auto ove veličine. Baterija je LFP tipa, za koju proizvođači obično dozvoljavaju redovno punjenje do 100 %. Na brzom punjaču prima do 155 kW, pa od 10 do 80 % stiže za oko 25 minuta. Prtljažnik od 450 litara je pristojan, ali ne i najveći u klasi. Ako vam je prtljažnik presudan, uporedite ga sa Opel Fronterom i Renaultom 4, a sa Kiom EV2 je u istom cenovnom rangu."
   ]
  },
  "byd-atto-3-evo": {
@@ -19,13 +25,19 @@
    "BYD Atto 3 je kompaktni električni SUV i jedan od prvih BYD modela na evropskom tržištu.",
    "Evo je unapređena verzija ovog modela. Verzija Design sa pogonom na zadnje točkove prema podacima uvoznika ima domet do 510 km po WLTP normi."
   ],
-  "kwh": 74.8
+  "kwh": 74.8,
+  "intro": [
+   "Atto 3 Evo je temeljno prerađen BYD Atto 3, i razlika se vidi u brojkama. Baterija je porasla na 74,8 kWh (LFP), domet na do 510 km po WLTP normi, a nova arhitektura od 800 V dozvoljava brzo punjenje snagom do 220 kW, pa od 10 do 80 % stiže za oko 25 minuta. Pogon je sada na zadnjim točkovima, a auto je dug 4,46 m. Prtljažnik ima 490 litara, a ispod prednjeg poklopca je još 101 litar. Testovi zameraju nešto manje prostora za glavu pozadi. Poredi se najčešće sa Škodom Enyaq i VW ID.4."
+  ]
  },
  "byd-seal": {
   "kwh": 82.5,
   "desc": [
    "BYD Seal je električni sedan sportskog karaktera, sa niskom i aerodinamičnom karoserijom.",
    "Verzija sa pogonom na zadnje točkove i baterijom od 82,5 kWh prema podacima proizvođača ima domet do 570 km po WLTP normi, što ga svrstava među električne modele sa najvećim dometom u ponudi."
+  ],
+  "intro": [
+   "Ko traži električni sedan sa velikim dometom, a ne SUV, ovde je BYD Seal jedan od retkih izbora. Verzija sa pogonom na zadnje točkove ima bateriju od 82,5 kWh (LFP) i domet do 570 km po WLTP normi. Dug je 4,80 m, nizak i aerodinamičan. Brzo punjenje ide do 150 kW i od 10 do 80 % traje oko 36 minuta, što je sporije od nekih konkurenata. Prtljažnik pozadi ima 400 litara, a napred još 53. Kao sedan ima manji otvor prtljažnika od SUV-a, što se oseti kod glomaznih stvari. U istoj klasi je Hyundai Ioniq 6, a iz iste kuće veći Sealion 7."
   ]
  },
  "byd-sealion-7": {
@@ -33,7 +45,10 @@
    "BYD Sealion 7 je električni SUV sa linijom krova u stilu kupea, veći od modela Atto 3.",
    "Namenjen je porodicama kojima je potreban prostor, uz performanse i opremu više klase."
   ],
-  "kwh": "82,5 / 91,3"
+  "kwh": "82,5 / 91,3",
+  "intro": [
+   "BYD Sealion 7 je veliki porodični SUV kupe oblika, dug 4,83 m. Kod nas se nudi sa baterijama od 82,5 i 91,3 kWh i dometom do 502 km po WLTP normi. Osnovne verzije na brzom punjaču primaju do 150 kW i od 10 do 80 % pune za nešto više od pola sata. Prtljažnik ima oko 500 litara pozadi i 58 litara napred, dovoljno za porodično putovanje. Kosi krov kupe oblika uzima malo prostora za glavu pozadi, pa se pre kupovine isplati sesti na zadnje sedište. U istoj klasi su Škoda Enyaq Coupé, VW ID.5 i Kia EV6."
+  ]
  },
  "changan-deepal-s05": {
   "kwh": 68.8,
@@ -85,7 +100,10 @@
    "Leapmotor T03 je mali električni gradski automobil sa petoro vrata.",
    "Kompaktne mere i okretnost čine ga pogodnim za svakodnevnu vožnju i parkiranje u gradu."
   ],
-  "kwh": 37.3
+  "kwh": 37.3,
+  "intro": [
+   "Leapmotor T03 je mali gradski automobil sa petoro vrata i četiri sedišta, dug 3,62 m. Baterija od 37,3 kWh (LFP) daje domet do 265 km po kombinovanom WLTP ciklusu, odnosno do 395 km u gradu. Brzo punjenje je skromno: najviše 48 kW, pa od 30 do 80 % traje oko 36 minuta, što ga čini autom za grad više nego za putovanja. Prtljažnik od 210 litara je dovoljan za kupovinu, ali ne i za porodični odmor. Najbolje se snalazi kao drugi auto u kući ili za svakodnevnu vožnju na posao. Po veličini i nameni ga porede sa Dacijom Spring, Hyundai Insterom i BYD Dolphin Surfom."
+  ]
  },
  "leapmotor-b10": {
   "desc": [
@@ -93,7 +111,10 @@
    "Namenjen je vozačima koji traže praktičan porodični SUV sa električnim pogonom."
   ],
   "kwh": "56,2 / 67,1",
-  "range_text": "361 / 434 km"
+  "range_text": "361 / 434 km",
+  "intro": [
+   "Leapmotor B10 je kompaktni električni SUV dužine 4,52 m, smešten ispod većeg modela C10. Nudi se sa baterijama od 56,2 i 67,1 kWh, obe LFP tipa, za domet od 361 do 434 km po WLTP normi. Veća baterija prima do 168 kW na brzom punjaču i od 30 do 80 % puni za oko 20 minuta, što je brzo za ovu klasu. Prtljažnik od 430 litara nije najveći u klasi, ali je pravilnog oblika, a napred postoji i mali dodatni prostor. Leapmotor je kod nas nov brend, pa pre kupovine proverite gde vam je najbliži ovlašćeni servis. U istoj klasi su BYD Atto 2, Kia EV2 i Opel Frontera Electric."
+  ]
  },
  "leapmotor-c10": {
   "desc": [
@@ -233,35 +254,59 @@
  },
  "ford-mustang-mach-e": {
   "kwh": "72,6 / 98",
-  "range_text": "440 / 600 km"
+  "range_text": "440 / 600 km",
+  "intro": [
+   "Ford Mustang Mach-E je električni SUV dužine 4,71 m koji od Mustanga nosi ime i oblik zadnjih svetala. Kod nas se nudi sa baterijama od 72,6 i 98 kWh, za domet od 440 do 600 km po WLTP normi. Brzo punjenje ide do 150 kW, pa od 10 do 80 % traje nešto više od pola sata, sporije nego kod konkurenata sa sistemom od 800 V. Prtljažnik ima 519 litara do krova, a ispod prednjeg poklopca je još oko 100 litara, uz odvod za vodu. Kuka za prikolicu vuče najviše 750 kg. U istoj klasi su Kia EV6, Hyundai Ioniq 5 i Škoda Enyaq."
+  ]
  },
  "ford-puma-gen-e": {
   "kwh": "46,8",
-  "range_text": "417 km"
+  "range_text": "417 km",
+  "intro": [
+   "Ford Puma Gen-E je električna verzija popularnog kompaktnog crossovera, duga 4,21 m. Najveća prednost je prostor za prtljag: 523 litra, uključujući duboku kadu ispod poda koju Ford zove GigaBox, i još 43 litra ispod prednjeg poklopca. To je više nego kod većine automobila ove dužine. Na brzom punjaču snage do 100 kW od 10 do 80 % puni za oko 23 minuta. Toplotna pumpa nije u ponudi, pa zimi treba računati na veći pad dometa. Po veličini i nameni se poredi sa Opel Fronterom, Peugeotom e-2008 i Renaultom 4."
+  ]
  },
  "ford-explorer-ev": {
   "kwh": "58 / 77 / 79",
-  "range_text": "444 / 553 / 602 km"
+  "range_text": "444 / 553 / 602 km",
+  "intro": [
+   "Električni Ford Explorer nema mnogo veze sa američkim SUV-om istog imena: dug je 4,47 m i napravljen na Volkswagenovoj platformi MEB, kao VW ID.4. U najdužoj verziji domet prelazi 600 km po WLTP normi. Verzija sa zadnjim pogonom puni se od 10 do 80 % za oko 28 minuta, a sa pogonom na sve točkove za oko 26. Prtljažnik ima 470 litara (445 kod pogona na sve točkove), manje od ID.4, a prednjeg prtljažnika nema. Zato je između sedišta pretinac od 17 litara, u koji staje i laptop. U istoj klasi su VW ID.4, Škoda Elroq i Kia EV3."
+  ]
  },
  "ford-capri": {
   "kwh": "58 / 77 / 79",
-  "range_text": "464 / 627 / 592 km"
+  "range_text": "464 / 627 / 592 km",
+  "intro": [
+   "Ford Capri nosi ime čuvenog kupea iz sedamdesetih, ali je danas električni SUV kupe linije, dug 4,63 m, napravljen na Volkswagenovoj platformi MEB. Prtljažnik je jedna od jačih strana: 572 litra, više nego kod Forda Explorer. U najdužoj verziji domet ide do 627 km po WLTP normi. Brzo punjenje od 10 do 80 % traje oko 26 do 28 minuta, zavisno od verzije. Tehnički je srodan VW ID.5 i Škodi Enyaq Coupé, pa se sa njima najčešće i poredi."
+  ]
  },
  "kia-ev3": {
   "kwh": "58,3 / 81,4",
-  "range_text": "436 / 605 km"
+  "range_text": "436 / 605 km",
+  "intro": [
+   "Kia EV3 je kompaktni električni SUV dužine 4,3 metra. Kod nas se prodaje sa dve baterije: 58,3 kWh za domet do 436 km i 81,4 kWh za do 605 km po WLTP normi. Veća baterija je retkost u autu ove veličine i ima smisla ako često vozite duže relacije, recimo Beograd–Niš, i ne želite da stajete na punjenje. Prtljažnik prima 460 litara, a ispod prednjeg poklopca je još 25 litara, taman za kablove. Na brzom punjaču od 10 do 80 % puni za oko pola sata. U istom cenovnom rangu najčešće se poredi sa Škodom Elroq i VW ID.4."
+  ]
  },
  "kia-ev4": {
   "kwh": "58,3 / 81,4",
-  "range_text": "440 / 729 km"
+  "range_text": "440 / 729 km",
+  "intro": [
+   "Kia EV4 je električni hečbek dužine 4,43 m, namenjen onima koji ne žele SUV, a traže domet za duža putovanja. Nudi se sa baterijama od 58,3 i 81,4 kWh. Na brzom punjaču od 10 do 80 % puni za 29 do 31 minut, zavisno od baterije. Prtljažnik ima 435 litara, primetno više nego VW Golf, ali je pod prtljažnika malo previsok. Od Kie EV3 je duži i niži, sa više mesta pozadi. U istoj klasi su VW ID.3 Neo, Peugeot e-308 i Opel Astra Electric."
+  ]
  },
  "kia-ev6": {
   "kwh": "63 / 84",
-  "range_text": "644 / 766 km"
+  "range_text": "644 / 766 km",
+  "intro": [
+   "Najjači adut Kie EV6 je punjenje: zahvaljujući sistemu od 800 V, od 10 do 80 % stiže za oko 18 minuta na dovoljno jakom punjaču, što je i danas među najbržim rezultatima. Auto je dug 4,70 m, sportskog kupe oblika, i nudi se sa baterijama od 63 i 84 kWh. Prtljažnik ima 490 litara, ali je plitak, a debeli zadnji stubovi smanjuju preglednost unazad. Zbog nisko postavljenih prednjih sedišta putnici pozadi teže smeštaju stopala, što se oseti na dužem putu. Tehnički je blizak Hyundai Ioniqu 5, a u istoj klasi su i Škoda Enyaq Coupé i BYD Sealion 7."
+  ]
  },
  "kia-ev9": {
   "kwh": "99,8",
-  "range_text": "563 km"
+  "range_text": "563 km",
+  "intro": [
+   "Kia EV9 je veliki električni SUV sa sedam sedišta, dug 5,01 m, za porodice kojima treba treći red. Baterija od 99,8 kWh daje domet do 563 km po WLTP normi, a sistem od 800 V omogućava punjenje od 10 do 80 % za oko 24 minuta na punjaču od 350 kW. Sa sva tri reda sedišta prtljažnik ima 333 litra, a kada se treći red spusti, 828 litara. Za ovoliki auto potrošnja je očekivano veća nego kod manjih SUV modela, pa je realni domet na auto-putu osetno kraći od fabričkog. Najbliži konkurent mu je Hyundai Ioniq 9, a u ovoj veličini i Volvo EX90."
+  ]
  },
  "mazda-6e": {
   "kwh": "68,8 / 80",
@@ -281,7 +326,10 @@
  },
  "renault-5-e-tech": {
   "kwh": "40 / 52",
-  "range_text": "315 / 430 km"
+  "range_text": "315 / 430 km",
+  "intro": [
+   "Renault 5 je mali električni hečbek dužine 3,92 m, rađen po uzoru na model iz sedamdesetih. Kod nas se nudi sa baterijama od 40 i 52 kWh. Kratak je i lako se parkira, pa mu je grad prirodno okruženje. Mana je prtljažnik od 326 litara, manji nego kod većine konkurenata, pa je za porodicu sa kolicima tesno. Na brzom punjaču od 15 do 80 % puni za oko 30 minuta. Ako vam treba više prostora, pogledajte Renault 4: napravljen je na istoj osnovi, ali je duži i viši."
+  ]
  },
  "renault-twingo-e-tech": {
   "kwh": "27,5",
@@ -289,7 +337,10 @@
  },
  "renault-4-e-tech": {
   "kwh": "40 / 52",
-  "range_text": "308 / 409 km"
+  "range_text": "308 / 409 km",
+  "intro": [
+   "Renault 4 je napravljen na istoj osnovi kao Renault 5, ali je duži (4,14 m) i praktičniji, za one kojima je R5 premali. Nudi se sa baterijama od 40 i 52 kWh, za domet od 308 do 409 km po WLTP normi. Prtljažnik ima 420 litara i nizak prag, a kada se preklope zadnja i suvozačevo sedište, u auto staje predmet dug do 2,2 m. Na brzom punjaču od 100 kW od 15 do 80 % puni za oko 30 minuta, što nije među najbržima u klasi. Ako vam toliki prtljažnik ne treba, Renault 5 je manji i jeftiniji. U istom rangu su Opel Frontera Electric, BYD Atto 2 i Kia EV2."
+  ]
  },
  "suzuki-e-vitara": {
   "kwh": "49 / 61",
@@ -301,7 +352,10 @@
  },
  "volkswagen-id-4": {
   "kwh": "58 / 79",
-  "range_text": "436 / 570 km"
+  "range_text": "436 / 570 km",
+  "intro": [
+   "Volkswagen ID.4 je porodični električni SUV dužine 4,58 m i jedan od najprostranijih u svojoj klasi. Nudi se sa baterijama od 58 i 79 kWh, za domet od 436 do 570 km po WLTP normi. Osnovna verzija ima LFP bateriju i od 10 do 80 % puni za oko 26 minuta; veća baterija prima do 165 kW i puni za oko 29 minuta. Prtljažnik od 543 litra prima i dupla dečja kolica. Mana je što se pod prtljažnika ne može podići u ravan sa preklopljenim sedištima. Tehnički je blizak Škodi Enyaq, koja ima nešto veći prtljažnik, a u istom cenovnom rangu su i Kia EV3 i BYD Atto 3 Evo."
+  ]
  },
  "volkswagen-id-5": {
   "kwh": "77 / 79",
@@ -317,23 +371,38 @@
  },
  "hyundai-ioniq-5": {
   "kwh": "58 / 77,4",
-  "range_text": "384 / 507 km"
+  "range_text": "384 / 507 km",
+  "intro": [
+   "Hyundai Ioniq 5 je porodični električni SUV dužine 4,66 m, prepoznatljiv po retro dizajnu i ravnom podu u kabini. Kod nas se nudi sa baterijama od 58 i 77,4 kWh, za domet od 384 do 507 km po WLTP normi. Sistem od 800 V omogućava punjenje od 10 do 80 % za oko 18 minuta na dovoljno jakom punjaču. Prtljažnik ima oko 520 litara, a napred još 57 litara kod verzije sa zadnjim pogonom, odnosno 24 litra kod pogona na sve točkove. Zadnja klupa se pomera napred-nazad, a preko utičnice od 230 V auto može da napaja i spoljne uređaje. Tehnički blizanac mu je Kia EV6."
+  ]
  },
  "hyundai-ioniq-6": {
   "kwh": "53 / 77,4",
-  "range_text": "429 / 614 km"
+  "range_text": "429 / 614 km",
+  "intro": [
+   "Hyundai Ioniq 6 je električni sedan aerodinamičnog oblika, dug 4,93 m, sa koeficijentom otpora vazduha od svega 0,21. Kod nas se nudi sa baterijama od 53 i 77,4 kWh, za domet od 429 do 614 km po WLTP normi, što je zasluga upravo tog oblika. Punjenje od 10 do 80 % na punjaču od 350 kW traje oko 18 minuta. Prtljažnik ima 401 litar, uz mali prostor napred, ali je plitak i sa uskim otvorom, pa glomazne stvari teško ulaze. Ko traži sedan sa velikim dometom, poredi ga sa BYD Sealom i VW ID.7."
+  ]
  },
  "hyundai-ioniq-6-n": {
   "kwh": "84",
-  "range_text": "487 km"
+  "range_text": "487 km",
+  "intro": [
+   "Ioniq 6 N je sportska verzija Hyundaijevog električnog sedana, napravljena i za stazu, ne samo za auto-put. Dva motora daju do 650 KS uz funkciju N Grin Boost, a do 100 km/h stiže za 3,2 sekunde. Baterija od 84 kWh daje domet do 487 km po WLTP normi i puni se od 10 do 80 % za oko 18 minuta na punjaču od 350 kW. Sistem N e-Shift simulira promenu brzina, a N Active Sound+ zvuk motora, za one kojima tišina električnog auta nedostaje. Prtljažnik ima 401 litar. Izgled sa velikim zadnjim krilom deli mišljenja, kao i cena."
+  ]
  },
  "hyundai-ioniq-9": {
   "kwh": "110,3",
-  "range_text": "606 km"
+  "range_text": "606 km",
+  "intro": [
+   "Hyundai Ioniq 9 je najveći Hyundaijev električni model: SUV dug 5,06 m, sa šest ili sedam sedišta. Baterija od 110,3 kWh daje domet do 606 km po WLTP normi, a punjenje od 10 do 80 % traje oko 24 minuta na punjaču od 350 kW. Sa sva tri reda sedišta u prtljažnik staje 338 litara, a sa spuštenim drugim i trećim redom skoro 2.500 litara. Napred postoji i dodatni prtljažnik od 88 litara kod verzije sa zadnjim pogonom, odnosno 52 litra kod pogona na sve točkove. Dimenzije traže pažnju u gradskim garažama. Najbliži konkurent mu je Kia EV9."
+  ]
  },
  "hyundai-inster": {
   "kwh": "42 / 49",
-  "range_text": "323 / 369 km"
+  "range_text": "323 / 369 km",
+  "intro": [
+   "Hyundai Inster je kraći od većine hečbekova, svega 3,83 m, a domet mu je kao kod većih automobila. Nudi se sa baterijama od 42 i 49 kWh, za domet od 323 do 369 km po WLTP normi. Na brzom punjaču snage najmanje 120 kW od 10 do 80 % puni za oko 30 minuta. Najzanimljiviji je unutra: zadnja sedišta se pomeraju napred-nazad za 16 cm, pa prtljažnik raste sa 280 na 351 litar, a sva sedišta se mogu preklopiti u ravan. Ta pomerajuća sedišta i potpuno preklapanje dolaze samo u bogatijim verzijama, pa proverite opremu. Po veličini i nameni ga porede sa Dacijom Spring, Leapmotorom T03 i BYD Dolphin Surfom."
+  ]
  },
  "porsche-taycan-4": {
   "kwh": "105",
@@ -341,7 +410,10 @@
  },
  "volkswagen-id-3-neo": {
   "kwh": "50",
-  "range_text": "418 km"
+  "range_text": "418 km",
+  "intro": [
+   "ID.3 Neo je osveženo izdanje Volkswagenovog električnog hečbeka, veličine Golfa: dug je 4,27 m. Kod nas se nudi sa baterijom od 50 kWh i dometom do 418 km po WLTP normi, što je dovoljno za svakodnevnu vožnju i povremeni put van grada. Baterija je LFP tipa, a na brzom punjaču prima do 105 kW, pa od 10 do 80 % stiže za oko 26 minuta. Prtljažnik ima 385 litara, prosečno za klasu, i nije se promenio u odnosu na stari ID.3. Za porodicu kojoj treba više prostora logičniji izbor je ID.4. Kao hečbek slične veličine poredi se sa Peugeotom e-308 i Renaultom 4."
+  ]
  },
  "porsche-cayenne-turbo-electric": {
   "kwh": "113",
@@ -349,11 +421,17 @@
  },
  "kia-ev2": {
   "kwh": "42,2 / 61",
-  "range_text": "435 / 670 km"
+  "range_text": "435 / 670 km",
+  "intro": [
+   "Kia EV2 je najmanji Kijin električni SUV, dug 4,06 m, i ulazna tačka u njen električni program. Nudi se sa baterijama od 42,2 i 61 kWh, a na brzom punjaču od 10 do 80 % puni za oko 29, odnosno 30 minuta. Zanimljiv je raspored unutra: zadnja sedišta se pomeraju napred, pa prtljažnik raste sa 362 na 403 litra, a ispod prednjeg poklopca je još 15 litara za kablove. Za četvoročlanu porodicu na dužem putu prostor je ipak ograničen, kao kod svih automobila ove veličine. Po veličini i ceni se poredi sa BYD Atto 2, Opel Fronterom i Renaultom 4."
+  ]
  },
  "citroen-e-c3": {
   "kwh": "44",
-  "range_text": "320 km"
+  "range_text": "320 km",
+  "intro": [
+   "Citroën ë-C3 je veličine VW Pola, ali je viši, pa se u njemu sedi uspravnije i lakše ulazi. Dug je 4,02 m, a baterija od 44 kWh je LFP tipa i daje domet do 320 km po WLTP normi. Na brzom punjaču od 100 kW od 20 do 80 % puni za oko 26 minuta. Prtljažnik ima 310 litara. Citroën je ovde stavio naglasak na udobnost, sa mekšim sedištima i vešanjem koje dobro prelazi preko neravnina. Za česte duže vožnje 320 km je na granici, jer zimi i na auto-putu realni domet osetno pada. Kao gradski auto poredi se sa Hyundai Insterom, BYD Dolphin Surfom i Peugeotom e-208."
+  ]
  },
  "citroen-e-c3-aircross": {
   "kwh": "44",
@@ -385,23 +463,38 @@
  },
  "opel-astra-electric": {
   "kwh": "58",
-  "range_text": "454 km"
+  "range_text": "454 km",
+  "intro": [
+   "Opel Astra Electric je električna verzija Astre, hečbek dužine 4,37 m. Baterija od 58 kWh daje domet do 454 km po WLTP normi, oko 35 km više nego pre osveženja. Brzo punjenje je ograničeno na 100 kW, pa od 20 do 80 % traje oko pola sata, što je sporije od većine konkurenata. Prtljažnik ima 352 litra, 70 litara manje nego benzinska Astra, a prednjeg prtljažnika nema. Tehnički je blizak Peugeotu e-308, a u klasi su i VW ID.3 Neo i Kia EV4."
+  ]
  },
  "opel-frontera-electric": {
   "kwh": "44 / 54",
-  "range_text": "305 / 408 km"
+  "range_text": "305 / 408 km",
+  "intro": [
+   "Opel Frontera Electric je jednostavan i praktičan SUV dužine 4,39 m, jedan od pristupačnijih porodičnih električnih automobila. Nudi se sa baterijama od 44 i 54 kWh, za domet od 305 do 408 km po WLTP normi. Veća baterija je LFP tipa. Na brzom punjaču snage do 100 kW od 20 do 80 % puni za oko 26 minuta kod manje baterije. Tehnički je srodan Citroënu ë-C3 Aircross, a po ceni se poredi sa BYD Atto 2 i Kiom EV2."
+  ]
  },
  "opel-mokka-electric": {
   "kwh": "54",
-  "range_text": "403 km"
+  "range_text": "403 km",
+  "intro": [
+   "Opel Mokka Electric je kompaktni SUV dužine 4,15 m, kod koga je dizajn važan koliko i tehnika, sa prepoznatljivom crnom maskom Vizor. Baterija od 54 kWh daje domet do 403 km po WLTP normi. Na brzom punjaču snage do 100 kW od 10 do 80 % puni za oko 30 minuta. Prtljažnik ima 350 litara, što je skromno za SUV, a prednjeg prtljažnika nema. Pozadi je tesno za više putnike. Ako vam izgled nije presudan, jeftiniji je Opel Frontera Electric. U istoj klasi su Peugeot e-2008 i Ford Puma Gen-E."
+  ]
  },
  "peugeot-e-208": {
   "kwh": "50",
-  "range_text": "362 km"
+  "range_text": "362 km",
+  "intro": [
+   "Peugeot e-208 je mali električni hečbek dužine 4,06 m i jedan od najprodavanijih električnih automobila u Evropi. Ima bateriju od 50 kWh i domet do 362 km po WLTP normi. Na brzom punjaču prima do 100 kW i od 20 do 80 % puni za oko 25 minuta. Prtljažnik ima 309 litara, isto kao benzinska verzija. Vozačko mesto je specifično: mali volan i instrumenti postavljeni iznad njega (i-Cockpit). Nekim vozačima to odgovara, a nekima volan zaklanja instrumente, pa je probna vožnja ovde posebno važna. Pozadi je nešto tesnije nego kod većine konkurenata. Slične veličine su Renault 5, Citroën ë-C3 i VW ID.3 Neo."
+  ]
  },
  "peugeot-e-2008": {
   "kwh": "54",
-  "range_text": "406 km"
+  "range_text": "406 km",
+  "intro": [
+   "Za one kojima je e-208 premali, Peugeot e-2008 nudi istu tehniku u višem SUV obliku, dužine 4,30 m. Baterija od 54 kWh daje domet do 406 km po WLTP normi. Na brzom punjaču prima do 100 kW i od 20 do 80 % puni za oko 30 minuta, što je solidno, ali ne i među bržima u klasi. Prtljažnik ima 434 litra, a sa preklopljenim sedištima 1.467 litara, pa je za porodicu osetno praktičniji od e-208. Kao i kod manjeg brata, mali volan i visoko postavljeni instrumenti ne odgovaraju svakom vozaču. U istoj klasi su Opel Frontera Electric, Renault 4 i Kia EV3."
+  ]
  },
  "peugeot-e-308": {
   "kwh": "58,3",
@@ -413,11 +506,17 @@
  },
  "skoda-elroq": {
   "kwh": "58 / 77",
-  "range_text": "451 / 575 km"
+  "range_text": "451 / 575 km",
+  "intro": [
+   "Elroq je Škodin kompaktni električni SUV, dug 4,49 m, i nešto manja, jeftinija alternativa Enyaqu. Nudi se sa baterijama od 58 i 77 kWh, za domet od 451 do 575 km po WLTP normi. Manja baterija je LFP tipa i na brzom punjaču od 10 do 80 % stiže za oko 25 minuta. Prtljažnik ima 470 litara, što je prosečno za klasu, ali je pravilnog oblika. Ako vam je prostor važniji od dimenzija, Enyaq nudi 585 litara prtljažnika. U istom cenovnom rangu kupci ga najčešće porede sa Kiom EV3 i VW ID.4."
+  ]
  },
  "skoda-enyaq": {
   "kwh": "58 / 77",
-  "range_text": "431 / 582 km"
+  "range_text": "431 / 582 km",
+  "intro": [
+   "Ako vam je prtljažnik na prvom mestu, Škoda Enyaq je teško nadmašiti u ovoj klasi: 585 litara, a sa preklopljenim sedištima 1.710 litara. Auto je dug 4,66 m i nudi se sa baterijama od 58 i 77 kWh, za domet od 431 do 582 km po WLTP normi. Manja baterija se na brzom punjaču napuni od 10 do 80 % za oko 24 minuta, veća za oko 28. Prednjeg prtljažnika nema. Tehnički je blizak VW ID.4, a od njega se razlikuje većim prtljažnikom. Ako vam ovoliko prostora ne treba, Elroq je kraći i jeftiniji, a po tehnici sličan."
+  ]
  },
  "skoda-enyaq-coupe": {
   "kwh": "58 / 77",
@@ -425,7 +524,10 @@
  },
  "volvo-ex30": {
   "kwh": "51 / 69",
-  "range_text": "337 / 475 km"
+  "range_text": "337 / 475 km",
+  "intro": [
+   "Volvo EX30 je najmanji Volvo i najlakši način da se uđe u ovaj brend: kompaktni SUV dužine 4,23 m. Nudi se sa baterijama od 51 i 69 kWh, za domet od 337 do 475 km po WLTP normi. Na brzom punjaču od 10 do 80 % puni za oko 26 do 27 minuta. Unutrašnjost je svedena do krajnosti: ispred vozača nema klasičnih instrumenata, a skoro sve se podešava preko centralnog ekrana. Nekome to prija, nekome smeta posle prve nedelje. Prtljažnik je mali, 318 litara, uz svega 7 litara napred, pa je za porodicu tesan. Za par ili za grad ima više smisla, a u istoj klasi su Mini Aceman i Kia EV3."
+  ]
  },
  "volvo-ex60": {
   "kwh": "83 / 95 / 117",

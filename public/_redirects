@@ -1,0 +1,3 @@
+# Privremeno sakriveni modeli (ne prodaju se u Srbiji). 302 = privremeno; vraćanje: obrisati red i listed_on_site u brands.json
+/modeli/mg-mg4-electric /brendovi/mg 302
+/modeli/mg-mg5-electric /brendovi/mg 302
