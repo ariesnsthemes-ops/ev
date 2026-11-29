@@ -1,11 +1,12 @@
-# Fuel price check for the cost calculator (kalkulator-troskova).
+# Fuel price check for the cost calculator (kalkulator-troskova). Source: must.gov.rs (the Ministry's weekly notice).
 # The Ministry of Trade sets new maximum prices every Friday at 15:00 (Belgrade).
-# Runs (Belgrade time): every day at 7:00, and on Friday at 15:10 with a retry at 16:10.
+# Runs (Belgrade time): every day at 7:00, and on Friday at 15:10 with retries at 16:10 and 17:10.
 # GitHub schedules in UTC, so each time is listed for winter (UTC+1) and summer (UTC+2) time;
 # the extra run does no harm. Each run writes today's date as "provereno" (shown on the site as
 # "cene na dan ...") and changes the prices only when they changed.
 # When src/data/gorivo.json changed, the run commits it; that push makes Cloudflare rebuild and publish the site.
-# If the source can't be read or the numbers look wrong, the run fails, nothing on the site changes,
+# If the source can't be read, the newest notice is not for the current week, or the numbers look wrong,
+# the run fails, nothing on the site changes (not even the check date),
 # and GitHub emails you ("Run failed: Cene goriva"). Every run is listed under Actions > Cene goriva.
 name: Cene goriva
 
@@ -15,8 +16,18 @@ on:
     - cron: '0 6 * * *'      # 7:00 winter time (CET)  / 8:00 summer time
     - cron: '10 13 * * 5'    # Friday 15:10 summer time
     - cron: '10 14 * * 5'    # Friday 15:10 winter time / 16:10 summer time
-    - cron: '10 15 * * 5'    # Friday 16:10 winter time (retry)
-  workflow_dispatch: {}      # "Run workflow" button for a manual check
+    - cron: '10 15 * * 5'    # Friday 16:10 winter time (retry) / 17:10 summer time
+    - cron: '10 16 * * 5'    # Friday 17:10 winter time (second retry)
+  workflow_dispatch:         # "Run workflow" button: leave both fields empty for a normal check,
+    inputs:                  # or fill both to write the prices by hand when the source can't be read
+      benzin:
+        description: 'BMB 95, RSD/l (samo za ručni unos, npr. 201)'
+        required: false
+        default: ''
+      dizel:
+        description: 'Evrodizel, RSD/l (samo za ručni unos, npr. 233)'
+        required: false
+        default: ''
 
 permissions:
   contents: write
@@ -36,8 +47,16 @@ jobs:
         with:
           python-version: '3.12'
 
-      - name: Read fuel prices
-        run: python3 scripts/update_fuel.py
+      - name: Read fuel prices (must.gov.rs) or write the prices entered by hand
+        env:
+          BENZIN: ${{ github.event.inputs.benzin }}
+          DIZEL: ${{ github.event.inputs.dizel }}
+        run: |
+          if [ -n "$BENZIN" ] || [ -n "$DIZEL" ]; then
+            python3 scripts/update_fuel.py --manual "$BENZIN" "$DIZEL"
+          else
+            python3 scripts/update_fuel.py
+          fi
 
       - name: Commit and push if the prices or the check date changed (Cloudflare then rebuilds)
         run: |
