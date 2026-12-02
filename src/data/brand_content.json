@@ -618,7 +618,7 @@
   "importer": "Porsche SCG d.o.o.",
   "about": [
    "Audi je nemački proizvođač automobila sa sedištem u Ingolštatu, deo grupe Volkswagen.",
-   "U ponudi električnih automobila u Srbiji su A6 Avant e-tron, A6 Sportback e-tron, Q6 SUV e-tron, e-tron GT quattro i RS e-tron GT."
+   "U ponudi električnih automobila u Srbiji su A2 e-tron, A6 Avant e-tron, A6 Sportback e-tron, Q4 e-tron, Q4 Sportback e-tron, Q6 SUV e-tron, e-tron GT quattro i RS e-tron GT."
   ],
   "dealers": [
    {
@@ -1260,6 +1260,7 @@
   "founded": "1931",
   "hq": "Štutgart, Nemačka",
   "importer": "Porsche SCG d.o.o.",
+  "intro_html": "Porsche u svojoj ponudi ima tri potpuno električna modela: Taycan, Macan i Cayenne Electric. Zainteresovani kupci mogu da zakažu i obave probnu vožnju u ovlašćenom prodajno-servisnom centru Porsche Centar Beograd, na adresi <a href=\"https://www.google.com/maps/search/?api=1&amp;query=Radni%C4%8Dka+4%2C+Beograd\" target=\"_blank\" rel=\"noopener\">Radnička 4</a>.",
   "about": [
    "Porsche je nemački proizvođač sportskih automobila sa sedištem u Štutgartu.",
    "Električni modeli su Taycan 4, Macan 4 i Cayenne Turbo Electric."
@@ -1475,6 +1476,14 @@
     ],
     "email": "prodajavozila@suzuki-srbija.rs",
     "hours": "Ponedeljak-Petak 08:00-18:00, subota 09:00-14:00"
+   },
+   {
+    "city": "Niš",
+    "name": "EURO SUMAR d.o.o. – Carbox",
+    "role": "Prodajni salon",
+    "address": "Bulevar Svetog cara Konstantina 80-82",
+    "zip": "18000 Niš",
+    "phone": "+381 18 588 022"
    }
   ]
  },
@@ -2421,6 +2430,34 @@
     "role": "Ovlašćeni diler",
     "address": "Obilazni put bb",
     "phone": "015 376 411"
+   }
+  ]
+ },
+ "zeekr": {
+  "name": "Zeekr",
+  "data_slug": "zeekr",
+  "logo": "zeekr.svg",
+  "founded": "2021",
+  "hq": "Džeđijang, Kina",
+  "importer": null,
+  "about": [
+   "Zeekr je premijum brend električnih automobila koji je 2021. godine osnovala kineska grupa Geely.",
+   "U Srbiji se prodaju modeli Zeekr 7X, 7GT, X i 001."
+  ],
+  "dealers": [
+   {
+    "city": "Beograd",
+    "name": "Zeekr Beograd",
+    "role": "Prodaja i servis",
+    "address": "Autoput za Novi Sad 98",
+    "zip": "11080 Beograd-Zemun",
+    "phone_label": "TELEFON (PRODAJA)",
+    "phone": "+381 11 40 44 232",
+    "email": "zeekrbg@zeekr-see.eu",
+    "hours": "Pon-Pet 08:00-19:00, sub 09:00-15:00",
+    "service_phone": "+381 11 40 40 351",
+    "service_email": "zeekrbg@zeekr-see.eu",
+    "service_hours": "Pon-Pet 07:00-20:00, sub 08:00-15:00"
    }
   ]
  }

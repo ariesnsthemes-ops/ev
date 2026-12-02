@@ -318,11 +318,11 @@
  },
  "porsche-macan-4": {
   "kwh": "100",
-  "range_text": "572 km"
+  "range_text": "572 / 601 km"
  },
  "porsche-macan-4s": {
   "kwh": "100",
-  "range_text": "556 km"
+  "range_text": "556 / 573 km"
  },
  "renault-5-e-tech": {
   "kwh": "40 / 52",
@@ -562,5 +562,33 @@
   "intro": [
    "Fiat Grande Panda se proizvodi u Srbiji, u fabrici Stellantis u Kragujevcu. Dug je 4,0 m, sa baterijom od 44 kWh (LFP) i dometom do 320 km po kombinovanom WLTP ciklusu, a motor ima 83 kW (113 KS) i pokreće prednje točkove. Na brzom punjaču snage do 100 kW od 20 do 80 % puni za oko 27 minuta. Zanimljivo rešenje je spiralni kabl za punjenje kod kuće, ugrađen u sam auto, pa ne zauzima mesto u prtljažniku. Prtljažnik ima 361 litar, više nego kod Renaulta 5 ili Hyundai Instera. Za česte duže vožnje auto-putem 320 km je na granici. Tehnički je srodan Citroënu ë-C3."
   ]
+ },
+ "audi-a2-e-tron": {
+  "kwh": "50 / 58 / 79",
+  "range_text": "421 / 628 km"
+ },
+ "audi-q4-e-tron": {
+  "kwh": "59 / 77",
+  "range_text": "427 / 561 km"
+ },
+ "audi-q4-sportback-e-tron": {
+  "kwh": "59 / 77",
+  "range_text": "437 / 574 km"
+ },
+ "zeekr-7x": {
+  "kwh": "75 / 100",
+  "range_text": "482 / 627 km"
+ },
+ "zeekr-7gt": {
+  "kwh": "75 / 100",
+  "range_text": "519 / 655 km"
+ },
+ "zeekr-x": {
+  "kwh": "61 / 69",
+  "range_text": "405 / 415 km"
+ },
+ "zeekr-001": {
+  "kwh": "100",
+  "range_text": "585 / 620 km"
  }
 }

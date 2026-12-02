@@ -1410,5 +1410,47 @@
    "https://www.fiat.rs/omni/konfigurator"
   ],
   "notes": "fiat.rs konfigurator, tehnički podaci (Bojan, 2026-11-28)"
+ },
+ {
+  "id": "audi-a2-e-tron",
+  "length_mm": 4324,
+  "width_mm": 1789,
+  "width_note": "bez retrovizora",
+  "height_mm": 1548,
+  "clearance_mm": null,
+  "seats": 5,
+  "sources": [
+   "https://www.audi.co.uk/en/models/a2-e-tron/a2-e-tron/",
+   "https://uploads.audi.com/system/production/car_motorizations/1751/file_en/26997d9095d63c61b476a74039c4b4f4eba2e4db/eTD-Audi-A2-e-tron-240kW_261001.pdf"
+  ],
+  "notes": "Audi UK (official): length 4324, width 1789 without mirrors / 2039 with, height 1548-1583 (lowest used), wheelbase 2765-2770. Audi eTD A2 e-tron 240 kW (10/2026): 4324 x 1789. Net battery 50/58/79 kWh per Audi price list (MY2027). Ground clearance not stated.",
+  "height_txt": "1.548–1.583 mm"
+ },
+ {
+  "id": "audi-q4-e-tron",
+  "length_mm": 4603,
+  "width_mm": 1865,
+  "width_note": "bez retrovizora",
+  "height_mm": 1619,
+  "clearance_mm": null,
+  "seats": 5,
+  "sources": [
+   "https://www.audi.at/q4-e-tron/q4-suv-e-tron/technische-daten"
+  ],
+  "notes": "Audi Austria (official), Q4 SUV e-tron 150 kW, 2026 update: length 4603, width 1865, height 1619, wheelbase 2771. Net battery 59/77 kWh per Audi press release and price list."
+ },
+ {
+  "id": "audi-q4-sportback-e-tron",
+  "length_mm": 4603,
+  "width_mm": 1865,
+  "width_note": "bez retrovizora",
+  "height_mm": null,
+  "clearance_mm": null,
+  "seats": 5,
+  "sources": [
+   "https://www.audi.at/q4-e-tron/q4-sportback-e-tron/faszination",
+   "https://emea-dam.audi.com/adobe/assets/urn:aaid:aem:6936a693-e4c4-4ecd-8009-49c28dbc681f/original/as/Q4-PA-Sportback-e-tron-abmessungen.pdf"
+  ],
+  "notes": "Official Audi sources agree on length 4603 and width 1865 (2108 with mirrors). Height left out: audi.at says 1600, Audi dimensions PDF says 1614. Net battery 59/77 kWh."
  }
 ]

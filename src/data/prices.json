@@ -30,7 +30,8 @@
     "peugeot": "https://www.peugeot.rs/",
     "skoda": "https://www.skoda.rs/",
     "volvo": "https://www.volvocars.com/rs/",
-    "fiat": "https://www.fiat.rs/"
+    "fiat": "https://www.fiat.rs/",
+    "zeekr": "https://www.zeekr-see.eu/rs/"
   },
   "_brand_sites_verified": [
     "byd",
@@ -712,7 +713,7 @@
         "source": "uvoznik",
         "note": "ručno uneo Bojan: jmev.rs/elight.html, Karakteristike vozila (subvencija je uračunata)"
       },
-      "price_note": "sa uračunatom državnom subvencijom"
+      "price_note": "cena uvoznika uključuje subvenciju iz 2026; program je zatvoren 1. 12. 2026, proverite cenu kod distributera"
     },
     "jmev-ev3": {
       "name": "JMEV EV3",
@@ -916,19 +917,19 @@
       "checked": "2026-11-28",
       "changed": "2026-11-28",
       "status": "ok",
-      "note": "RUČNO ZAKLJUČANO 35.990 € (od 2026-11-28)",
+      "note": "RUČNO ZAKLJUČANO 31.990 € (od 2026-12-02)",
       "source": "uvoznik",
       "pdf_match": "02",
       "row_anchor": "Srbija",
       "column": 2,
       "dealer_urls": {},
       "lock": {
-        "price_eur": 35990,
-        "since": "2026-11-28",
+        "price_eur": 31990,
+        "since": "2026-12-02",
         "source": "uvoznik",
-        "note": "ručno uneo Bojan: lynkco-see.com/rs: 35.990 € - 4.000 € premijerni popust - 5.000 € subvencija = 26.990 €"
+        "note": "Bojan, 2. 12. 2026: subvencija za 2026. zatvorena 1. 12. 2026; cena bez subvencije uz premijerni popust = 26.990 € + 5.000 € = 31.990 € (ranije zaključano 35.990 € od 2026-11-28)"
       },
-      "price_note": "26.990 € uz premijerni popust i državnu subvenciju"
+      "price_note": "uz premijerni popust, bez državne subvencije"
     },
     "mazda-6e": {
       "name": "Mazda 6e",
@@ -1547,6 +1548,164 @@
         "note": "ručno uneo Bojan: fiat.rs konfigurator, Electric 83 kW (113 KS), oprema Pop, cena vozila od 23.990 €"
       },
       "dealer_urls": {}
+    },
+    "audi-a2-e-tron": {
+      "name": "Audi A2 e-tron",
+      "match": "A2 e-tron",
+      "url": "https://www.audi.rs/elektromobilnost/svi-elektro-modeli-audi?categories=electric",
+      "price_eur": 34900,
+      "checked": "2026-12-02",
+      "changed": "2026-12-02",
+      "status": "ok",
+      "note": "RUČNO ZAKLJUČANO 34.900 € (od 2026-12-02)",
+      "dealer_urls": {},
+      "source": "uvoznik",
+      "lock": {
+        "price_eur": 34900,
+        "since": "2026-12-02",
+        "source": "uvoznik",
+        "note": "ručno uneo Bojan: Audi konfigurator (audi.rs), najjeftinija verzija od 34.900 €"
+      }
+    },
+    "audi-q4-e-tron": {
+      "name": "Audi Q4 e-tron",
+      "match": "Q4 e-tron",
+      "url": "https://www.audi.rs/elektromobilnost/svi-elektro-modeli-audi?categories=electric",
+      "price_eur": 56768,
+      "checked": "2026-12-02",
+      "changed": "2026-12-02",
+      "status": "ok",
+      "note": "RUČNO ZAKLJUČANO 56.768 € (od 2026-12-02)",
+      "dealer_urls": {},
+      "source": "uvoznik",
+      "lock": {
+        "price_eur": 56768,
+        "since": "2026-12-02",
+        "source": "uvoznik",
+        "note": "ručno uneo Bojan: Audi konfigurator (audi.rs), najjeftinija verzija od 56.768 €"
+      }
+    },
+    "audi-q4-sportback-e-tron": {
+      "name": "Audi Q4 Sportback e-tron",
+      "match": "Q4 Sportback e-tron",
+      "url": "https://www.audi.rs/elektromobilnost/svi-elektro-modeli-audi?categories=electric",
+      "price_eur": 58803,
+      "checked": "2026-12-02",
+      "changed": "2026-12-02",
+      "status": "ok",
+      "note": "RUČNO ZAKLJUČANO 58.803 € (od 2026-12-02)",
+      "dealer_urls": {},
+      "source": "uvoznik",
+      "lock": {
+        "price_eur": 58803,
+        "since": "2026-12-02",
+        "source": "uvoznik",
+        "note": "ručno uneo Bojan: Audi konfigurator (audi.rs), najjeftinija verzija od 58.803 €"
+      }
+    },
+    "zeekr-7x": {
+      "name": "Zeekr 7X",
+      "match": "Zeekr 7X",
+      "url": "https://www.zeekr-see.eu/rs/vozila/7x",
+      "price_eur": 51990,
+      "checked": "2026-12-02",
+      "changed": "2026-12-02",
+      "status": "ok",
+      "note": "RUČNO ZAKLJUČANO 51.990 € (od 2026-12-02); skripta prati dugme Cenovnik na stranici modela (PDF)",
+      "dealer_urls": {},
+      "source": "uvoznik",
+      "link_word": "cenovnik|pricelist",
+      "extra_sources": [
+        {
+          "label": "zeekr-see.eu/rs/ponuda",
+          "url": "https://www.zeekr-see.eu/rs/ponuda",
+          "match": "Zeekr 7X"
+        }
+      ],
+      "lock": {
+        "price_eur": 51990,
+        "since": "2026-12-02",
+        "source": "uvoznik",
+        "note": "ručno uneo Bojan: Zeekr_7X_Pricelist_RS_261026.pdf: Core RWD 51.990 €, Long Range RWD 56.990 €, Privilege AWD 63.990 €"
+      }
+    },
+    "zeekr-7gt": {
+      "name": "Zeekr 7GT",
+      "match": "Zeekr 7GT",
+      "url": "https://www.zeekr-see.eu/rs/vozila/7gt",
+      "price_eur": 44490,
+      "checked": "2026-12-02",
+      "changed": "2026-12-02",
+      "status": "ok",
+      "note": "RUČNO ZAKLJUČANO 44.490 € (od 2026-12-02); skripta prati dugme Cenovnik na stranici modela (PDF)",
+      "dealer_urls": {},
+      "source": "uvoznik",
+      "link_word": "cenovnik|pricelist",
+      "extra_sources": [
+        {
+          "label": "zeekr-see.eu/rs/ponuda",
+          "url": "https://www.zeekr-see.eu/rs/ponuda",
+          "match": "Zeekr 7GT"
+        }
+      ],
+      "lock": {
+        "price_eur": 44490,
+        "since": "2026-12-02",
+        "source": "uvoznik",
+        "note": "ručno uneo Bojan: Zeekr_7GT_Pricelist_RS_261026.pdf: Core RWD 44.490 €, Long Range RWD 51.890 €, Privilege AWD 57.690 €"
+      }
+    },
+    "zeekr-x": {
+      "name": "Zeekr X",
+      "match": "Zeekr X",
+      "url": "https://www.zeekr-see.eu/rs/vozila/x",
+      "price_eur": 42490,
+      "checked": "2026-12-02",
+      "changed": "2026-12-02",
+      "status": "ok",
+      "note": "RUČNO ZAKLJUČANO 42.490 € (od 2026-12-02); skripta prati dugme Cenovnik na stranici modela (PDF)",
+      "dealer_urls": {},
+      "source": "uvoznik",
+      "link_word": "cenovnik|pricelist",
+      "extra_sources": [
+        {
+          "label": "zeekr-see.eu/rs/ponuda",
+          "url": "https://www.zeekr-see.eu/rs/ponuda",
+          "match": "Zeekr X"
+        }
+      ],
+      "lock": {
+        "price_eur": 42490,
+        "since": "2026-12-02",
+        "source": "uvoznik",
+        "note": "ručno uneo Bojan: Zeekr_X_Pricelist_RS_261026.pdf: Long Range RWD (A2) 42.490 €, Privilege AWD (A2) 46.490 €"
+      }
+    },
+    "zeekr-001": {
+      "name": "Zeekr 001",
+      "match": "Zeekr 001",
+      "url": "https://www.zeekr-see.eu/rs/vozila/001",
+      "price_eur": 56490,
+      "checked": "2026-12-02",
+      "changed": "2026-12-02",
+      "status": "ok",
+      "note": "RUČNO ZAKLJUČANO 56.490 € (od 2026-12-02); skripta prati dugme Cenovnik na stranici modela (PDF)",
+      "dealer_urls": {},
+      "source": "uvoznik",
+      "link_word": "cenovnik|pricelist",
+      "extra_sources": [
+        {
+          "label": "zeekr-see.eu/rs/ponuda",
+          "url": "https://www.zeekr-see.eu/rs/ponuda",
+          "match": "Zeekr 001"
+        }
+      ],
+      "lock": {
+        "price_eur": 56490,
+        "since": "2026-12-02",
+        "source": "uvoznik",
+        "note": "ručno uneo Bojan: Zeekr_001_Pricelist_RS_261026.pdf: Long Range RWD 56.490 €, Performance AWD 61.490 €, Privilege AWD 66.490 €, Sport Edition AWD 69.790 €"
+      }
     }
   }
 }

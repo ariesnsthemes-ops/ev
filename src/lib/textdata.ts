@@ -7,7 +7,7 @@ import { joinSr, mm, pyjson } from './util';
 /** Every page address (without .html), the way the old build listed them: index first, then sorted. */
 export function pageList(): string[] {
   const pages = ['brendovi', 'distributeri', 'kalkulator-troskova', 'kontakt', 'modeli', 'najveci-domet', 'o-nama', 'politika-privatnosti',
-    'punjaci', 'subvencije-elektricni-automobili-2026', 'uporedi', ...(ADS_ENABLED ? ['oglasavanje'] : []), ...CATS.map((c) => c.path),
+    'punjaci', 'subvencije-elektricni-automobili', 'uporedi', ...(ADS_ENABLED ? ['oglasavanje'] : []), ...CATS.map((c) => c.path),
     ...ORDER.map((s) => `brendovi/${s}`), ...ALL_IDS.map((i) => `modeli/${i}`)];
   return ['index', ...pages.map((p) => p + '.html').sort().map((p) => p.slice(0, -5))];
 }
@@ -28,7 +28,7 @@ export function llms(): string {
   const lines = [`# ${SITE}`, '', '> Nezvanični informativni sajt o potpuno električnim automobilima koji se prodaju u Srbiji: modeli, domet (WLTP), baterija i kontakti ovlašćenih distributera. Hibridi nisu uključeni.', '',
     '## Glavne stranice', `- [Svi modeli](${DOMAIN}/modeli): ${ALL_IDS.length} električnih modela`, `- [Brendovi](${DOMAIN}/brendovi)`,
     `- [Najveći domet](${DOMAIN}/najveci-domet)`, `- [Distributeri po gradovima](${DOMAIN}/distributeri)`, `- [Punjači za električne automobile (mapa)](${DOMAIN}/punjaci)`,
-    `- [Subvencije 2026](${DOMAIN}/subvencije-elektricni-automobili-2026)`, `- [Kalkulator troškova](${DOMAIN}/kalkulator-troskova): trošak struje u odnosu na benzin i dizel`, `- [Uporedi modele](${DOMAIN}/uporedi): poređenje do tri modela`,
+    `- [Subvencije za električne automobile](${DOMAIN}/subvencije-elektricni-automobili)`, `- [Kalkulator troškova](${DOMAIN}/kalkulator-troskova): trošak struje u odnosu na benzin i dizel`, `- [Uporedi modele](${DOMAIN}/uporedi): poređenje do tri modela`,
     `- [O nama](${DOMAIN}/o-nama): izvori podataka i metodologija`, `- [Kontakt](${DOMAIN}/kontakt)`, '',
     '## Kompletni podaci', `- [llms-full.txt](${DOMAIN}/llms-full.txt): svi modeli sa dometom, baterijom, dimenzijama i gradovima distributera, na jednom mestu`,
     `- [modeli.json](${DOMAIN}/podaci/modeli.json): isti podaci u JSON formatu`, '', '## Brendovi'];
@@ -76,7 +76,7 @@ export function fullData(): { text: string; json: string } {
         gradovi_distributera: cities, ...dd });
     }
   }
-  full.push('## Ostalo', `- Subvencije 2026: ${DOMAIN}/subvencije-elektricni-automobili-2026`,
+  full.push('## Ostalo', `- Subvencije za električne automobile: ${DOMAIN}/subvencije-elektricni-automobili`,
     `- Distributeri po gradovima: ${DOMAIN}/distributeri`, `- Kalkulator troškova (struja i gorivo): ${DOMAIN}/kalkulator-troskova`, `- Mapa punjača: ${DOMAIN}/punjaci`, `- Uporedi modele: ${DOMAIN}/uporedi`,
     '- Kontakt i ispravke podataka: office@evomobil.rs', '');
   const json = pyjson({ izvor: SITE, url: DOMAIN + '/', azurirano: UPDATED, napomena: 'Domet po WLTP normi; podaci sa zvaničnih sajtova proizvođača i uvoznika; null = nije objavljeno.', modeli: data }, { indent: 1 });

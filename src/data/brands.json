@@ -776,8 +776,8 @@
           "name": "Lynk & Co 02",
           "powertrain": "EV",
           "body": "SUV",
-          "price_from_eur": 26990,
-          "note": "uključuje 4.000 € popusta i 5.000 € državne subvencije",
+          "price_from_eur": 31990,
+          "note": "uključuje 4.000 € premijernog popusta, bez državne subvencije",
           "range_wltp_km": 445,
           "body_note": "crossover"
         },
@@ -987,6 +987,17 @@
       "description_sr": "Audi je nemački proizvođač automobila sa sedištem u Ingolštatu, deo grupe Volkswagen.",
       "models": [
         {
+          "name": "A2 e-tron",
+          "powertrain": "EV",
+          "body": "Hečbek",
+          "range_wltp_km": 628,
+          "battery_kwh": [
+            50.0,
+            58.0,
+            79.0
+          ]
+        },
+        {
           "name": "A6 Avant e-tron",
           "powertrain": "EV",
           "body": "Karavan",
@@ -999,6 +1010,26 @@
           "body": "Sedan",
           "range_wltp_km": 711,
           "battery_kwh": 94.9
+        },
+        {
+          "name": "Q4 e-tron",
+          "powertrain": "EV",
+          "body": "SUV",
+          "range_wltp_km": 561,
+          "battery_kwh": [
+            59.0,
+            77.0
+          ]
+        },
+        {
+          "name": "Q4 Sportback e-tron",
+          "powertrain": "EV",
+          "body": "SUV",
+          "range_wltp_km": 574,
+          "battery_kwh": [
+            59.0,
+            77.0
+          ]
         },
         {
           "name": "Q6 SUV e-tron",
@@ -1412,15 +1443,17 @@
           "name": "Macan 4",
           "powertrain": "EV",
           "body": "SUV",
-          "range_wltp_km": 572,
-          "battery_kwh": 100.0
+          "range_wltp_km": 601,
+          "battery_kwh": 100.0,
+          "range_note": "Porsche Center Belgrade, vozila sa zaliha 2026-12-02: 572 i 601 km (zavisno od opreme)"
         },
         {
           "name": "Macan 4S",
           "powertrain": "EV",
           "body": "SUV",
-          "range_wltp_km": 556,
-          "battery_kwh": 100.0
+          "range_wltp_km": 573,
+          "battery_kwh": 100.0,
+          "range_note": "Porsche Center Belgrade, vozila sa zaliha 2026-12-02: 556, 570 i 573 km (zavisno od opreme)"
         },
         {
           "name": "Cayenne Turbo Electric",
@@ -2079,6 +2112,66 @@
           "range_note": "fiat.rs konfigurator: Electric 83 kW (113 KS), 320 km WLTP kombinovano, 16,8 kWh/100 km (Bojan, 2026-11-28)"
         }
       ]
+    },
+    {
+      "slug": "zeekr",
+      "name": "Zeekr",
+      "website": "https://www.zeekr-see.eu/rs/",
+      "importer": null,
+      "address": "Autoput za Novi Sad 98, 11080 Beograd-Zemun",
+      "phone": "011 404 4232",
+      "email": "zeekrbg@zeekr-see.eu",
+      "dealer_locator": null,
+      "logo_url": null,
+      "description_sr": "Zeekr je premijum brend električnih automobila koji je 2021. godine osnovala kineska grupa Geely.",
+      "models": [
+        {
+          "name": "Zeekr 7X",
+          "powertrain": "EV",
+          "body": "SUV",
+          "range_wltp_km": 627,
+          "battery_kwh": [
+            75.0,
+            100.0
+          ],
+          "range_note": "Zeekr Srbija, Glavne karakteristike (mart 2026), brošura 001 (05/2026), cenovnik 7X (26.10.2026); dodato 2026-12-02"
+        },
+        {
+          "name": "Zeekr 7GT",
+          "powertrain": "EV",
+          "body": "Karavan",
+          "range_wltp_km": 655,
+          "battery_kwh": [
+            75.0,
+            100.0
+          ],
+          "range_note": "domet \"do\", cilj proizvođača (nije homologovan WLTP), Glavne karakteristike mart 2026"
+        },
+        {
+          "name": "Zeekr X",
+          "powertrain": "EV",
+          "body": "SUV",
+          "range_wltp_km": 415,
+          "battery_kwh": [
+            61.0,
+            69.0
+          ],
+          "range_note": "Zeekr Srbija, Glavne karakteristike (mart 2026), brošura 001 (05/2026), cenovnik 7X (26.10.2026); dodato 2026-12-02"
+        },
+        {
+          "name": "Zeekr 001",
+          "powertrain": "EV",
+          "body": "Karavan",
+          "range_wltp_km": 620,
+          "battery_kwh": 100.0,
+          "range_note": "Zeekr Srbija, Glavne karakteristike (mart 2026), brošura 001 (05/2026), cenovnik 7X (26.10.2026); dodato 2026-12-02"
+        }
+      ],
+      "social": {},
+      "gaps": [
+        "importer"
+      ],
+      "logo_file": "logos/zeekr.svg"
     }
   ]
 }

@@ -18,7 +18,7 @@ export interface Dealer {
 }
 export interface Brand {
   slug: string; name: string; data_slug: string; logo: string; founded?: string | null; hq?: string | null;
-  importer?: string | null; intro?: string; about: string[]; dealers: Dealer[]; models: string[];
+  importer?: string | null; intro?: string; /** brand's own intro text with links, used as sent */ intro_html?: string; about: string[]; dealers: Dealer[]; models: string[];
 }
 export interface Model {
   id: string; b: string; n: string; full: string; cls: string | null; sil: string | null;
@@ -44,14 +44,17 @@ function modelId(brandSlug: string, brandName: string, modelName: string): strin
 /** Photo file per model id (img/<file> and img/<file minus .webp>-640.webp). */
 const PHOTO_IDS = ['kia-ev9', 'porsche-cayenne-turbo-electric', 'bmw-i4-m50', 'bmw-ix-m-model', 'bmw-i7-m70', 'bmw-i4', 'bmw-i5', 'bmw-ix', 'bmw-ix3', 'bmw-ix5', 'bmw-i3', 'bmw-ix1', 'bmw-i7',
   'hyundai-ioniq-5', 'hyundai-ioniq-6', 'hyundai-ioniq-6-n', 'hyundai-ioniq-9', 'hyundai-inster', 'cupra-tavascan', 'mazda-cx-6e', 'mazda-6e', 'cupra-raval', 'dacia-spring', 'kia-ev6', 'kia-ev4', 'kia-ev3', 'kia-ev2',
-  'porsche-macan-4', 'porsche-taycan-4', 'ford-explorer-ev', 'ford-capri', 'audi-rs-e-tron-gt', 'audi-a6-avant-e-tron', 'audi-a6-sportback-e-tron', 'audi-q6-suv-e-tron', 'audi-e-tron-gt-quattro', 'toyota-bz4x', 'toyota-bz4x-touring', 'toyota-c-hr-plus', 'ford-mustang-mach-e', 'ford-puma-gen-e', 'renault-twingo-e-tech', 'renault-5-e-tech', 'renault-4-e-tech',
+  'porsche-macan-4', 'porsche-taycan-4', 'ford-explorer-ev', 'ford-capri', 'audi-rs-e-tron-gt', 'audi-a2-e-tron', 'audi-q4-e-tron', 'audi-q4-sportback-e-tron', 'audi-a6-avant-e-tron', 'audi-a6-sportback-e-tron', 'audi-q6-suv-e-tron', 'audi-e-tron-gt-quattro', 'toyota-bz4x', 'toyota-bz4x-touring', 'toyota-c-hr-plus', 'ford-mustang-mach-e', 'ford-puma-gen-e', 'renault-twingo-e-tech', 'renault-5-e-tech', 'renault-4-e-tech',
   'suzuki-e-vitara', 'volkswagen-id-polo', 'volkswagen-id-3-neo', 'volkswagen-id-4', 'volkswagen-id-5', 'volkswagen-id-7', 'foton-etunland', 'byd-dolphin-surf', 'byd-atto-2-comfort', 'byd-atto-3-evo', 'byd-seal', 'byd-sealion-7',
   'mg-mg4-electric', 'mg-mg5-electric', 'mg-mgs5-ev', 'changan-deepal-s05', 'changan-deepal-s07', 'geely-e5', 'dongfeng-box', 'jac-t9-ev', 'jac-e30x', 'jmev-ev3', 'jmev-elight', 'jmev-ewind', 'leapmotor-b03x', 'leapmotor-b05', 'leapmotor-b10',
   'leapmotor-c10', 'leapmotor-t03', 'mini-countryman', 'mini-aceman', 'mini-cooper', 'opel-astra-electric', 'opel-frontera-electric', 'opel-mokka-electric', 'citroen-e-c3', 'citroen-e-c3-aircross', 'citroen-e-c5-aircross', 'citroen-e-c4', 'citroen-e-c4-x',
-  'skoda-elroq', 'skoda-enyaq', 'skoda-enyaq-coupe', 'volvo-ex30', 'volvo-ex60', 'volvo-ex90', 'volvo-es90', 'porsche-macan-4s', 'peugeot-e-208', 'peugeot-e-2008', 'peugeot-e-308', 'peugeot-e-3008', 'fiat-grande-panda'];
+  'skoda-elroq', 'skoda-enyaq', 'skoda-enyaq-coupe', 'volvo-ex30', 'volvo-ex60', 'volvo-ex90', 'volvo-es90', 'porsche-macan-4s', 'peugeot-e-208', 'peugeot-e-2008', 'peugeot-e-308', 'peugeot-e-3008', 'fiat-grande-panda',
+  'zeekr-7x', 'zeekr-7gt', 'zeekr-x', 'zeekr-001'];
 /** A replaced photo ALWAYS gets a new file name with "-new" (a second replacement "-new-2", …): img/ is cached for 30 days. */
 const PHOTO_RENAMED: Record<string, string> = { 'leapmotor-t03': 'evomobil-leapmotor-t03-new.webp', 'leapmotor-b05': 'evomobil-leapmotor-b05-new.webp',
-  'citroen-e-c5-aircross': 'evomobil-citroen-e-c5-aircross-new.webp', 'audi-rs-e-tron-gt': 'evomobil-audi-rs-e-tron-gt-new.webp' };
+  'citroen-e-c5-aircross': 'evomobil-citroen-e-c5-aircross-new.webp', 'audi-rs-e-tron-gt': 'evomobil-audi-rs-e-tron-gt-new.webp',
+  'porsche-macan-4s': 'evomobil-porsche-macan-4s-new.webp', 'porsche-macan-4': 'evomobil-porsche-macan-4-new.webp',
+  'porsche-taycan-4': 'evomobil-porsche-taycan-4-new.webp', 'porsche-cayenne-turbo-electric': 'evomobil-porsche-cayenne-turbo-electric-new.webp' };
 const PHOTO_FILES: Record<string, string> = Object.fromEntries(PHOTO_IDS.map((i) => [i, PHOTO_RENAMED[i] ?? `evomobil-${i}.webp`]));
 
 const BODY: Record<string, [string, string | null]> = {

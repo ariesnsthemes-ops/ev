@@ -1,0 +1,91 @@
+---
+// Subsidy guide. State on 2 Dec 2026: the 2026 programme closed on 1 Dec 2026, the 2027 programme is not announced yet.
+// When the 2027 programme is published: update STATUS_DATE, the status line, the keybox, the "2027" section and the FAQ.
+// Old address /subvencije-elektricni-automobili-2026 redirects here (public/_redirects).
+import Base from '../layouts/Base.astro';
+import { DOMAIN, SITE } from '../config';
+import { crumbs, ldBreadcrumbs, ldFaq, qaBlock, type Crumb, type QA } from '../lib/html';
+
+const STATUS_DATE = '2026-12-02';
+const STATUS_TXT = '2. decembar 2026.';
+const path = 'subvencije-elektricni-automobili.html';
+const crumb: Crumb[] = [['Početna', 'index.html'], ['Subvencije', path]];
+const qa: QA[] = [
+  ['Da li još mogu da dobijem subvenciju za električni automobil?', 'Za 2026. ne. Prijave su zatvorene 1. decembra 2026. Program za 2027. još nije objavljen.'],
+  ['Kada će biti subvencije za 2027?', 'Datum nije poznat. U 2026. uredba je usvojena u februaru, a prijave su počele 1. marta.'],
+  ['Kupio sam auto, a nisam podneo zahtev do 1. decembra. Mogu li naknadno?', 'Po pravilima za 2026, zahtev se podnosio pre kupovine, na osnovu predugovora, za vozilo koje još nije registrovano. Naknadna prijava nije bila predviđena.'],
+  ['Podneo sam zahtev pre roka. Gde da proverim status?', 'Rešenje stiže u eSanduče na portalu eUprava. Za status zahteva obratite se Ministarstvu zaštite životne sredine.'],
+  ['Da li subvencija važi za hibride i polovna vozila?', 'U 2026. nije važila. Program je obuhvatao samo nova vozila sa isključivo električnim pogonom.'],
+];
+const ld = [ldBreadcrumbs(crumb), ldFaq(qa),
+  { '@context': 'https://schema.org', '@type': 'Article', headline: 'Subvencije za električne automobile u Srbiji',
+    dateModified: STATUS_DATE, inLanguage: 'sr-Latn', mainEntityOfPage: `${DOMAIN}/subvencije-elektricni-automobili`,
+    publisher: { '@type': 'Organization', name: SITE, url: DOMAIN + '/' } }];
+---
+<Base path={path} title={`Subvencije za električne automobile 2027: stanje | ${SITE}`} ld={ld}
+  desc="Program subvencija za 2026. zatvoren je 1. 12. 2026. Šta se zna o 2027, koliko je iznosila podrška i kako se prijavljivalo preko eUprave.">
+<main id="top">
+  <section class="phero">
+    <div class="wrap">
+      <Fragment set:html={crumbs(crumb, '')} />
+      <h1>Subvencije za električne automobile u Srbiji</h1>
+      <p class="updated">Ažurirano: {STATUS_TXT}</p>
+      <p class="answer">Prijave za 2026. zatvorene su 1. decembra 2026. Program za 2027. još nije objavljen. Stranica će biti ažurirana čim Ministarstvo zaštite životne sredine objavi nove uslove.</p>
+      <div class="keybox"><dl>
+        <div><dt>PROGRAM ZA 2026.</dt><dd>Zatvoren 1. 12. 2026.</dd></div>
+        <div><dt>PROGRAM ZA 2027.</dt><dd>Još nije objavljen</dd></div>
+        <div><dt>IZNOS U 2026. (AUTOMOBIL)</dt><dd>5.000 €</dd></div>
+        <div><dt>BUDŽET ZA 2026.</dt><dd>170 miliona dinara</dd></div>
+      </dl></div>
+    </div>
+  </section>
+  <section class="sec" style="padding-top:0">
+    <div class="wrap prose">
+      <p>U 2026. godini država je kupcima novih vozila na isključivo električni pogon davala do 5.000 € po automobilu. Ispod je pregled tog programa i onoga što se za sada zna o 2027.</p>
+
+      <h2>Kada se očekuju subvencije za 2027?</h2>
+      <p>Zvaničnog datuma još nema. Za orijentaciju: uredba za 2026. usvojena je početkom februara 2026, a prijave su počele 1. marta. Prvobitni rok bio je 30. septembar, pa je produžen do 1. decembra.</p>
+      <p>Ako se program nastavi, nova uredba bi mogla da stigne sličnim tempom. To nije potvrđeno, kao ni iznos podrške ni vrste vozila koje će biti obuhvaćene.</p>
+      <p>Ako planirate kupovinu početkom 2027, pitajte prodavca da li je cena iskazana sa subvencijom ili bez nje. Pojedini uvoznici i dalje navode cene sa uračunatom subvencijom iz 2026.</p>
+
+      <h2>Koliko je iznosila subvencija u 2026.</h2>
+      <div class="tbl-wrap"><table class="cmp">
+        <thead><tr><th>Kategorija</th><th>Vrsta vozila</th><th>Iznos</th></tr></thead>
+        <tbody>
+          <tr><td>M1</td><td>Putnički automobil</td><td class="n">5.000 €</td></tr>
+          <tr><td>N1</td><td>Lako teretno vozilo (do 3,5 t)</td><td class="n">5.000 €</td></tr>
+          <tr><td>L3–L7</td><td>Motocikl, tricikl, četvorocikl</td><td class="n">500 €</td></tr>
+          <tr><td>L1 i L2</td><td>Moped i laki tricikl</td><td class="n">250 €</td></tr>
+        </tbody>
+      </table></div>
+      <p>Iznosi su propisani u evrima, a isplaćivani u dinarima po srednjem kursu NBS na dan uplate. Ukupan budžet za 2026. bio je 170 miliona dinara. Subvencije su dodeljivane redom, prema potpunim zahtevima, dok ima novca. Hibridi i polovna vozila nisu bili obuhvaćeni.</p>
+
+      <h2>Ko je mogao da se prijavi</h2>
+      <p>Fizička lica, preduzetnici i pravna lica. Vozilo je moralo da bude novo, da nije korišćeno i da nije registrovano pre podnošenja zahteva.</p>
+
+      <h2>Kako je izgledala prijava u 2026.</h2>
+      <p>Postupak za 2027. može biti drugačiji. U 2026. išlo je ovim redom:</p>
+      <ol>
+        <li><strong>Predugovor sa prodavcem.</strong> U njemu su tip i model vozila, cena, broj šasije i račun prodavca. Uz to idu predračun i izjava dobavljača da je vozilo na stanju i da ispunjava uslove.</li>
+        <li><strong>Zahtev preko portala eUprava.</strong> Postoje posebne usluge za građane i za firme. Zahtev se potpisuje aplikacijom ConsentID ili kvalifikovanim elektronskim sertifikatom.</li>
+        <li><strong>Prilozi.</strong> Potvrda o izmirenim javnim prihodima, potvrda lokalne poreske administracije, potvrda o homologaciji (Agencija za bezbednost saobraćaja) i COC potvrda.</li>
+        <li><strong>Rešenje.</strong> Ministarstvo šalje rešenje u eSanduče na portalu eUprava.</li>
+        <li><strong>Kupovina.</strong> Kupac uplaćuje ostatak cene i dostavlja ugovor i dokaz o uplati. Subvencija se isplaćuje prodavcu, a kod lizinga lizing kući.</li>
+      </ol>
+
+      <h3 style="margin-top:28px">Kupovina na lizing</h3>
+      <p>U 2026. finansijski lizing je bio dozvoljen. Korisnik je davaocu lizinga plaćao najmanje 15 % kupoprodajne cene, a subvencija je išla lizing kući.</p>
+
+      <h2>Šta subvencija znači za cenu</h2>
+      <p>Vozilo od 30.000 € − subvencija 5.000 € = <strong>25.000 €</strong>.</p>
+      <p>Dok program za 2027. ne bude potvrđen, računajte sa punom cenom. <a href="modeli">Pogledajte sve električne modele u Srbiji.</a></p>
+
+      <h2>Česta pitanja</h2>
+    </div>
+    <div class="wrap"><Fragment set:html={qaBlock(qa)} /></div>
+    <div class="wrap">
+      <p class="sources">Izvori: <a href="https://www.ekologija.gov.rs/saopstenja/vesti/pocelo-elektronsko-prijavljivanje-za-subvencionisanu-kupovinu-elektricnih-vozila-preko-euprave" rel="noopener" target="_blank">Ministarstvo zaštite životne sredine, mart 2026</a>; <a href="https://dmotion.rs/2026/02/09/usvojena-uredba-o-subvencionisanju-elektricnih-vozila/" rel="noopener" target="_blank">Dmotion, 9. februar 2026</a>; <a href="https://obrazac.rs/subvencije-za-elektricna-vozila/" rel="noopener" target="_blank">Obrazac.rs, 8. jul 2026</a>; <a href="https://energetskiportal.rs/produzen-rok-za-subvencije-za-elektricna-vozila/" rel="noopener" target="_blank">Energetski portal, septembar 2026</a>. evomobil.rs nije zvanični izvor; pre kupovine proverite aktuelne uslove kod Ministarstva zaštite životne sredine.</p>
+    </div>
+  </section>
+</main>
+</Base>
