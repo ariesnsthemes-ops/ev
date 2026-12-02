@@ -104,3 +104,15 @@ export function pyRound1(x: number): number {
   const v = (+int + carry) + t / 10;
   return neg ? -v : v;
 }
+
+/** Dealer cities after "u": one city in the locative ("u Beogradu"), several as a list ("u gradovima Beograd, Niš i Novi Sad"). */
+const LOCATIVE: Record<string, string> = {
+  Beograd: 'Beogradu', 'Novi Sad': 'Novom Sadu', 'Niš': 'Nišu', 'Čačak': 'Čačku', Subotica: 'Subotici', 'Šabac': 'Šapcu',
+  Kragujevac: 'Kragujevcu', Zrenjanin: 'Zrenjaninu', Jagodina: 'Jagodini', 'Požarevac': 'Požarevcu', 'Pančevo': 'Pančevu',
+  'Novi Pazar': 'Novom Pazaru', 'Užice': 'Užicu', Mladenovac: 'Mladenovcu', Majur: 'Majuru', Kraljevo: 'Kraljevu', Sombor: 'Somboru',
+  'Bačka Topola': 'Bačkoj Topoli', Valjevo: 'Valjevu', 'Kruševac': 'Kruševcu', 'Paraćin': 'Paraćinu',
+};
+export function inCities(cities: string[]): string {
+  if (cities.length === 1) return LOCATIVE[cities[0]] ? `u ${LOCATIVE[cities[0]]}` : `u gradu ${cities[0]}`;
+  return `u gradovima ${joinSr(cities)}`;
+}

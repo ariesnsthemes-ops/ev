@@ -4,7 +4,7 @@ import Base from '../../layouts/Base.astro';
 import { DOMAIN, SITE } from '../../config';
 import { card, crumbs, dealerSection, ldBreadcrumbs, ldFaq, logoSpan, picture, qaBlock, type Crumb, type QA } from '../../lib/html';
 import { ALL_IDS, CLS_WORD, DIMS, brands, citiesOf, kwhTxt, models, priceOf, rangeTxt } from '../../lib/site';
-import { E, joinSr, mm } from '../../lib/util';
+import { E, inCities, joinSr, mm } from '../../lib/util';
 
 export const getStaticPaths = () => ALL_IDS.map((id) => ({ params: { id } }));
 
@@ -12,10 +12,9 @@ const { id: mid } = Astro.params;
 const m = models[mid], b = brands[m.b], pre = '../', cities = citiesOf(m.b);
 const cw = (m.cls && CLS_WORD[m.cls]) || 'automobil';
 const rng = rangeTxt(m, true);
-const cityWord = cities.length === 1 ? 'gradu' : 'gradovima';
 const summary = `${m.full} je potpuno električni ${cw} brenda ${b.name}. `
   + (rng ? `Prema podacima proizvođača ili uvoznika ima domet ${rng} po WLTP normi` + (m.kwh ? ` i bateriju od ${kwhTxt(m)}` : '') + '. ' : m.kwh ? `Ima bateriju od ${kwhTxt(m)}. ` : '')
-  + (cities.length ? `U Srbiji ga prodaju ovlašćeni distributeri u ${cityWord} ${joinSr(cities)}.` : '');
+  + (cities.length ? `U Srbiji ga prodaju ovlašćeni distributeri ${inCities(cities)}.` : '');
 const price = priceOf(mid);
 const eur = (v: number) => v.toLocaleString('de-DE') + ' €';
 const dmy = (d: string) => d.split('-').reverse().map((x) => String(Number(x))).join('. ') + '.';
@@ -60,7 +59,7 @@ const fq = m.faq || {};
 const qa: QA[] = [];
 if (rng) qa.push([`Koliki je domet modela ${m.full}?`, fq.range || `${m.full} ima domet ${rng} po WLTP normi, prema podacima proizvođača ili uvoznika. Stvarni domet zavisi od načina vožnje, temperature i opterećenja.`]);
 if (m.kwh) qa.push([`Koliki je kapacitet baterije modela ${m.full}?`, fq.battery || `${m.full} ima bateriju kapaciteta ${kwhTxt(m)}.`]);
-if (cities.length) qa.push([`Gde mogu kupiti ${m.full} u Srbiji?`, fq.buy || `${m.full} prodaju ovlašćeni distributeri brenda ${b.name} u ${cityWord} ${joinSr(cities)}. Kontakti su navedeni na ovoj stranici.`]);
+if (cities.length) qa.push([`Gde mogu kupiti ${m.full} u Srbiji?`, fq.buy || `${m.full} prodaju ovlašćeni distributeri brenda ${b.name} ${inCities(cities)}. Kontakti su navedeni na ovoj stranici.`]);
 qa.push([`Da li je ${m.full} hibrid?`, fq.hybrid || `Ne. ${m.full} je potpuno električni automobil, bez motora sa unutrašnjim sagorevanjem.`]);
 
 const car: Record<string, unknown> = { '@context': 'https://schema.org', '@type': 'Car', name: m.full, model: m.n,
