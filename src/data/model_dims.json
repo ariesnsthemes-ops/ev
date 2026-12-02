@@ -1452,5 +1452,64 @@
    "https://emea-dam.audi.com/adobe/assets/urn:aaid:aem:6936a693-e4c4-4ecd-8009-49c28dbc681f/original/as/Q4-PA-Sportback-e-tron-abmessungen.pdf"
   ],
   "notes": "Official Audi sources agree on length 4603 and width 1865 (2108 with mirrors). Height left out: audi.at says 1600, Audi dimensions PDF says 1614. Net battery 59/77 kWh."
+ },
+ {
+  "id": "zeekr-7x",
+  "length_mm": 4787,
+  "width_mm": 1930,
+  "width_note": "bez retrovizora",
+  "height_mm": 1650,
+  "clearance_mm": 172,
+  "seats": 5,
+  "sources": [
+   "https://www.zeekr-see.eu/rs/vozila/7x",
+   "https://www.zeekr.eu/en-se/models/7x",
+   "https://ev-database.org/car/3082/Zeekr-7X-Long-Range-RWD"
+  ],
+  "notes": "Zeekr Srbija (zeekr-see.eu/rs/vozila/7x, 2026-12-02): length 4787, max height with antenna 1650, width incl. mirrors 2100, wheelbase 2900. Width without mirrors 1930 and 5 seats from EV Database. Ground clearance 172 per zeekr.eu."
+ },
+ {
+  "id": "zeekr-7gt",
+  "length_mm": 4817,
+  "width_mm": 1910,
+  "width_note": "bez retrovizora",
+  "height_mm": 1456,
+  "clearance_mm": null,
+  "seats": 5,
+  "sources": [
+   "https://www.zeekr.eu/en-se/models/7gt",
+   "https://ev-database.org/car/3429/Zeekr-7GT-Long-Range-RWD"
+  ],
+  "notes": "Zeekr EU: max height 1456. EV Database (MY26): length 4817, width 1910 / 2070 with mirrors, height 1456, wheelbase 2900, 5 seats."
+ },
+ {
+  "id": "zeekr-x",
+  "length_mm": 4432,
+  "width_mm": 1836,
+  "width_note": "bez retrovizora",
+  "height_mm": 1566,
+  "clearance_mm": null,
+  "seats": 5,
+  "sources": [
+   "https://www.zeekr.eu/models/x",
+   "https://ev-database.org/car/3585/Zeekr-X-Long-Range-RWD"
+  ],
+  "notes": "Zeekr EU: length 4432, max height 1566, width incl. mirrors 2029, wheelbase 2750. EV Database (MY26): width 1836 without mirrors, 5 seats."
+ },
+ {
+  "id": "zeekr-001",
+  "length_mm": 4955,
+  "width_mm": 1999,
+  "width_note": "bez retrovizora",
+  "height_mm": 1560,
+  "clearance_mm": null,
+  "seats": 5,
+  "sources": [
+   "https://www.zeekr-see.eu/rs/vozila/001",
+   "https://www.zeekr.eu/en-se/models/001",
+   "https://zeekr.eu/content/dam/zeekreuwebsite/leaflet/zeekr_Leaflet%20001_2024.pdf",
+   "https://ev-database.org/car/1933/Zeekr-001-Long-Range-RWD"
+  ],
+  "notes": "Zeekr Srbija (zeekr-see.eu/rs/vozila/001, 2026-12-02): max height with antenna 1560, length 4955, wheelbase 2999, width incl. mirrors 2225. Width without mirrors 1999 per Zeekr EU leaflet MY2024; 5 seats per EV Database."
  }
 ]
