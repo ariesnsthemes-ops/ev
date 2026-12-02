@@ -2460,5 +2460,36 @@
     "service_hours": "Pon-Pet 07:00-20:00, sub 08:00-15:00"
    }
   ]
+ },
+ "gac": {
+  "name": "GAC",
+  "data_slug": "gac",
+  "logo": "gac.svg",
+  "founded": "1997",
+  "hq": "Guangdžou, Kina",
+  "importer": null,
+  "about": [
+   "GAC (Guangzhou Automobile Group) je kineski proizvođač automobila sa sedištem u Guangdžouu, osnovan 1997. godine.",
+   "U Srbiji se prodaju električni modeli AION UT i AION V."
+  ],
+  "dealers": [
+   {
+    "city": "Beograd",
+    "name": "GAC centar Beograd",
+    "role": "Prodaja i servis",
+    "address": "Autoput za Novi Sad 98",
+    "zip": "11080 Beograd-Zemun",
+    "phone_label": "TELEFON (PRODAJA)",
+    "phone": "+381 62 800 1263",
+    "email": "prodajabg@gac-see.net",
+    "hours": "Pon-Pet 08:00-19:00, sub 09:00-15:00",
+    "service_phone": [
+     "+381 11 316 54 96",
+     "+381 62 80 99 111"
+    ],
+    "service_email": "servisbg@gac-see.net",
+    "service_hours": "Pon-Pet 07:00-20:00, sub 09:00-15:00"
+   }
+  ]
  }
 }

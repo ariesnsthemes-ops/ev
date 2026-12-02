@@ -31,7 +31,8 @@
     "skoda": "https://www.skoda.rs/",
     "volvo": "https://www.volvocars.com/rs/",
     "fiat": "https://www.fiat.rs/",
-    "zeekr": "https://www.zeekr-see.eu/rs/"
+    "zeekr": "https://www.zeekr-see.eu/rs/",
+    "gac": "https://www.gac-srbija.rs/"
   },
   "_brand_sites_verified": [
     "byd",
@@ -1706,6 +1707,50 @@
         "source": "uvoznik",
         "note": "ručno uneo Bojan: Zeekr_001_Pricelist_RS_261026.pdf: Long Range RWD 56.490 €, Performance AWD 61.490 €, Privilege AWD 66.490 €, Sport Edition AWD 69.790 €"
       }
+    },
+    "gac-aion-ut": {
+      "name": "GAC AION UT",
+      "match": "AION UT",
+      "url": "https://www.gac-srbija.rs/vozila/aion_ut",
+      "price_eur": 26999,
+      "checked": "2026-12-02",
+      "changed": "2026-12-02",
+      "status": "ok",
+      "note": "RUČNO ZAKLJUČANO 26.999 € (od 2026-12-02); skripta prati dugme Akcijski cenovnik (PDF), najniža cena u redu PREMIUM",
+      "dealer_urls": {},
+      "source": "uvoznik",
+      "lock": {
+        "price_eur": 26999,
+        "since": "2026-12-02",
+        "source": "uvoznik",
+        "note": "ručno uneo Bojan: AION UT_SRB_17112026.pdf. Premium: redovna 28.999 €. Early Bird popust 2.000 €. Early Bird cena 26.999 €"
+      },
+      "price_note": "Early Bird cena, redovna 28.999 €",
+      "link_word": "akcijski cenovnik|cenovnik",
+      "row_anchor": "PREMIUM",
+      "column": "min"
+    },
+    "gac-aion-v": {
+      "name": "GAC AION V",
+      "match": "AION V",
+      "url": "https://www.gac-srbija.rs/vozila/aion_v",
+      "price_eur": 35999,
+      "checked": "2026-12-02",
+      "changed": "2026-12-02",
+      "status": "ok",
+      "note": "RUČNO ZAKLJUČANO 35.999 € (od 2026-12-02); skripta prati dugme Akcijski cenovnik (PDF), najniža cena u redu PREMIUM",
+      "dealer_urls": {},
+      "source": "uvoznik",
+      "lock": {
+        "price_eur": 35999,
+        "since": "2026-12-02",
+        "source": "uvoznik",
+        "note": "ručno uneo Bojan: AION V_SRB_17112026.pdf. Premium: redovna 37.999 €. Early Bird popust 2.000 €. Early Bird cena 35.999 €"
+      },
+      "price_note": "Early Bird cena, redovna 37.999 €",
+      "link_word": "akcijski cenovnik|cenovnik",
+      "row_anchor": "PREMIUM",
+      "column": "min"
     }
   }
 }

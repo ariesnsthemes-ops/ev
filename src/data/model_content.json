@@ -590,5 +590,13 @@
  "zeekr-001": {
   "kwh": "100",
   "range_text": "585 / 620 km"
+ },
+ "gac-aion-ut": {
+  "kwh": "60",
+  "range_text": "430 km"
+ },
+ "gac-aion-v": {
+  "kwh": "75",
+  "range_text": "510 km"
  }
 }

@@ -1511,5 +1511,33 @@
    "https://ev-database.org/car/1933/Zeekr-001-Long-Range-RWD"
   ],
   "notes": "Zeekr Srbija (zeekr-see.eu/rs/vozila/001, 2026-12-02): max height with antenna 1560, length 4955, wheelbase 2999, width incl. mirrors 2225. Width without mirrors 1999 per Zeekr EU leaflet MY2024; 5 seats per EV Database."
+ },
+ {
+  "id": "gac-aion-ut",
+  "length_mm": 4270,
+  "width_mm": 1850,
+  "width_note": "bez retrovizora",
+  "height_mm": 1575,
+  "clearance_mm": null,
+  "seats": 5,
+  "sources": [
+   "GAC Srbija (sajt modela, 2026-12-02)",
+   "https://ev-database.org/car/3518/GAC-AION-UT-60-kWh"
+  ],
+  "notes": "GAC Srbija: 4270 x 1850 x 1575, wheelbase 2750. EV Database (EU): same, width with mirrors 2073, 5 seats."
+ },
+ {
+  "id": "gac-aion-v",
+  "length_mm": 4605,
+  "width_mm": 1854,
+  "width_note": "bez retrovizora",
+  "height_mm": 1686,
+  "clearance_mm": null,
+  "seats": 5,
+  "sources": [
+   "GAC Srbija (sajt modela, 2026-12-02)",
+   "https://www.gacgroup.com/en-eu/configuration/aion-v/2024"
+  ],
+  "notes": "GAC Srbija and GAC Europe configuration: 4605 x 1854 x 1686, wheelbase 2775, seating capacity 5."
  }
 ]

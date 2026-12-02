@@ -49,7 +49,7 @@ const PHOTO_IDS = ['kia-ev9', 'porsche-cayenne-turbo-electric', 'bmw-i4-m50', 'b
   'mg-mg4-electric', 'mg-mg5-electric', 'mg-mgs5-ev', 'changan-deepal-s05', 'changan-deepal-s07', 'geely-e5', 'dongfeng-box', 'jac-t9-ev', 'jac-e30x', 'jmev-ev3', 'jmev-elight', 'jmev-ewind', 'leapmotor-b03x', 'leapmotor-b05', 'leapmotor-b10',
   'leapmotor-c10', 'leapmotor-t03', 'mini-countryman', 'mini-aceman', 'mini-cooper', 'opel-astra-electric', 'opel-frontera-electric', 'opel-mokka-electric', 'citroen-e-c3', 'citroen-e-c3-aircross', 'citroen-e-c5-aircross', 'citroen-e-c4', 'citroen-e-c4-x',
   'skoda-elroq', 'skoda-enyaq', 'skoda-enyaq-coupe', 'volvo-ex30', 'volvo-ex60', 'volvo-ex90', 'volvo-es90', 'porsche-macan-4s', 'peugeot-e-208', 'peugeot-e-2008', 'peugeot-e-308', 'peugeot-e-3008', 'fiat-grande-panda',
-  'zeekr-7x', 'zeekr-7gt', 'zeekr-x', 'zeekr-001'];
+  'zeekr-7x', 'zeekr-7gt', 'zeekr-x', 'zeekr-001', 'gac-aion-ut', 'gac-aion-v'];
 /** A replaced photo ALWAYS gets a new file name with "-new" (a second replacement "-new-2", …): img/ is cached for 30 days. */
 const PHOTO_RENAMED: Record<string, string> = { 'leapmotor-t03': 'evomobil-leapmotor-t03-new.webp', 'leapmotor-b05': 'evomobil-leapmotor-b05-new.webp',
   'citroen-e-c5-aircross': 'evomobil-citroen-e-c5-aircross-new.webp', 'audi-rs-e-tron-gt': 'evomobil-audi-rs-e-tron-gt-new.webp',

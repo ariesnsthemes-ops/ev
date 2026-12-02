@@ -2172,6 +2172,41 @@
         "importer"
       ],
       "logo_file": "logos/zeekr.svg"
+    },
+    {
+      "slug": "gac",
+      "name": "GAC",
+      "website": "https://www.gac-srbija.rs/",
+      "importer": null,
+      "address": "Autoput za Novi Sad 98, 11080 Beograd-Zemun",
+      "phone": "+381 62 800 1263",
+      "email": "prodajabg@gac-see.net",
+      "dealer_locator": null,
+      "logo_url": null,
+      "description_sr": "GAC (Guangzhou Automobile Group) je kineski proizvođač automobila sa sedištem u Guangdžouu.",
+      "models": [
+        {
+          "name": "AION UT",
+          "powertrain": "EV",
+          "body": "Hečbek",
+          "range_wltp_km": 430,
+          "battery_kwh": 60.0,
+          "range_note": "WLTP, GAC Srbija; baterija 60 kWh LFP po GAC Europe (gacgroup.com/en-eu), 2026-12-02"
+        },
+        {
+          "name": "AION V",
+          "powertrain": "EV",
+          "body": "SUV",
+          "range_wltp_km": 510,
+          "battery_kwh": 75.0,
+          "range_note": "WLTP, GAC Srbija (75 kWh; GAC Europe navodi 75,26 kWh), 2026-12-02"
+        }
+      ],
+      "social": {},
+      "gaps": [
+        "importer"
+      ],
+      "logo_file": "logos/gac.svg"
     }
   ]
 }
