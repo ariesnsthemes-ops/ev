@@ -1,0 +1,1384 @@
+# ford-capri  2026-12-03
+
+izvor uvoznik: https://ford.rs/brochures_and_pricelists/ -> not-found: html, cenovnik se bira po naslovu; pregledano linkova: 1
+izvor autostadmotors.rs: https://autostadmotors.rs/capri/ -> not-found: html, nema cene u EUR
+izvor fordsabac.rs: https://fordsabac.rs/storage/catalogs/pdfs/50-capri-cenovnik.pdf -> ok: pdf, prva cena posle naziva modela
+
+====================================================================================================
+https://ford.rs/brochures_and_pricelists/
+[html, 2354 znakova]
+ 
+Kontakt
+VOZILA
+SERVIS I ODRŽAVANJE
+IZDAVANJE POTVRDA
+PROBNA VOŽNJA
+KATALOZI I CENOVNICI
+Naši onlajn katalozi i cenovnici pružaju iste informacije kao i štampani, ali su brži i ekološki prihvatljiviji.
+SVA VOZILA
+PUTNIČKA VOZILA
+LAKA KOMERCIJALNA VOZILA
+PUTNIČKA VOZILA
+PUMA
+Katalozi i cenovnici
+PUMA GEN-E
+Katalozi i cenovnici
+NOVA KUGA
+Katalozi i cenovnici
+EXPLORER EV
+Katalozi i cenovnici
+CAPRI®
+Katalozi i cenovnici
+MUSTANG MACH-E
+Katalozi i cenovnici
+NOVI MUSTANG
+Katalozi i cenovnici
+NOVI TOURNEO COURIER
+Katalozi i cenovnici
+NOVI TOURNEO CONNECT
+Katalozi i cenovnici
+NOVI TOURNEO CUSTOM
+Katalozi i cenovnici
+LAKA KOMERCIJALNA VOZILA
+RANGER RAPTOR
+Katalozi i cenovnici
+RANGER PHEV
+Katalozi i cenovnici
+RANGER
+Katalozi i cenovnici
+NOVI TRANSIT COURIER
+Katalozi i cenovnici
+NOVI TRANSIT CONNECT
+Katalozi i cenovnici
+NOVI TRANSIT CUSTOM
+Katalozi i cenovnici
+NOVI E-TRANSIT CUSTOM
+Katalozi i cenovnici
+TRANSIT
+Katalozi i cenovnici
+E-TRANSIT
+Katalozi i cenovnici
+TRANSIT ŠASIJA
+Katalozi i cenovnici
+BUDUĆA VOZILA
+Vozila
+Hibridni i električni
+SUV i krosover
+Performanse
+Furgon i kombi
+Pick-up
+Buduća vozila
+Servis i održavanje
+Opoziv vozila
+Garancije
+Servis i popravka vozila
+Pneumatici
+Ford podrška
+Ford tehnologija
+Mild Hybrid tehnologija
+Hybrid tehnologija
+Punjenje
+Ford SYNC
+Plug-in
+Elektrifikacija 2030
+Za kompanije
+© 2024 Ford Motor Company Ltd | Grand Motors Srbija | tel: +381 11 2090610
+Mapa sajta
+Pristupačnost
+Uslovi korišćenja
+Ford uses a combination of traditional through-the-lens photography, Computer Generated Imagery (CGI) from digital vehicle models, and generative Artificial Intelligence (gen-AI) in the creation of films and images shown across this website
+Ova web lokacija koristi kolačiće koji joj omogućavaju da pravilno funkcioniše, pamti vašu istoriju pregledanja i brže organizuje sadržaj tako da odgovara vašim željenim interesovanjima. Detalji o Ford kolačićima i uputstva za njihovo onemogućavanje mogu se naći u dokumentu 'Kolačići' koji se nalazi u 'podnožju' stranice. Da bismo mogli da koristimo neke funkcije ove web stranice, potrebno je da zatražimo vašu saglasnost. Slažem se sa upotrebom kolačića:
+Podešavanja
+Prihvati
+Možete uređivati kolačiće klikom na dugme Podešavanja.
+Za više informacija o kolačićima i našoj politici privatnosti, pogledajte dokumente na dnu stranice.
+Otvori Politiku Privatnosti
+
+--- linkovi (href | tekst | naslov kartice) ---
+https://ford.rs/dealerships | Kontakt | PUMA
+https://ford.rs/ |  | PUMA
+https://ford.rs//izdavanje-potvrda | IZDAVANJE POTVRDA | PUMA
+https://ford.rs/testdrives | PROBNA VOŽNJA | PUMA
+https://ford.rs/puma | PUMA       rs | PUMA
+https://ford.rs/puma-bev | Puma GEN-E       rs | Puma GEN-E
+https://ford.rs/nova-kuga | NOVA KUGA       rs | NOVA KUGA
+https://ford.rs/explorer-ev | EXPLORER EV       rs | EXPLORER EV
+https://ford.rs/capri | Capri®       rs | Capri®
+https://ford.rs/mustang-mach-e | Mustang Mach-E       rs | Mustang Mach-E
+https://ford.rs/novi-mustang | NOVI MUSTANG       rs | NOVI MUSTANG
+https://ford.rs/novi-tourneo-courier | NOVI TOURNEO COURIER       rs | NOVI TOURNEO COURIER
+https://ford.rs/tourneo-connect | Novi Tourneo Connect       rs | Novi Tourneo Connect
+https://ford.rs/novi-tourneo-custom | NOVI TOURNEO CUSTOM       rs | NOVI TOURNEO CUSTOM
+https://ford.rs/novi-raptor | Ranger Raptor       rs | Ranger Raptor
+https://ford.rs/ranger-phev | Ranger PHEV       rs | Ranger PHEV
+https://ford.rs/novi-ranger | RANGER       rs | RANGER
+https://ford.rs/novi-transit-courier | NOVI TRANSIT COURIER       rs | NOVI TRANSIT COURIER
+https://ford.rs/novi-transit-connect | NOVI TRANSIT CONNECT       rs | NOVI TRANSIT CONNECT
+https://ford.rs/novi-transit-custom | Novi Transit Custom       rs | Novi Transit Custom
+https://ford.rs/novi-e-transit-custom | Novi E-Transit Custom       rs | Novi E-Transit Custom
+https://ford.rs/transit | Transit       rs | Transit
+https://ford.rs/e-transit | E-Transit       rs | E-Transit
+https://ford.rs/chassis-cab | TRANSIT ŠASIJA       rs | TRANSIT ŠASIJA
+https://ford.rs/puma | PUMA       rs | PUMA
+https://ford.rs/puma-bev | Puma GEN-E       rs | Puma GEN-E
+https://ford.rs/nova-kuga | NOVA KUGA       rs | NOVA KUGA
+https://ford.rs/explorer-ev | EXPLORER EV       rs | EXPLORER EV
+https://ford.rs/capri | Capri®       rs | Capri®
+https://ford.rs/mustang-mach-e | Mustang Mach-E       rs | Mustang Mach-E
+https://ford.rs/puma | PUMA       rs | PUMA
+https://ford.rs/capri | Capri®       rs | Capri®
+https://ford.rs/explorer-ev | EXPLORER EV       rs | EXPLORER EV
+https://ford.rs/mustang-mach-e | Mustang Mach-E       rs | Mustang Mach-E
+https://ford.rs/novi-tourneo-courier | NOVI TOURNEO COURIER       rs | NOVI TOURNEO COURIER
+https://ford.rs/tourneo-connect | Novi Tourneo Connect       rs | Novi Tourneo Connect
+https://ford.rs/novi-tourneo-custom | NOVI TOURNEO CUSTOM       rs | NOVI TOURNEO CUSTOM
+https://ford.rs/ranger-phev | Ranger PHEV       rs | Ranger PHEV
+https://ford.rs/novi-e-transit-custom | Novi E-Transit Custom       rs | Novi E-Transit Custom
+https://ford.rs/e-transit | E-Transit       rs | E-Transit
+https://ford.rs/novi-mustang | NOVI MUSTANG       rs | NOVI MUSTANG
+https://ford.rs/novi-raptor | Ranger Raptor       rs | Ranger Raptor
+https://ford.rs/tourneo-connect | Novi Tourneo Connect       rs | Novi Tourneo Connect
+https://ford.rs/novi-raptor | Ranger Raptor       rs | Ranger Raptor
+https://ford.rs/ranger-phev | Ranger PHEV       rs | Ranger PHEV
+https://ford.rs/novi-ranger | RANGER       rs | RANGER
+https://ford.rs/novi-transit-courier | NOVI TRANSIT COURIER       rs | NOVI TRANSIT COURIER
+https://ford.rs/novi-transit-connect | NOVI TRANSIT CONNECT       rs | NOVI TRANSIT CONNECT
+https://ford.rs/novi-transit-custom | Novi Transit Custom       rs | Novi Transit Custom
+https://ford.rs/novi-e-transit-custom | Novi E-Transit Custom       rs | Novi E-Transit Custom
+https://ford.rs/transit | Transit       rs | Transit
+https://ford.rs/e-transit | E-Transit       rs | E-Transit
+https://ford.rs/chassis-cab | TRANSIT ŠASIJA       rs | TRANSIT ŠASIJA
+https://ford.rs/zakazite-servis | Zakazivanje servisa | PUMA
+https://ford.rs/service-and-support/service-and-maintenance/service-and-repair | Više informacija | PUMA
+https://ford.rs/garancije | Garancije | PUMA
+https://ford.rs//izdavanje-potvrda | Zahtev za izdavanje potvrde proizvođača | PUMA
+https://ford.rs/service-and-support/service-and-maintenance/ford-assistance | Više informacija | PUMA
+https://ford.rs/brochures_and_pricelists/# |  | PUMA
+https://ford.rs/dodatna-oprema | Više informacija | PUMA
+https://www.ford.rs/media_assets/3eb9be76-b151-4c61-8a3b-299bbc7ebc5f | Vodič ekonomičnosti potrošnje emisije CO2 | PUMA
+https://ford.rs/puma | PUMA       rs | PUMA
+https://ford.rs/puma-bev | Puma GEN-E       rs | Puma GEN-E
+https://ford.rs/nova-kuga | NOVA KUGA       rs | NOVA KUGA
+https://ford.rs/explorer-ev | EXPLORER EV       rs | EXPLORER EV
+https://ford.rs/capri | Capri®       rs | Capri®
+https://ford.rs/mustang-mach-e | Mustang Mach-E       rs | Mustang Mach-E
+https://ford.rs/novi-mustang | NOVI MUSTANG       rs | NOVI MUSTANG
+https://ford.rs/novi-tourneo-courier | NOVI TOURNEO COURIER       rs | NOVI TOURNEO COURIER
+https://ford.rs/tourneo-connect | Novi Tourneo Connect       rs | Novi Tourneo Connect
+https://ford.rs/novi-tourneo-custom | NOVI TOURNEO CUSTOM       rs | NOVI TOURNEO CUSTOM
+https://ford.rs/novi-raptor | Ranger Raptor       rs | Ranger Raptor
+https://ford.rs/ranger-phev | Ranger PHEV       rs | Ranger PHEV
+https://ford.rs/novi-ranger | RANGER       rs | RANGER
+https://ford.rs/novi-transit-courier | NOVI TRANSIT COURIER       rs | NOVI TRANSIT COURIER
+https://ford.rs/novi-transit-connect | NOVI TRANSIT CONNECT       rs | NOVI TRANSIT CONNECT
+https://ford.rs/novi-transit-custom | Novi Transit Custom       rs | Novi Transit Custom
+https://ford.rs/novi-e-transit-custom | Novi E-Transit Custom       rs | Novi E-Transit Custom
+https://ford.rs/transit | Transit       rs | Transit
+https://ford.rs/e-transit | E-Transit       rs | E-Transit
+https://ford.rs/chassis-cab | TRANSIT ŠASIJA       rs | TRANSIT ŠASIJA
+https://ford.rs/puma | PUMA       rs | PUMA
+https://ford.rs/puma-bev | Puma GEN-E       rs | Puma GEN-E
+https://ford.rs/nova-kuga | NOVA KUGA       rs | NOVA KUGA
+https://ford.rs/explorer-ev | EXPLORER EV       rs | EXPLORER EV
+https://ford.rs/capri | Capri®       rs | Capri®
+https://ford.rs/mustang-mach-e | Mustang Mach-E       rs | Mustang Mach-E
+https://ford.rs/puma | PUMA       rs | PUMA
+https://ford.rs/capri | Capri®       rs | Capri®
+https://ford.rs/explorer-ev | EXPLORER EV       rs | EXPLORER EV
+https://ford.rs/mustang-mach-e | Mustang Mach-E       rs | Mustang Mach-E
+https://ford.rs/novi-tourneo-courier | NOVI TOURNEO COURIER       rs | NOVI TOURNEO COURIER
+https://ford.rs/tourneo-connect | Novi Tourneo Connect       rs | Novi Tourneo Connect
+https://ford.rs/novi-tourneo-custom | NOVI TOURNEO CUSTOM       rs | NOVI TOURNEO CUSTOM
+https://ford.rs/ranger-phev | Ranger PHEV       rs | Ranger PHEV
+https://ford.rs/novi-e-transit-custom | Novi E-Transit Custom       rs | Novi E-Transit Custom
+https://ford.rs/e-transit | E-Transit       rs | E-Transit
+https://ford.rs/novi-mustang | NOVI MUSTANG       rs | NOVI MUSTANG
+https://ford.rs/novi-raptor | Ranger Raptor       rs | Ranger Raptor
+https://ford.rs/tourneo-connect | Novi Tourneo Connect       rs | Novi Tourneo Connect
+https://ford.rs/novi-raptor | Ranger Raptor       rs | Ranger Raptor
+https://ford.rs/ranger-phev | Ranger PHEV       rs | Ranger PHEV
+https://ford.rs/novi-ranger | RANGER       rs | RANGER
+https://ford.rs/novi-transit-courier | NOVI TRANSIT COURIER       rs | NOVI TRANSIT COURIER
+https://ford.rs/novi-transit-connect | NOVI TRANSIT CONNECT       rs | NOVI TRANSIT CONNECT
+https://ford.rs/novi-transit-custom | Novi Transit Custom       rs | Novi Transit Custom
+https://ford.rs/novi-e-transit-custom | Novi E-Transit Custom       rs | Novi E-Transit Custom
+https://ford.rs/transit | Transit       rs | Transit
+https://ford.rs/e-transit | E-Transit       rs | E-Transit
+https://ford.rs/chassis-cab | TRANSIT ŠASIJA       rs | TRANSIT ŠASIJA
+https://ford.rs/zakazite-servis | Zakazivanje servisa | PUMA
+https://ford.rs/service-and-support/service-and-maintenance/service-and-repair | Više informacija | PUMA
+https://ford.rs/garancije | Garancije | PUMA
+https://ford.rs//izdavanje-potvrda | Zahtev za izdavanje potvrde proizvođača | PUMA
+https://ford.rs/service-and-support/service-and-maintenance/ford-assistance | Više informacija | PUMA
+https://ford.rs/brochures_and_pricelists/# |  | PUMA
+https://ford.rs/dodatna-oprema | Više informacija | PUMA
+https://www.ford.rs/media_assets/3eb9be76-b151-4c61-8a3b-299bbc7ebc5f | Vodič ekonomičnosti potrošnje emisije CO2 | PUMA
+https://ford.rs//izdavanje-potvrda | Izdavanje potvrda | PUMA
+https://ford.rs/testdrives | Probna vožnja | PUMA
+https://ford.rs/dealerships | Kontakt | PUMA
+https://ford.rs/brochures_and_pricelists/47 | Katalozi i cenovnici | PUMA
+https://ford.rs/brochures_and_pricelists/51 | Katalozi i cenovnici | PUMA GEN-E
+https://ford.rs/brochures_and_pricelists/46 | Katalozi i cenovnici | NOVA KUGA
+https://ford.rs/brochures_and_pricelists/31 | Katalozi i cenovnici | EXPLORER EV
+https://ford.rs/brochures_and_pricelists/50 | Katalozi i cenovnici | CAPRI®
+https://ford.rs/brochures_and_pricelists/7 | Katalozi i cenovnici | MUSTANG MACH-E
+https://ford.rs/brochures_and_pricelists/28 | Katalozi i cenovnici | NOVI MUSTANG
+https://ford.rs/brochures_and_pricelists/34 | Katalozi i cenovnici | NOVI TOURNEO COURIER
+https://ford.rs/brochures_and_pricelists/5 | Katalozi i cenovnici | NOVI TOURNEO CONNECT
+https://ford.rs/brochures_and_pricelists/30 | Katalozi i cenovnici | NOVI TOURNEO CUSTOM
+https://ford.rs/brochures_and_pricelists/22 | Katalozi i cenovnici | RANGER RAPTOR
+https://ford.rs/brochures_and_pricelists/40 | Katalozi i cenovnici | RANGER PHEV
+https://ford.rs/brochures_and_pricelists/27 | Katalozi i cenovnici | RANGER
+https://ford.rs/brochures_and_pricelists/32 | Katalozi i cenovnici | NOVI TRANSIT COURIER
+https://ford.rs/brochures_and_pricelists/48 | Katalozi i cenovnici | NOVI TRANSIT CONNECT
+https://ford.rs/brochures_and_pricelists/29 | Katalozi i cenovnici | NOVI TRANSIT CUSTOM
+https://ford.rs/brochures_and_pricelists/23 | Katalozi i cenovnici | NOVI E-TRANSIT CUSTOM
+https://ford.rs/brochures_and_pricelists/16 | Katalozi i cenovnici | TRANSIT
+https://ford.rs/brochures_and_pricelists/20 | Katalozi i cenovnici | E-TRANSIT
+https://ford.rs/brochures_and_pricelists/17 | Katalozi i cenovnici | TRANSIT ŠASIJA
+https://ford.rs/brochures_and_pricelists/47 | Katalozi i cenovnici | PUMA
+https://ford.rs/brochures_and_pricelists/51 | Katalozi i cenovnici | Puma GEN-E
+https://ford.rs/brochures_and_pricelists/46 | Katalozi i cenovnici | NOVA KUGA
+https://ford.rs/brochures_and_pricelists/31 | Katalozi i cenovnici | EXPLORER EV
+https://ford.rs/brochures_and_pricelists/50 | Katalozi i cenovnici | Capri®
+https://ford.rs/brochures_and_pricelists/7 | Katalozi i cenovnici | Mustang Mach-E
+https://ford.rs/brochures_and_pricelists/28 | Katalozi i cenovnici | NOVI MUSTANG
+https://ford.rs/brochures_and_pricelists/34 | Katalozi i cenovnici | NOVI TOURNEO COURIER
+https://ford.rs/brochures_and_pricelists/5 | Katalozi i cenovnici | Novi Tourneo Connect
+https://ford.rs/brochures_and_pricelists/30 | Katalozi i cenovnici | NOVI TOURNEO CUSTOM
+https://ford.rs/brochures_and_pricelists/22 | Katalozi i cenovnici | Ranger Raptor
+https://ford.rs/brochures_and_pricelists/40 | Katalozi i cenovnici | Ranger PHEV
+https://ford.rs/brochures_and_pricelists/27 | Katalozi i cenovnici | RANGER
+https://ford.rs/brochures_and_pricelists/32 | Katalozi i cenovnici | NOVI TRANSIT COURIER
+https://ford.rs/brochures_and_pricelists/48 | Katalozi i cenovnici | NOVI TRANSIT CONNECT
+https://ford.rs/brochures_and_pricelists/29 | Katalozi i cenovnici | Novi Transit Custom
+https://ford.rs/brochures_and_pricelists/23 | Katalozi i cenovnici | Novi E-Transit Custom
+https://ford.rs/brochures_and_pricelists/16 | Katalozi i cenovnici | Transit
+https://ford.rs/brochures_and_pricelists/20 | Katalozi i cenovnici | E-Transit
+https://ford.rs/brochures_and_pricelists/17 | Katalozi i cenovnici | TRANSIT ŠASIJA
+https://ford.rs/brochures_and_pricelists/ | Hibridni i električni | PUMA
+https://ford.rs/brochures_and_pricelists/ | SUV i krosover | PUMA
+https://ford.rs/brochures_and_pricelists/ | Performanse | PUMA
+https://ford.rs/brochures_and_pricelists/ | Furgon i kombi | PUMA
+https://ford.rs/brochures_and_pricelists/ | Pick-up | PUMA
+https://ford.rs/brochures_and_pricelists/ | Buduća vozila | PUMA
+https://rs.staging.ford-edm.com/service-and-support/owners/safety-recalls | Opoziv vozila | PUMA
+https://rs.staging.ford-edm.com/service-and-support/resources-and-support/warranties | Garancije | PUMA
+https://rs.staging.ford-edm.com/service-and-support/service-and-maintenance/service-and-repair | Servis i popravka vozila | PUMA
+https://rs.staging.ford-edm.com/service-and-support/service-and-maintenance/service-and-repair/tyres | Pneumatici | PUMA
+https://rs.staging.ford-edm.com/service-and-support/service-and-maintenance/ford-assistance | Ford podrška | PUMA
+https://ford.rs/shop/research/hybrid-electric/mild-hybrid | Mild Hybrid tehnologija | PUMA
+https://ford.rs/shop/research/hybrid-electric/hybrid | Hybrid tehnologija | PUMA
+https://ford.rs/shop/research/hybrid-electric/charging | Punjenje | PUMA
+https://ford.rs/service-and-support/resources-and-support/sync-and-bluetooth | Ford SYNC | PUMA
+https://ford.rs/shop/research/hybrid-electric/plug-in | Plug-in | PUMA
+https://ford.rs/shop/research/hybrid-electric | Elektrifikacija 2030 | PUMA
+https://www.facebook.com/ford.grand.motors/ |  | PUMA
+https://www.instagram.com/ford.srbija/ |  | PUMA
+https://www.linkedin.com/company/ford-srbija/ |  | PUMA
+https://www.youtube.com/@FordSrbija-GrandMotors |  | PUMA
+https://ford.rs/sitemap | Mapa sajta | PUMA
+https://ford.rs/accessibility | Pristupačnost | PUMA
+https://ford.rs/terms-and-privacy-policy-hub | Uslovi korišćenja | PUMA
+https://ford.rs/ |  | PUMA
+https://ford.rs/cookie-settings | Podešavanja | PUMA
+https://ford-cdn.fsn1.your-objectstorage.com/fw4z6g8963u1pfxzqyex0kielb91 | Otvori Politiku Privatnosti | PUMA
+
+====================================================================================================
+https://ford.rs/brochures_and_pricelists/50
+[html, 1472 znakova]
+ 
+Kontakt
+VOZILA
+SERVIS I ODRŽAVANJE
+IZDAVANJE POTVRDA
+PROBNA VOŽNJA
+KATALOZI I CENOVNICI – CAPRI®
+PREUZMITE CENOVNIK
+CAPRI CENOVNIK
+Vozila
+Hibridni i električni
+SUV i krosover
+Performanse
+Furgon i kombi
+Pick-up
+Buduća vozila
+Servis i održavanje
+Opoziv vozila
+Garancije
+Servis i popravka vozila
+Pneumatici
+Ford podrška
+Ford tehnologija
+Mild Hybrid tehnologija
+Hybrid tehnologija
+Punjenje
+Ford SYNC
+Plug-in
+Elektrifikacija 2030
+Za kompanije
+© 2024 Ford Motor Company Ltd | Grand Motors Srbija | tel: +381 11 2090610
+Mapa sajta
+Pristupačnost
+Uslovi korišćenja
+Ford uses a combination of traditional through-the-lens photography, Computer Generated Imagery (CGI) from digital vehicle models, and generative Artificial Intelligence (gen-AI) in the creation of films and images shown across this website
+Ova web lokacija koristi kolačiće koji joj omogućavaju da pravilno funkcioniše, pamti vašu istoriju pregledanja i brže organizuje sadržaj tako da odgovara vašim željenim interesovanjima. Detalji o Ford kolačićima i uputstva za njihovo onemogućavanje mogu se naći u dokumentu 'Kolačići' koji se nalazi u 'podnožju' stranice. Da bismo mogli da koristimo neke funkcije ove web stranice, potrebno je da zatražimo vašu saglasnost. Slažem se sa upotrebom kolačića:
+Podešavanja
+Prihvati
+Možete uređivati kolačiće klikom na dugme Podešavanja.
+Za više informacija o kolačićima i našoj politici privatnosti, pogledajte dokumente na dnu stranice.
+Otvori Politiku Privatnosti
+
+--- linkovi (href | tekst | naslov kartice) ---
+https://ford.rs/dealerships | Kontakt | PUMA
+https://ford.rs/ |  | PUMA
+https://ford.rs//izdavanje-potvrda | IZDAVANJE POTVRDA | PUMA
+https://ford.rs/testdrives | PROBNA VOŽNJA | PUMA
+https://ford.rs/puma | PUMA       rs | PUMA
+https://ford.rs/puma-bev | Puma GEN-E       rs | Puma GEN-E
+https://ford.rs/nova-kuga | NOVA KUGA       rs | NOVA KUGA
+https://ford.rs/explorer-ev | EXPLORER EV       rs | EXPLORER EV
+https://ford.rs/capri | Capri®       rs | Capri®
+https://ford.rs/mustang-mach-e | Mustang Mach-E       rs | Mustang Mach-E
+https://ford.rs/novi-mustang | NOVI MUSTANG       rs | NOVI MUSTANG
+https://ford.rs/novi-tourneo-courier | NOVI TOURNEO COURIER       rs | NOVI TOURNEO COURIER
+https://ford.rs/tourneo-connect | Novi Tourneo Connect       rs | Novi Tourneo Connect
+https://ford.rs/novi-tourneo-custom | NOVI TOURNEO CUSTOM       rs | NOVI TOURNEO CUSTOM
+https://ford.rs/novi-raptor | Ranger Raptor       rs | Ranger Raptor
+https://ford.rs/ranger-phev | Ranger PHEV       rs | Ranger PHEV
+https://ford.rs/novi-ranger | RANGER       rs | RANGER
+https://ford.rs/novi-transit-courier | NOVI TRANSIT COURIER       rs | NOVI TRANSIT COURIER
+https://ford.rs/novi-transit-connect | NOVI TRANSIT CONNECT       rs | NOVI TRANSIT CONNECT
+https://ford.rs/novi-transit-custom | Novi Transit Custom       rs | Novi Transit Custom
+https://ford.rs/novi-e-transit-custom | Novi E-Transit Custom       rs | Novi E-Transit Custom
+https://ford.rs/transit | Transit       rs | Transit
+https://ford.rs/e-transit | E-Transit       rs | E-Transit
+https://ford.rs/chassis-cab | TRANSIT ŠASIJA       rs | TRANSIT ŠASIJA
+https://ford.rs/puma | PUMA       rs | PUMA
+https://ford.rs/puma-bev | Puma GEN-E       rs | Puma GEN-E
+https://ford.rs/nova-kuga | NOVA KUGA       rs | NOVA KUGA
+https://ford.rs/explorer-ev | EXPLORER EV       rs | EXPLORER EV
+https://ford.rs/capri | Capri®       rs | Capri®
+https://ford.rs/mustang-mach-e | Mustang Mach-E       rs | Mustang Mach-E
+https://ford.rs/puma | PUMA       rs | PUMA
+https://ford.rs/capri | Capri®       rs | Capri®
+https://ford.rs/explorer-ev | EXPLORER EV       rs | EXPLORER EV
+https://ford.rs/mustang-mach-e | Mustang Mach-E       rs | Mustang Mach-E
+https://ford.rs/novi-tourneo-courier | NOVI TOURNEO COURIER       rs | NOVI TOURNEO COURIER
+https://ford.rs/tourneo-connect | Novi Tourneo Connect       rs | Novi Tourneo Connect
+https://ford.rs/novi-tourneo-custom | NOVI TOURNEO CUSTOM       rs | NOVI TOURNEO CUSTOM
+https://ford.rs/ranger-phev | Ranger PHEV       rs | Ranger PHEV
+https://ford.rs/novi-e-transit-custom | Novi E-Transit Custom       rs | Novi E-Transit Custom
+https://ford.rs/e-transit | E-Transit       rs | E-Transit
+https://ford.rs/novi-mustang | NOVI MUSTANG       rs | NOVI MUSTANG
+https://ford.rs/novi-raptor | Ranger Raptor       rs | Ranger Raptor
+https://ford.rs/tourneo-connect | Novi Tourneo Connect       rs | Novi Tourneo Connect
+https://ford.rs/novi-raptor | Ranger Raptor       rs | Ranger Raptor
+https://ford.rs/ranger-phev | Ranger PHEV       rs | Ranger PHEV
+https://ford.rs/novi-ranger | RANGER       rs | RANGER
+https://ford.rs/novi-transit-courier | NOVI TRANSIT COURIER       rs | NOVI TRANSIT COURIER
+https://ford.rs/novi-transit-connect | NOVI TRANSIT CONNECT       rs | NOVI TRANSIT CONNECT
+https://ford.rs/novi-transit-custom | Novi Transit Custom       rs | Novi Transit Custom
+https://ford.rs/novi-e-transit-custom | Novi E-Transit Custom       rs | Novi E-Transit Custom
+https://ford.rs/transit | Transit       rs | Transit
+https://ford.rs/e-transit | E-Transit       rs | E-Transit
+https://ford.rs/chassis-cab | TRANSIT ŠASIJA       rs | TRANSIT ŠASIJA
+https://ford.rs/zakazite-servis | Zakazivanje servisa | PUMA
+https://ford.rs/service-and-support/service-and-maintenance/service-and-repair | Više informacija | PUMA
+https://ford.rs/garancije | Garancije | PUMA
+https://ford.rs//izdavanje-potvrda | Zahtev za izdavanje potvrde proizvođača | PUMA
+https://ford.rs/service-and-support/service-and-maintenance/ford-assistance | Više informacija | PUMA
+https://ford.rs/brochures_and_pricelists/50# |  | PUMA
+https://ford.rs/dodatna-oprema | Više informacija | PUMA
+https://www.ford.rs/media_assets/3eb9be76-b151-4c61-8a3b-299bbc7ebc5f | Vodič ekonomičnosti potrošnje emisije CO2 | PUMA
+https://ford.rs/puma | PUMA       rs | PUMA
+https://ford.rs/puma-bev | Puma GEN-E       rs | Puma GEN-E
+https://ford.rs/nova-kuga | NOVA KUGA       rs | NOVA KUGA
+https://ford.rs/explorer-ev | EXPLORER EV       rs | EXPLORER EV
+https://ford.rs/capri | Capri®       rs | Capri®
+https://ford.rs/mustang-mach-e | Mustang Mach-E       rs | Mustang Mach-E
+https://ford.rs/novi-mustang | NOVI MUSTANG       rs | NOVI MUSTANG
+https://ford.rs/novi-tourneo-courier | NOVI TOURNEO COURIER       rs | NOVI TOURNEO COURIER
+https://ford.rs/tourneo-connect | Novi Tourneo Connect       rs | Novi Tourneo Connect
+https://ford.rs/novi-tourneo-custom | NOVI TOURNEO CUSTOM       rs | NOVI TOURNEO CUSTOM
+https://ford.rs/novi-raptor | Ranger Raptor       rs | Ranger Raptor
+https://ford.rs/ranger-phev | Ranger PHEV       rs | Ranger PHEV
+https://ford.rs/novi-ranger | RANGER       rs | RANGER
+https://ford.rs/novi-transit-courier | NOVI TRANSIT COURIER       rs | NOVI TRANSIT COURIER
+https://ford.rs/novi-transit-connect | NOVI TRANSIT CONNECT       rs | NOVI TRANSIT CONNECT
+https://ford.rs/novi-transit-custom | Novi Transit Custom       rs | Novi Transit Custom
+https://ford.rs/novi-e-transit-custom | Novi E-Transit Custom       rs | Novi E-Transit Custom
+https://ford.rs/transit | Transit       rs | Transit
+https://ford.rs/e-transit | E-Transit       rs | E-Transit
+https://ford.rs/chassis-cab | TRANSIT ŠASIJA       rs | TRANSIT ŠASIJA
+https://ford.rs/puma | PUMA       rs | PUMA
+https://ford.rs/puma-bev | Puma GEN-E       rs | Puma GEN-E
+https://ford.rs/nova-kuga | NOVA KUGA       rs | NOVA KUGA
+https://ford.rs/explorer-ev | EXPLORER EV       rs | EXPLORER EV
+https://ford.rs/capri | Capri®       rs | Capri®
+https://ford.rs/mustang-mach-e | Mustang Mach-E       rs | Mustang Mach-E
+https://ford.rs/puma | PUMA       rs | PUMA
+https://ford.rs/capri | Capri®       rs | Capri®
+https://ford.rs/explorer-ev | EXPLORER EV       rs | EXPLORER EV
+https://ford.rs/mustang-mach-e | Mustang Mach-E       rs | Mustang Mach-E
+https://ford.rs/novi-tourneo-courier | NOVI TOURNEO COURIER       rs | NOVI TOURNEO COURIER
+https://ford.rs/tourneo-connect | Novi Tourneo Connect       rs | Novi Tourneo Connect
+https://ford.rs/novi-tourneo-custom | NOVI TOURNEO CUSTOM       rs | NOVI TOURNEO CUSTOM
+https://ford.rs/ranger-phev | Ranger PHEV       rs | Ranger PHEV
+https://ford.rs/novi-e-transit-custom | Novi E-Transit Custom       rs | Novi E-Transit Custom
+https://ford.rs/e-transit | E-Transit       rs | E-Transit
+https://ford.rs/novi-mustang | NOVI MUSTANG       rs | NOVI MUSTANG
+https://ford.rs/novi-raptor | Ranger Raptor       rs | Ranger Raptor
+https://ford.rs/tourneo-connect | Novi Tourneo Connect       rs | Novi Tourneo Connect
+https://ford.rs/novi-raptor | Ranger Raptor       rs | Ranger Raptor
+https://ford.rs/ranger-phev | Ranger PHEV       rs | Ranger PHEV
+https://ford.rs/novi-ranger | RANGER       rs | RANGER
+https://ford.rs/novi-transit-courier | NOVI TRANSIT COURIER       rs | NOVI TRANSIT COURIER
+https://ford.rs/novi-transit-connect | NOVI TRANSIT CONNECT       rs | NOVI TRANSIT CONNECT
+https://ford.rs/novi-transit-custom | Novi Transit Custom       rs | Novi Transit Custom
+https://ford.rs/novi-e-transit-custom | Novi E-Transit Custom       rs | Novi E-Transit Custom
+https://ford.rs/transit | Transit       rs | Transit
+https://ford.rs/e-transit | E-Transit       rs | E-Transit
+https://ford.rs/chassis-cab | TRANSIT ŠASIJA       rs | TRANSIT ŠASIJA
+https://ford.rs/zakazite-servis | Zakazivanje servisa | PUMA
+https://ford.rs/service-and-support/service-and-maintenance/service-and-repair | Više informacija | PUMA
+https://ford.rs/garancije | Garancije | PUMA
+https://ford.rs//izdavanje-potvrda | Zahtev za izdavanje potvrde proizvođača | PUMA
+https://ford.rs/service-and-support/service-and-maintenance/ford-assistance | Više informacija | PUMA
+https://ford.rs/brochures_and_pricelists/50# |  | PUMA
+https://ford.rs/dodatna-oprema | Više informacija | PUMA
+https://www.ford.rs/media_assets/3eb9be76-b151-4c61-8a3b-299bbc7ebc5f | Vodič ekonomičnosti potrošnje emisije CO2 | PUMA
+https://ford.rs//izdavanje-potvrda | Izdavanje potvrda | PUMA
+https://ford.rs/testdrives | Probna vožnja | PUMA
+https://ford.rs/dealerships | Kontakt | PUMA
+https://ford.rs/brochures_and_pricelists/1968/download?name=CAPRI+CENOVNIK | CAPRI CENOVNIK | PUMA
+https://ford.rs/brochures_and_pricelists/50 | Hibridni i električni | 
+https://ford.rs/brochures_and_pricelists/50 | SUV i krosover | 
+https://ford.rs/brochures_and_pricelists/50 | Performanse | 
+https://ford.rs/brochures_and_pricelists/50 | Furgon i kombi | 
+https://ford.rs/brochures_and_pricelists/50 | Pick-up | 
+https://ford.rs/brochures_and_pricelists/50 | Buduća vozila | 
+https://rs.staging.ford-edm.com/service-and-support/owners/safety-recalls | Opoziv vozila | 
+https://rs.staging.ford-edm.com/service-and-support/resources-and-support/warranties | Garancije | 
+https://rs.staging.ford-edm.com/service-and-support/service-and-maintenance/service-and-repair | Servis i popravka vozila | 
+https://rs.staging.ford-edm.com/service-and-support/service-and-maintenance/service-and-repair/tyres | Pneumatici | 
+https://rs.staging.ford-edm.com/service-and-support/service-and-maintenance/ford-assistance | Ford podrška | 
+https://ford.rs/shop/research/hybrid-electric/mild-hybrid | Mild Hybrid tehnologija | 
+https://ford.rs/shop/research/hybrid-electric/hybrid | Hybrid tehnologija | 
+https://ford.rs/shop/research/hybrid-electric/charging | Punjenje | 
+https://ford.rs/service-and-support/resources-and-support/sync-and-bluetooth | Ford SYNC | 
+https://ford.rs/shop/research/hybrid-electric/plug-in | Plug-in | 
+https://ford.rs/shop/research/hybrid-electric | Elektrifikacija 2030 | 
+https://www.facebook.com/ford.grand.motors/ |  | PUMA
+https://www.instagram.com/ford.srbija/ |  | PUMA
+https://www.linkedin.com/company/ford-srbija/ |  | PUMA
+https://www.youtube.com/@FordSrbija-GrandMotors |  | PUMA
+https://ford.rs/sitemap | Mapa sajta | PUMA
+https://ford.rs/accessibility | Pristupačnost | PUMA
+https://ford.rs/terms-and-privacy-policy-hub | Uslovi korišćenja | PUMA
+https://ford.rs/ |  | PUMA
+https://ford.rs/cookie-settings | Podešavanja | PUMA
+https://ford-cdn.fsn1.your-objectstorage.com/fw4z6g8963u1pfxzqyex0kielb91 | Otvori Politiku Privatnosti | PUMA
+
+====================================================================================================
+https://ford.rs/brochures_and_pricelists/50#
+[html, 1472 znakova]
+ 
+Kontakt
+VOZILA
+SERVIS I ODRŽAVANJE
+IZDAVANJE POTVRDA
+PROBNA VOŽNJA
+KATALOZI I CENOVNICI – CAPRI®
+PREUZMITE CENOVNIK
+CAPRI CENOVNIK
+Vozila
+Hibridni i električni
+SUV i krosover
+Performanse
+Furgon i kombi
+Pick-up
+Buduća vozila
+Servis i održavanje
+Opoziv vozila
+Garancije
+Servis i popravka vozila
+Pneumatici
+Ford podrška
+Ford tehnologija
+Mild Hybrid tehnologija
+Hybrid tehnologija
+Punjenje
+Ford SYNC
+Plug-in
+Elektrifikacija 2030
+Za kompanije
+© 2024 Ford Motor Company Ltd | Grand Motors Srbija | tel: +381 11 2090610
+Mapa sajta
+Pristupačnost
+Uslovi korišćenja
+Ford uses a combination of traditional through-the-lens photography, Computer Generated Imagery (CGI) from digital vehicle models, and generative Artificial Intelligence (gen-AI) in the creation of films and images shown across this website
+Ova web lokacija koristi kolačiće koji joj omogućavaju da pravilno funkcioniše, pamti vašu istoriju pregledanja i brže organizuje sadržaj tako da odgovara vašim željenim interesovanjima. Detalji o Ford kolačićima i uputstva za njihovo onemogućavanje mogu se naći u dokumentu 'Kolačići' koji se nalazi u 'podnožju' stranice. Da bismo mogli da koristimo neke funkcije ove web stranice, potrebno je da zatražimo vašu saglasnost. Slažem se sa upotrebom kolačića:
+Podešavanja
+Prihvati
+Možete uređivati kolačiće klikom na dugme Podešavanja.
+Za više informacija o kolačićima i našoj politici privatnosti, pogledajte dokumente na dnu stranice.
+Otvori Politiku Privatnosti
+
+--- linkovi (href | tekst | naslov kartice) ---
+https://ford.rs/dealerships | Kontakt | PUMA
+https://ford.rs/ |  | PUMA
+https://ford.rs//izdavanje-potvrda | IZDAVANJE POTVRDA | PUMA
+https://ford.rs/testdrives | PROBNA VOŽNJA | PUMA
+https://ford.rs/puma | PUMA       rs | PUMA
+https://ford.rs/puma-bev | Puma GEN-E       rs | Puma GEN-E
+https://ford.rs/nova-kuga | NOVA KUGA       rs | NOVA KUGA
+https://ford.rs/explorer-ev | EXPLORER EV       rs | EXPLORER EV
+https://ford.rs/capri | Capri®       rs | Capri®
+https://ford.rs/mustang-mach-e | Mustang Mach-E       rs | Mustang Mach-E
+https://ford.rs/novi-mustang | NOVI MUSTANG       rs | NOVI MUSTANG
+https://ford.rs/novi-tourneo-courier | NOVI TOURNEO COURIER       rs | NOVI TOURNEO COURIER
+https://ford.rs/tourneo-connect | Novi Tourneo Connect       rs | Novi Tourneo Connect
+https://ford.rs/novi-tourneo-custom | NOVI TOURNEO CUSTOM       rs | NOVI TOURNEO CUSTOM
+https://ford.rs/novi-raptor | Ranger Raptor       rs | Ranger Raptor
+https://ford.rs/ranger-phev | Ranger PHEV       rs | Ranger PHEV
+https://ford.rs/novi-ranger | RANGER       rs | RANGER
+https://ford.rs/novi-transit-courier | NOVI TRANSIT COURIER       rs | NOVI TRANSIT COURIER
+https://ford.rs/novi-transit-connect | NOVI TRANSIT CONNECT       rs | NOVI TRANSIT CONNECT
+https://ford.rs/novi-transit-custom | Novi Transit Custom       rs | Novi Transit Custom
+https://ford.rs/novi-e-transit-custom | Novi E-Transit Custom       rs | Novi E-Transit Custom
+https://ford.rs/transit | Transit       rs | Transit
+https://ford.rs/e-transit | E-Transit       rs | E-Transit
+https://ford.rs/chassis-cab | TRANSIT ŠASIJA       rs | TRANSIT ŠASIJA
+https://ford.rs/puma | PUMA       rs | PUMA
+https://ford.rs/puma-bev | Puma GEN-E       rs | Puma GEN-E
+https://ford.rs/nova-kuga | NOVA KUGA       rs | NOVA KUGA
+https://ford.rs/explorer-ev | EXPLORER EV       rs | EXPLORER EV
+https://ford.rs/capri | Capri®       rs | Capri®
+https://ford.rs/mustang-mach-e | Mustang Mach-E       rs | Mustang Mach-E
+https://ford.rs/puma | PUMA       rs | PUMA
+https://ford.rs/capri | Capri®       rs | Capri®
+https://ford.rs/explorer-ev | EXPLORER EV       rs | EXPLORER EV
+https://ford.rs/mustang-mach-e | Mustang Mach-E       rs | Mustang Mach-E
+https://ford.rs/novi-tourneo-courier | NOVI TOURNEO COURIER       rs | NOVI TOURNEO COURIER
+https://ford.rs/tourneo-connect | Novi Tourneo Connect       rs | Novi Tourneo Connect
+https://ford.rs/novi-tourneo-custom | NOVI TOURNEO CUSTOM       rs | NOVI TOURNEO CUSTOM
+https://ford.rs/ranger-phev | Ranger PHEV       rs | Ranger PHEV
+https://ford.rs/novi-e-transit-custom | Novi E-Transit Custom       rs | Novi E-Transit Custom
+https://ford.rs/e-transit | E-Transit       rs | E-Transit
+https://ford.rs/novi-mustang | NOVI MUSTANG       rs | NOVI MUSTANG
+https://ford.rs/novi-raptor | Ranger Raptor       rs | Ranger Raptor
+https://ford.rs/tourneo-connect | Novi Tourneo Connect       rs | Novi Tourneo Connect
+https://ford.rs/novi-raptor | Ranger Raptor       rs | Ranger Raptor
+https://ford.rs/ranger-phev | Ranger PHEV       rs | Ranger PHEV
+https://ford.rs/novi-ranger | RANGER       rs | RANGER
+https://ford.rs/novi-transit-courier | NOVI TRANSIT COURIER       rs | NOVI TRANSIT COURIER
+https://ford.rs/novi-transit-connect | NOVI TRANSIT CONNECT       rs | NOVI TRANSIT CONNECT
+https://ford.rs/novi-transit-custom | Novi Transit Custom       rs | Novi Transit Custom
+https://ford.rs/novi-e-transit-custom | Novi E-Transit Custom       rs | Novi E-Transit Custom
+https://ford.rs/transit | Transit       rs | Transit
+https://ford.rs/e-transit | E-Transit       rs | E-Transit
+https://ford.rs/chassis-cab | TRANSIT ŠASIJA       rs | TRANSIT ŠASIJA
+https://ford.rs/zakazite-servis | Zakazivanje servisa | PUMA
+https://ford.rs/service-and-support/service-and-maintenance/service-and-repair | Više informacija | PUMA
+https://ford.rs/garancije | Garancije | PUMA
+https://ford.rs//izdavanje-potvrda | Zahtev za izdavanje potvrde proizvođača | PUMA
+https://ford.rs/service-and-support/service-and-maintenance/ford-assistance | Više informacija | PUMA
+https://ford.rs/brochures_and_pricelists/50# |  | PUMA
+https://ford.rs/dodatna-oprema | Više informacija | PUMA
+https://www.ford.rs/media_assets/3eb9be76-b151-4c61-8a3b-299bbc7ebc5f | Vodič ekonomičnosti potrošnje emisije CO2 | PUMA
+https://ford.rs/puma | PUMA       rs | PUMA
+https://ford.rs/puma-bev | Puma GEN-E       rs | Puma GEN-E
+https://ford.rs/nova-kuga | NOVA KUGA       rs | NOVA KUGA
+https://ford.rs/explorer-ev | EXPLORER EV       rs | EXPLORER EV
+https://ford.rs/capri | Capri®       rs | Capri®
+https://ford.rs/mustang-mach-e | Mustang Mach-E       rs | Mustang Mach-E
+https://ford.rs/novi-mustang | NOVI MUSTANG       rs | NOVI MUSTANG
+https://ford.rs/novi-tourneo-courier | NOVI TOURNEO COURIER       rs | NOVI TOURNEO COURIER
+https://ford.rs/tourneo-connect | Novi Tourneo Connect       rs | Novi Tourneo Connect
+https://ford.rs/novi-tourneo-custom | NOVI TOURNEO CUSTOM       rs | NOVI TOURNEO CUSTOM
+https://ford.rs/novi-raptor | Ranger Raptor       rs | Ranger Raptor
+https://ford.rs/ranger-phev | Ranger PHEV       rs | Ranger PHEV
+https://ford.rs/novi-ranger | RANGER       rs | RANGER
+https://ford.rs/novi-transit-courier | NOVI TRANSIT COURIER       rs | NOVI TRANSIT COURIER
+https://ford.rs/novi-transit-connect | NOVI TRANSIT CONNECT       rs | NOVI TRANSIT CONNECT
+https://ford.rs/novi-transit-custom | Novi Transit Custom       rs | Novi Transit Custom
+https://ford.rs/novi-e-transit-custom | Novi E-Transit Custom       rs | Novi E-Transit Custom
+https://ford.rs/transit | Transit       rs | Transit
+https://ford.rs/e-transit | E-Transit       rs | E-Transit
+https://ford.rs/chassis-cab | TRANSIT ŠASIJA       rs | TRANSIT ŠASIJA
+https://ford.rs/puma | PUMA       rs | PUMA
+https://ford.rs/puma-bev | Puma GEN-E       rs | Puma GEN-E
+https://ford.rs/nova-kuga | NOVA KUGA       rs | NOVA KUGA
+https://ford.rs/explorer-ev | EXPLORER EV       rs | EXPLORER EV
+https://ford.rs/capri | Capri®       rs | Capri®
+https://ford.rs/mustang-mach-e | Mustang Mach-E       rs | Mustang Mach-E
+https://ford.rs/puma | PUMA       rs | PUMA
+https://ford.rs/capri | Capri®       rs | Capri®
+https://ford.rs/explorer-ev | EXPLORER EV       rs | EXPLORER EV
+https://ford.rs/mustang-mach-e | Mustang Mach-E       rs | Mustang Mach-E
+https://ford.rs/novi-tourneo-courier | NOVI TOURNEO COURIER       rs | NOVI TOURNEO COURIER
+https://ford.rs/tourneo-connect | Novi Tourneo Connect       rs | Novi Tourneo Connect
+https://ford.rs/novi-tourneo-custom | NOVI TOURNEO CUSTOM       rs | NOVI TOURNEO CUSTOM
+https://ford.rs/ranger-phev | Ranger PHEV       rs | Ranger PHEV
+https://ford.rs/novi-e-transit-custom | Novi E-Transit Custom       rs | Novi E-Transit Custom
+https://ford.rs/e-transit | E-Transit       rs | E-Transit
+https://ford.rs/novi-mustang | NOVI MUSTANG       rs | NOVI MUSTANG
+https://ford.rs/novi-raptor | Ranger Raptor       rs | Ranger Raptor
+https://ford.rs/tourneo-connect | Novi Tourneo Connect       rs | Novi Tourneo Connect
+https://ford.rs/novi-raptor | Ranger Raptor       rs | Ranger Raptor
+https://ford.rs/ranger-phev | Ranger PHEV       rs | Ranger PHEV
+https://ford.rs/novi-ranger | RANGER       rs | RANGER
+https://ford.rs/novi-transit-courier | NOVI TRANSIT COURIER       rs | NOVI TRANSIT COURIER
+https://ford.rs/novi-transit-connect | NOVI TRANSIT CONNECT       rs | NOVI TRANSIT CONNECT
+https://ford.rs/novi-transit-custom | Novi Transit Custom       rs | Novi Transit Custom
+https://ford.rs/novi-e-transit-custom | Novi E-Transit Custom       rs | Novi E-Transit Custom
+https://ford.rs/transit | Transit       rs | Transit
+https://ford.rs/e-transit | E-Transit       rs | E-Transit
+https://ford.rs/chassis-cab | TRANSIT ŠASIJA       rs | TRANSIT ŠASIJA
+https://ford.rs/zakazite-servis | Zakazivanje servisa | PUMA
+https://ford.rs/service-and-support/service-and-maintenance/service-and-repair | Više informacija | PUMA
+https://ford.rs/garancije | Garancije | PUMA
+https://ford.rs//izdavanje-potvrda | Zahtev za izdavanje potvrde proizvođača | PUMA
+https://ford.rs/service-and-support/service-and-maintenance/ford-assistance | Više informacija | PUMA
+https://ford.rs/brochures_and_pricelists/50# |  | PUMA
+https://ford.rs/dodatna-oprema | Više informacija | PUMA
+https://www.ford.rs/media_assets/3eb9be76-b151-4c61-8a3b-299bbc7ebc5f | Vodič ekonomičnosti potrošnje emisije CO2 | PUMA
+https://ford.rs//izdavanje-potvrda | Izdavanje potvrda | PUMA
+https://ford.rs/testdrives | Probna vožnja | PUMA
+https://ford.rs/dealerships | Kontakt | PUMA
+https://ford.rs/brochures_and_pricelists/1968/download?name=CAPRI+CENOVNIK | CAPRI CENOVNIK | PUMA
+https://ford.rs/brochures_and_pricelists/50 | Hibridni i električni | 
+https://ford.rs/brochures_and_pricelists/50 | SUV i krosover | 
+https://ford.rs/brochures_and_pricelists/50 | Performanse | 
+https://ford.rs/brochures_and_pricelists/50 | Furgon i kombi | 
+https://ford.rs/brochures_and_pricelists/50 | Pick-up | 
+https://ford.rs/brochures_and_pricelists/50 | Buduća vozila | 
+https://rs.staging.ford-edm.com/service-and-support/owners/safety-recalls | Opoziv vozila | 
+https://rs.staging.ford-edm.com/service-and-support/resources-and-support/warranties | Garancije | 
+https://rs.staging.ford-edm.com/service-and-support/service-and-maintenance/service-and-repair | Servis i popravka vozila | 
+https://rs.staging.ford-edm.com/service-and-support/service-and-maintenance/service-and-repair/tyres | Pneumatici | 
+https://rs.staging.ford-edm.com/service-and-support/service-and-maintenance/ford-assistance | Ford podrška | 
+https://ford.rs/shop/research/hybrid-electric/mild-hybrid | Mild Hybrid tehnologija | 
+https://ford.rs/shop/research/hybrid-electric/hybrid | Hybrid tehnologija | 
+https://ford.rs/shop/research/hybrid-electric/charging | Punjenje | 
+https://ford.rs/service-and-support/resources-and-support/sync-and-bluetooth | Ford SYNC | 
+https://ford.rs/shop/research/hybrid-electric/plug-in | Plug-in | 
+https://ford.rs/shop/research/hybrid-electric | Elektrifikacija 2030 | 
+https://www.facebook.com/ford.grand.motors/ |  | PUMA
+https://www.instagram.com/ford.srbija/ |  | PUMA
+https://www.linkedin.com/company/ford-srbija/ |  | PUMA
+https://www.youtube.com/@FordSrbija-GrandMotors |  | PUMA
+https://ford.rs/sitemap | Mapa sajta | PUMA
+https://ford.rs/accessibility | Pristupačnost | PUMA
+https://ford.rs/terms-and-privacy-policy-hub | Uslovi korišćenja | PUMA
+https://ford.rs/ |  | PUMA
+https://ford.rs/cookie-settings | Podešavanja | PUMA
+https://ford-cdn.fsn1.your-objectstorage.com/fw4z6g8963u1pfxzqyex0kielb91 | Otvori Politiku Privatnosti | PUMA
+
+====================================================================================================
+https://ford.rs/brochures_and_pricelists/1968/download?name=CAPRI+CENOVNIK
+(nije učitano: greška (Error: Page.goto: net::ERR_ABORTED at https://ford.rs/brochures_and_pricelists/1968/dow))
+
+====================================================================================================
+https://autostadmotors.rs
+[html, 1943 znakova]
+Mi cenimo privatnost posetioca sajta!
+
+Koristimo kolačiće da bismo poboljšali vaše iskustvo pregledanja, prikazivali personalizovane oglase ili sadržaj i analizirali naš saobraćaj. Klikom na „Prihvati sve“, pristajete na našu upotrebu kolačića. Više o politikama privatnosti i kolićima možete saznati na našoj stranici Politike privatnosti.
+
+Uredi
+Odbij sve
+Prihvati sve
+Skip to content
+Bulevar Tanaska Rajića 176, Čačak
++38132-53-50-420
+office@autostadmotors.rs
+facebook
+instagram
+AUTOSTAD MOTORS
+
+Ovlašćeni distributer Ford i MG – dobrodošli
+
+Home
+Ford 
+MG 
+O nama
+Servis
+Zakazivanje servisa
+Kontakt
+PRODAJA NOVIH VOZILA
+Razmišljate o kupovini novog vozila? Na pravom ste mestu.
+SERVIS VOZILA
+Servisiranje vozila je veoma važno i nikako ne sme biti potcenjeno i stavljeno u drugi plan. Automobili zahtevaju redovno održavanje kako biste ih držali u dobrom stanju i dobili optimalne performanse
+Vidi još...
+ZAKAŽI SERVIS
+Zakažite online servisni termin. Naše ljubazno osoblje će Vas kontaktirati u najkraćem roku za dalji dogovor.
+Vidi još...
+NOVA VOZILA
+Pogledajte naš kompletan asortiman vozila i otkrijte koje najbolje odgovara vašem životnom stilu.
+NAŠ TIM
+Naše profesionalno osoblje Vam je uvek na raspolaganju.
+Miloš Marković
+Direktor
+Miloš Lazović
+Administrator garantnih popravki
+Mirko Trnavac
+Direktor postprodaje
+Milisav Radičević
+Prodaja vozila
+Filip Popović
+Šef servisa
+Miloš Simović
+Prodaja vozila
+DRUGI GOVORE O NAMA
+ Profesionalno i odgovorno. Veoma sam zadovoljan svojim novim vozilom, kao i održavanjem istog.
+Petar Petrović
+Direktor
+ Servisiram svoje vozilo već duži niz godina kod Autostad Motors-a. Tu praksu ću svakako nastaviti jer sam prezadovoljna.
+Ana Stanković
+Preduzetnik
+1000
+Zadovoljnih klijenata
+3800
+Servisiranih vozila
+1500
+Prodatih vozila
+facebook
+instagram
+Politika privatnosti
+Podaci za identifikaciju
+Copyright © 2026 AUTOSTAD MOTORS All rights reserved. Theme: Flash by ThemeGrill. Powered by WordPress
+
+--- linkovi (href | tekst | naslov kartice) ---
+https://autostadmotors.rs/politika-privatnosti/ | Politike privatnosti. | Mi cenimo privatnost posetioca sajta!
+https://autostadmotors.rs/politika-privatnosti/ |  | Mi cenimo privatnost posetioca sajta!
+https://autostadmotors.rs/#content | Skip to content | AUTOSTAD MOTORS
+https://www.facebook.com/autostad.motors.cacak?locale=sr_RS | facebook | 
+https://www.instagram.com/autostad.motors.cacak/ | instagram | 
+https://autostadmotors.rs/ |  | AUTOSTAD MOTORS
+https://autostadmotors.rs/ | AUTOSTAD MOTORS | 
+https://autostadmotors.rs/ | Home | AUTOSTAD MOTORS
+https://autostadmotors.rs/ford/ | Ford | AUTOSTAD MOTORS
+https://autostadmotors.rs/ford/ |  | 
+https://autostadmotors.rs/puma/ |  | 
+https://autostadmotors.rs/puma-2/ |  | 
+https://autostadmotors.rs/novakuga/ |  | 
+https://autostadmotors.rs/explorer/ |  | 
+https://autostadmotors.rs/mustang/ |  | 
+https://autostadmotors.rs/ford/ |  | 
+https://autostadmotors.rs/puma/ |  | 
+https://autostadmotors.rs/explorer/ |  | 
+https://autostadmotors.rs/mustang/ |  | 
+https://autostadmotors.rs/tourneo/ |  | 
+https://autostadmotors.rs/tcustom/ |  | 
+https://autostadmotors.rs/connect/ |  | 
+https://autostadmotors.rs/etransit/ |  | 
+https://autostadmotors.rs/phew/ |  | 
+https://autostadmotors.rs/capri/ |  | 
+https://autostadmotors.rs/ford/ |  | 
+https://autostadmotors.rs/raptor/ |  | 
+https://autostadmotors.rs/mustang/ |  | 
+https://autostadmotors.rs/ford/ |  | 
+https://autostadmotors.rs/raptor/ |  | 
+https://autostadmotors.rs/etransit/ |  | 
+https://autostadmotors.rs/etrcustom/ |  | 
+https://autostadmotors.rs/transit/ |  | 
+https://autostadmotors.rs/trcon/ |  | 
+https://autostadmotors.rs/courier/ |  | 
+https://autostadmotors.rs/trcustom/ |  | 
+https://autostadmotors.rs/sasija-2/ |  | 
+https://autostadmotors.rs/phew/ |  | 
+https://autostadmotors.rs/mg/ | MG | AUTOSTAD MOTORS
+https://autostadmotors.rs/mg/ |  | 
+https://autostadmotors.rs/mg3/ |  | 
+https://autostadmotors.rs/mghs/ |  | 
+https://autostadmotors.rs/mg/ |  | 
+https://autostadmotors.rs/mg3hyb/ |  | 
+https://autostadmotors.rs/mgzs/ |  | 
+https://autostadmotors.rs/mghs-2/ |  | 
+https://autostadmotors.rs/mgphev/ |  | 
+https://autostadmotors.rs/mg/ |  | 
+https://autostadmotors.rs/mg4/ |  | 
+https://autostadmotors.rs/mg5/ |  | 
+https://autostadmotors.rs/mgs5-ev/ |  | 
+https://autostadmotors.rs/o_nama/ | O nama | AUTOSTAD MOTORS
+https://autostadmotors.rs/sservis/ | Servis | AUTOSTAD MOTORS
+https://autostadmotors.rs/contact/ | Zakazivanje servisa | AUTOSTAD MOTORS
+https://autostadmotors.rs/kontakt/ | Kontakt | AUTOSTAD MOTORS
+https://autostadmotors.rs/sservis/ | SERVIS VOZILA | 
+https://autostadmotors.rs/sservis/ | Vidi još... | SERVIS VOZILA
+https://autostadmotors.rs/contact/ | ZAKAŽI SERVIS | 
+https://autostadmotors.rs/contact/ | Vidi još... | ZAKAŽI SERVIS
+https://autostadmotors.rs/ford/ |  | 
+https://autostadmotors.rs/mg/ |  | 
+http://linekdin.com/ |  | Miloš Marković
+http://linekdin.com/ |  | Miloš Lazović
+http://linkedin.com/ |  | Mirko Trnavac
+http://linekdin.com/ |  | Milisav Radičević
+http://linekdin.com/ |  | Filip Popović
+http://linekdin.com/ |  | Miloš Simović
+https://www.facebook.com/autostad.motors.cacak?locale=sr_RS | facebook | 
+https://www.instagram.com/autostad.motors.cacak/ | instagram | 
+https://autostadmotors.rs/politika-privatnosti/ | Politika privatnosti | 
+https://autostadmotors.rs/wp-content/uploads/2026/03/Podaci-za-identifikaciju-Autostad-Motors.pdf | Podaci za identifikaciju | 
+https://autostadmotors.rs/ | AUTOSTAD MOTORS | AUTOSTAD MOTORS
+https://themegrill.com/themes/flash/ | Flash | AUTOSTAD MOTORS
+https://wordpress.org/ | WordPress | AUTOSTAD MOTORS
+https://autostadmotors.rs/#masthead |  | AUTOSTAD MOTORS
+
+====================================================================================================
+https://autostadmotors.rs/capri/
+[html, 7566 znakova]
+Mi cenimo privatnost posetioca sajta!
+
+Koristimo kolačiće da bismo poboljšali vaše iskustvo pregledanja, prikazivali personalizovane oglase ili sadržaj i analizirali naš saobraćaj. Klikom na „Prihvati sve“, pristajete na našu upotrebu kolačića. Više o politikama privatnosti i kolićima možete saznati na našoj stranici Politike privatnosti.
+
+Uredi
+Odbij sve
+Prihvati sve
+Skip to content
+Bulevar Tanaska Rajića 176, Čačak
++38132-53-50-420
+office@autostadmotors.rs
+facebook
+instagram
+
+AUTOSTAD MOTORS
+
+Ovlašćeni distributer Ford i MG – dobrodošli
+
+Home
+Ford 
+MG 
+O nama
+Servis
+Zakazivanje servisa
+Kontakt
+Ford CAPRI
+Home
+Ford CAPRI
+
+
+
+Novi Ford CAPRI
+
+Novi All‑Electric Ford Capri®
+Legenda se vratila
+
+
+
+
+Elektrizirajuće performanse susreću svakodnevnu svestranost. Potpuno električni Ford Capri®: duša sportskog automobila redizajnirana u praktičnom SUV-u.
+Ikonična duša klasičnog Ford Capri® je ponovo rođena, redizajnirana upečatljivim modernim dizajnom. Ova nova era takođe donosi nenadmašne mogućnosti, hvaleći se najvećim dometom i najvećim teretnim prostorom od svih Fordovih električnih vozila.
+Električni stav
+Pogledaj ga iz svih uglova.
+Frozen White
+Superiorne karakteristike
+14.6″ SYNC Move
+Dobijte savršen ugao na velikom SYNC Move ekranu osetljivom na dodir, koji se podešava prema vašem položaju tokom vožnje.
+Sportska sedišta
+Vežite se u grejano vozačevo sedište sa 12 načina podešavanja, kumbar potporom i integrisanim naslonom za glavu.
+Ambijentalno svetlo
+Podesite raspoloženje, od opuštenog do buntovnog, uz personalizovano unutrašnje osvetljenje.
+Do 572 litra prostora u prtljažniku i električno otvaranje vrata prtljažnika bez upotrebe ruku.
+Potpuno napunjeno
+Dobijte pristup preko 800.000 mesta za punjenje ili se priključite kod kuće, tako da je vaš električni Capri® uvek spreman za put.
+Najnovija tehnologija
+Mobilna povezanost
+Budite u toku koristeći Ford SYNC®, sa ugrađenim planerom putovanja za električna vozila i satelitskom navigacijom povezanom sa oblakom.
+Režimi vožnje
+Izaberite između pet režima vožnje – Normal, EKO, Sport, Individual ili Trakšn (samo pogon na sva četiri točka) – kako biste se prilagodili svakom putu.
+Sportski režim
+Uključite sportski režim za brži upravljač i oštriji odziv ubrzanja.
+Individualni režim
+Precizno podesite svoj stil vožnje konfigurisanjem podešavanja, kao što su upravljanje i odziv gasa.
+B&O™ zvučni sistem
+Pojačajte ritam uz impresivni B&O™ zvučni sistem sa 10 zvučnika (10), upotpunjen sabvuferom i integrisanim saundbarom.
+Bezbednost sa pet zvezdica
+Ford Capri® je dobio najvišu ocenu bezbednosti od strane Euro NCAP-a i ocenjen je sa 5 zvezdica, pružajući vam duševni mir na svakom putovanju.® je dobio najvišu ocenu bezbednosti od strane Euro NCAP-a i ocenjen je sa 5 zvezdica, pružajući vam duševni mir na svakom putovanju.
+Standardna Ranger baterija je sada dostupna
+Naša posvećenost poverenju u električna vozila
+Pripremite se za kućno punjenje, pristupite jednostavnom punjenju u pokretu i bezbrižnom vlasništvu električnog vozila. Tu smo za vas u svim oblastima koje su najvažnije.
+Sledeći koraci
+Pogledajte raspoložive zalihe
+Kupujte naš asortiman automobila Kapri na lageru, potpuno novih i spremnih za vožnju.
+Zakažite probnu vožnju
+Isprobajte novi Ford Kapri kod vašeg lokalnog Ford dilera, u vreme i na mestu koje vam odgovara.
+Troškovi vlasništva
+Otkrijte kako se električni Ford Kapri uklapa u vaš život upoređujući troškove vlasništva.
+Otkrijte električni Ford
+Istražite naš kompletan asortiman električnih i hibridnih automobila, saznajte više o opcijama punjenja i otkrijte prednosti električnog načina života.
+Prilagodite Ford Capri® svom stilu
+Emisije CO2
+
+Ford Motor Company Limited is the Credit Broker. The lender is Ford Credit. For Ford Options, we will only introduce you to Ford Credit. Ford Motor Company Limited is Authorised and Regulated by the Financial Conduct Authority under firm reference number 698347. Ford Credit is a trading style of FCE Bank plc. Registered in England: No 772784. Registered Office: FCE Bank plc, Arterial Road, Laindon, Essex, SS15 6EE. FCE Bank plc is authorised by the Prudential Regulation Authority and regulated by the Financial Conduct Authority and the Prudential Regulation Authority under firm reference number 204469.​Ford Motor Company Limited is the Credit Broker. The lender is Ford Credit. For Ford Options, we will only introduce you to Ford Credit. Ford Motor Company Limited is Authorised and Regulated by the Financial Conduct Authority under firm reference number 698347. Ford Credit is a trading style of FCE Bank plc. Registered in England: No 772784. Registered Office: FCE Bank plc, Arterial Road, Laindon, Essex, SS15 6EE. FCE Bank plc is authorised by the Prudential Regulation Authority and regulated by the Financial Conduct Authority and the Prudential Regulation Authority under firm reference number 204469.​
+
+Imagery and information shown throughout this website may not reflect the latest European specifications, colours may vary, options and/or accessories may be featured at additional cost and locations and vehicles used may be outside of Europe.
+[1]Based on Capri Select 77 kWh ER
+[2]Data for Ford Capri Extended Range AWD. Ford test data based on testing methodology from a stationary start.
+[3]Based on full charge of 627 km [390miles] with Capri model RWD with Extended Range battery, no options. Estimated range using Worldwide Harmonised Light Vehicle Test Procedure (WLTP). Figures shown are for comparability purposes and should only be compared with other vehicles tested to the same technical procedures. Actual range varies with conditions such as external elements like temperature, driving behaviours, route profile, vehicle maintenance, and lithium-ion battery age and condition. 627 km [390miles] WLTP Overall Range reflects a combined driving cycle and 482 km WLTP Extra High range reflects motorway driving – both tests are conducted in controlled conditions with an ambient temperature of 23 degrees Celsius and no climate or electrical load.
+[4]High-speed DC (>200kW) public chargers, such as IONITY, can deliver up to 199 km of driving in approx. 10 minutes/ 10%-80% in 26 minutes. For home charging, an EV Home Charger can recharge up to 73 km [45miles] of driving range every hour and complete a full charge overnight.Figures given are based on Explorer model with Extended Range battery and AWD. Actual charge times and charging speeds will vary according to the type of home or public charging station used, as well as other factors (including weather, ambient temperature, driving behaviour, driving profile, vehicle condition, lithium-ion-battery age, condition, and temperature).
+[5]Capri [Select] series comes with a partial Sensico® seat with cloth insert as standard. Explorer Premium comes with full sensico seats as standard.
+[6]Don’t drive while distracted or while using handheld devices. Use voice-operated systems when possible. Some features may be locked out while the vehicle is in gear. Not all features are compatible with all phones.
+[7]Standard on Capri Premium Series
+[8]Cargo and load capacity limited by weight and distribution. Without load floor on Select series. Powered handsfree tail gate, standard on Premium series, available as part of the Driver Assistance Pack.
+[9]Optional feature on Capri Select and Capri Premium series.
+[10]The Final Retail Price – PVs
+facebook
+instagram
+Politika privatnosti
+Podaci za identifikaciju
+Copyright © 2026 AUTOSTAD MOTORS All rights reserved. Theme: Flash by ThemeGrill. Powered by WordPress
+
+--- linkovi (href | tekst | naslov kartice) ---
+https://autostadmotors.rs/politika-privatnosti/ | Politike privatnosti. | Mi cenimo privatnost posetioca sajta!
+https://autostadmotors.rs/politika-privatnosti/ |  | Mi cenimo privatnost posetioca sajta!
+https://autostadmotors.rs/capri/#content | Skip to content | AUTOSTAD MOTORS
+https://www.facebook.com/autostad.motors.cacak?locale=sr_RS | facebook | 
+https://www.instagram.com/autostad.motors.cacak/ | instagram | 
+https://autostadmotors.rs/ |  | AUTOSTAD MOTORS
+https://autostadmotors.rs/ | AUTOSTAD MOTORS | 
+https://autostadmotors.rs/ | Home | AUTOSTAD MOTORS
+https://autostadmotors.rs/ford/ | Ford | AUTOSTAD MOTORS
+https://autostadmotors.rs/ford/ |  | 
+https://autostadmotors.rs/puma/ |  | 
+https://autostadmotors.rs/puma-2/ |  | 
+https://autostadmotors.rs/novakuga/ |  | 
+https://autostadmotors.rs/explorer/ |  | 
+https://autostadmotors.rs/mustang/ |  | 
+https://autostadmotors.rs/ford/ |  | 
+https://autostadmotors.rs/puma/ |  | 
+https://autostadmotors.rs/explorer/ |  | 
+https://autostadmotors.rs/mustang/ |  | 
+https://autostadmotors.rs/tourneo/ |  | 
+https://autostadmotors.rs/tcustom/ |  | 
+https://autostadmotors.rs/connect/ |  | 
+https://autostadmotors.rs/etransit/ |  | 
+https://autostadmotors.rs/phew/ |  | 
+https://autostadmotors.rs/capri/ |  | 
+https://autostadmotors.rs/ford/ |  | 
+https://autostadmotors.rs/raptor/ |  | 
+https://autostadmotors.rs/mustang/ |  | 
+https://autostadmotors.rs/ford/ |  | 
+https://autostadmotors.rs/raptor/ |  | 
+https://autostadmotors.rs/etransit/ |  | 
+https://autostadmotors.rs/etrcustom/ |  | 
+https://autostadmotors.rs/transit/ |  | 
+https://autostadmotors.rs/trcon/ |  | 
+https://autostadmotors.rs/courier/ |  | 
+https://autostadmotors.rs/trcustom/ |  | 
+https://autostadmotors.rs/sasija-2/ |  | 
+https://autostadmotors.rs/phew/ |  | 
+https://autostadmotors.rs/mg/ | MG | AUTOSTAD MOTORS
+https://autostadmotors.rs/mg/ |  | 
+https://autostadmotors.rs/mg3/ |  | 
+https://autostadmotors.rs/mghs/ |  | 
+https://autostadmotors.rs/mg/ |  | 
+https://autostadmotors.rs/mg3hyb/ |  | 
+https://autostadmotors.rs/mgzs/ |  | 
+https://autostadmotors.rs/mghs-2/ |  | 
+https://autostadmotors.rs/mgphev/ |  | 
+https://autostadmotors.rs/mg/ |  | 
+https://autostadmotors.rs/mg4/ |  | 
+https://autostadmotors.rs/mg5/ |  | 
+https://autostadmotors.rs/mgs5-ev/ |  | 
+https://autostadmotors.rs/o_nama/ | O nama | AUTOSTAD MOTORS
+https://autostadmotors.rs/sservis/ | Servis | AUTOSTAD MOTORS
+https://autostadmotors.rs/contact/ | Zakazivanje servisa | AUTOSTAD MOTORS
+https://autostadmotors.rs/kontakt/ | Kontakt | AUTOSTAD MOTORS
+https://autostadmotors.rs/ | Home | Ford CAPRI
+https://www.facebook.com/autostad.motors.cacak?locale=sr_RS | facebook | 
+https://www.instagram.com/autostad.motors.cacak/ | instagram | 
+https://autostadmotors.rs/politika-privatnosti/ | Politika privatnosti | 
+https://autostadmotors.rs/wp-content/uploads/2026/03/Podaci-za-identifikaciju-Autostad-Motors.pdf | Podaci za identifikaciju | 
+https://autostadmotors.rs/ | AUTOSTAD MOTORS | AUTOSTAD MOTORS
+https://themegrill.com/themes/flash/ | Flash | AUTOSTAD MOTORS
+https://wordpress.org/ | WordPress | AUTOSTAD MOTORS
+https://autostadmotors.rs/capri/#masthead |  | AUTOSTAD MOTORS
+
+====================================================================================================
+https://fordsabac.rs/storage/catalogs/pdfs/50-capri-cenovnik.pdf
+[pdf, 12250 znakova]
+FORD CAPRI
+CENOVNIK
+Cenovnik važi od aprila 2026.
+Tip motora Kapacitet
+baterije
+Snaga motora 
+(ks) PogonMenjač Cena vozila
+sa PDV-om
+Ford Capri Style
+Elektro 58 kWh 140/190 € 45.990
+Akcijska
+cena vozila sa
+PDV-om
+€ 40.990RWDautomatski
+FORD CAPRI
+MODELI
+Ford Capri Select
+Elektro 79 kWh 210/286 automatski € 50.990 € 45.990RWD
+Elektro 77 kWh 250/340 automatski € 54.990 € 49.990AWD
+**Cene vozila su izražene u EUR i obračunavaju se po srednjem kursu NBS na dan plaćanja
+Proizvođač - prodavac zadržava pravo izmene opreme, performansi i cena bez prethodne najave.
+Ford Capri Premium
+Elektro 58 kWh 140/190 automatski € 48.990 € 43.990RWD
+Elektro 79 kWh 210/286 automatski € 53.990 € 48.990RWD
+Elektro 77 kWh 250/340 automatski € 56.990 € 51.990AWD
+*Fotograﬁja je informativnog karaktera. 
+ 
+LED prednja svetla
+Automatska duga svetla
+Nivelacija prednjih svetala
+Prednji branik u boji karoserije
+Spoljašnji retrovizori u crnoj boji
+Lukovi blatobrana, spoljne obloge vrata i pragovi - u boji karoserije
+LED zadnja svetla sa FORD natpisom i „coast-to-coast”
+svetlosnom trakom
+Zatamnjena zadnja stakla iza B stuba
+Zadnji branik u boji karoserije
+Zadnji spojler – „ducktail” dizajn
+19" čelični naplatci 235/55 R19 i 255/50 R19
+Unutrašnje obloge vrata – Space Grey
+Nebo enterijera u crnoj boji
+Sensico® multifunkcionalni upravljač sa so/f_t-touch oblogom 
+Premium prednje tepih patosnice
+MegaConsole centralna konzola sa držačima za čaše (bez zadnjih 
+ventilacionih otvora)
+Osvetljeni suncobrani sa ogledalima
+Ambijentalno  osvetljenje
+Rolo pokrivač prtljažnika
+Dvostruko dno prtljažnika
+Kadica za prtljažnik
+Svetlo u prtljažniku
+4 kuke za pričvršćivanje tereta
+Seat Pack 5
+Sportska sedišta, integrisani prednji nasloni za glavu, presvlake od 
+tkanine – Black Onyx, prednja sedišta ručno podesiva u 6 smero-
+va, ručno podešavanje nagiba prednjih sedišta,  zadnja klupa 
+deljiva u odnosu 60/40, podesivi nasloni za glavu pozadi
+(2-smerno)
+Električno preklapanje retrovizora sa grejanjem, pokazivačem 
+pravca, logo projekcijom i memorijom
+Dvozonska automatska klima
+Elektronska parking kočnica sa Auto Hold funkcijom
+Elektrohromatski unutrašnji retrovizor
+PTC grejač kabine
+Start bez ključa (Keyless Start)
+FORD CAPRI
+SERIJSKA OPREMA
+Capri Style
+Senzor za kišu
+Zaštita podvozja
+LKA - pomoć održavanja u saobraćajnoj traci
+Upozorenje za vožnju u suprotnom smeru
+Detekcija zamora vozača
+Adaptivni tempomat sa Stop & Go funkcijom
+Inteligentni limitator brzine
+Prepoznavanje saobraćajnih znakova
+PCA - Upozorenje na odstojanje i frontalni udar
+AEB - Automatsko kočenje u nuždi
+AVAS - sistem zvučnog upozorenja pešaka
+Prednji i zadnji parking senzori sa funkcijom kočenja pri
+manevrisanju
+BLIS - senzor mrtvog ugla
+5 zvezdica na Euro NCAP testu bezbednosti
+Upozorenje za vožnju unazad sa aktivnim kočenjem
+TPMS - senzor pritiska u pneumaticima
+Elektronska blokada motora
+eCall
+5,3” digitalna instrument tabla
+14,6” centralni ekran osetljiv na dodir
+Odabir režima vožnje
+Audio sistem sa 7 zvučnika
+Dve USB-C utičnice u drugom redu sedišta
+12V utičnica u prtljažniku
+58 kWh: DC brzo punjenje do 150 kW
+AC punjenje 11 kW
+*Fotograﬁja je informativnog karaktera. 
+ 
+FORD CAPRI
+SERIJSKA OPREMA
+Capri Select
+LED prednja svetla
+Automatska duga svetla
+Nivelacija prednjih svetala
+Prednji branik u boji karoserije
+Spoljašnji retrovizori u crnoj boji
+Osvetljenje spoljašnjih ručica vrata
+Lukovi blatobrana, spoljne obloge vrata i pragovi - u boji karoserije
+LED zadnja svetla sa FORD natpisom i „coast-to-coast”
+svetlosnom trakom
+Zatamnjena zadnja stakla iza B stuba
+Zadnji branik u boji karoserije
+Zadnji spojler – „ducktail” dizajn
+19" aluminijumski naplatci 235/55 R19 i 255/50 R19
+Unutrašnje obloge vrata – Space Grey
+Nebo enterijera u crnoj boji
+Sensico® multifunkcionalni upravljač sa so/f_t-touch oblogom 
+Premium prednje tepih patosnice
+MegaConsole centralna konzola sa držačima za čaše
+(bez zadnjih ventilacionih otvora)
+Osvetljeni suncobrani sa ogledalima
+Ambijentalno  osvetljenje
+Rolo pokrivač prtljažnika
+Dvostruko dno prtljažnika
+Kadica za prtljažnik
+Svetlo u prtljažniku
+4 kuke za pričvršćivanje tereta
+Dvozonska automatska klima
+Elektronska parking kočnica sa Auto Hold funkcijom
+Elektrohromatski unutrašnji retrovizor
+PTC grejač kabine
+Start bez ključa (Keyless Start)
+Senzor za kišu
+Zaštita podvozja
+LKA - pomoć održavanja u saobraćajnoj traci
+Upozorenje za vožnju u suprotnom smeru
+Detekcija zamora vozača
+Adaptivni tempomat sa Stop & Go funkcijom
+Inteligentni limitator brzine
+Prepoznavanje saobraćajnih znakova
+PCA - Upozorenje na odstojanje i frontalni udar
+AEB - Automatsko kočenje u nuždi
+AVAS - sistem zvučnog upozorenja pešaka
+Prednji i zadnji parking senzori sa funkcijom kočenja pri manevrisanju
+BLIS - senzor mrtvog ugla
+5 zvezdica na Euro NCAP testu bezbednosti
+Upozorenje za vožnju unazad sa aktivnim kočenjem
+TPMS - senzor pritiska u pneumaticima
+Elektronska blokada motora
+eCall
+5,3” digitalna instrument tabla
+14,6” centralni ekran osetljiv na dodir
+Odabir režima vožnje
+Audio sistem sa 7 zvučnika
+Dve USB-C utičnice u drugom redu sedišta
+12V utičnica u prtljažniku
+"77 kWh: DC brzo punjenje do 175 kW
+79 kWh: DC brzo punjenje do 185 kW"
+AC punjenje 11 kW
+Seat Pack 5
+Sportska sedišta, integrisani prednji nasloni za glavu, presvlake od
+tkanine – Black Onyx, prednja sedišta ručno podesiva u 6 smerova,
+ručno podešavanje nagiba prednjih sedišta, zadnja klupa deljiva u
+odnosu 60/40, podesivi nasloni za glavu pozadi (2-smerno)
+Električno preklapanje retrovizora sa grejanjem, pokazivačem
+pravca, logo projekcijom i memorijom
+*Fotograﬁja je informativnog karaktera. 
+ 
+FORD CAPRI
+SERIJSKA OPREMA
+Capri Premium
+LED prednja svetla
+Automatska duga svetla
+Nivelacija prednjih svetala
+Prednji branik u boji karoserije
+Spoljašnji retrovizori u crnoj boji
+Osvetljenje spoljašnjih ručica vrata
+Lukovi blatobrana, spoljne obloge vrata i pragovi - u boji karoserije
+LED zadnja svetla sa FORD natpisom i „coast-to-coast” 
+svetlosnom trakom
+Zatamnjena zadnja stakla iza B stuba
+Zadnji branik u boji karoserije
+Zadnji spojler – „ducktail” dizajn
+20" aluminijumski naplatci 235/50 R20 i 255/45 R20
+Unutrašnje obloge vrata – Space Grey
+Nebo enterijera u crnoj boji
+Sensico® multifunkcionalni upravljač sa so/f_t-touch oblogom 
+Premium prednje tepih patosnice
+Premium zadnje tepih patosnice
+Wireless punjač
+MegaConsole centralna konzola sa držačima za čaše
+(bez zadnjih ventilacionih otvora)
+Osvetljeni suncobrani sa ogledalima
+Ambijentalno  osvetljenje
+Rolo pokrivač prtljažnika
+Dvostruko dno prtljažnika
+Kadica za prtljažnik
+Svetlo u prtljažniku
+4 kuke za pričvršćivanje tereta
+Seat Pack 4
+Sportska sedišta, integrisani prednji nasloni za glavu, Sensico®
+kožne presvlake – Black Onyx, prednja sedišta elektro podesiva u 12
+smerova sa lumbarnom podrškom i masažnom funkcijom, ručno
+podešavanje nagiba prednjih sedišta, zadnja klupa deljiva u odnosu
+60/40, podesivi nasloni za glavu pozadi (2-smerno), grejači prednjih
+sedišta
+Električno preklapanje retrovizora sa grejanjem, pokazivačem
+pravca, logo projekcijom i memorijom
+Logo projekcija
+Dvozonska automatska klima
+Elektronska parking kočnica sa Auto Hold funkcijom
+Elektrohromatski unutrašnji retrovizor
+PTC grejač kabine
+Start bez ključa (Keyless Start)
+Električno otvaranje prtljažnika
+Senzor za kišu
+Zaštita podvozja
+LKA - pomoć održavanja u saobraćajnoj traci
+Upozorenje za vožnju u suprotnom smeru
+Detekcija zamora vozača
+Adaptivni tempomat sa Stop & Go funkcijom
+Inteligentni limitator brzine
+Prepoznavanje saobraćajnih znakova
+PCA - Upozorenje na odstojanje i frontalni udar
+AEB - Automatsko kočenje u nuždi
+AVAS - sistem zvučnog upozorenja pešaka
+Prednji i zadnji parking senzori sa funkcijom kočenja pri manevrisanju
+BLIS - senzor mrtvog ugla
+5 zvezdica na Euro NCAP testu bezbednosti
+Upozorenje za vožnju unazad sa aktivnim kočenjem
+TPMS - senzor pritiska u pneumaticima
+Elektronska blokada motora
+eCall
+5,3” digitalna instrument tabla
+14,6” centralni ekran osetljiv na dodir
+Odabir režima vožnje
+Audio sistem sa 7 zvučnika
+Dve USB-C utičnice u drugom redu sedišta
+12V utičnica u prtljažniku
+"77 kWh: DC brzo punjenje do 175 kW
+79 kWh: DC brzo punjenje do 185 kW"
+AC punjenje 11 kW
+*Fotograﬁja je informativnog karaktera. 
+ 
+FORD CAPRI
+DODATNA OPREMA
+Winter paket
+- Grejano vozačevo i suvozačevo sedište
+- "QuickClear" - grejano vetrobransko staklo
+- Grejani upravljač 
+BVFAG O O O
+Dodatna oprema WERS Style Select Premium
+Driver Assistance paket
+- Head-Up Display
+- Active Park Assist sa 12 ultrazvučnih senzora
+- Pre-Collision Assist – raskrsnice (PCAi) / Front Cross Traﬃc
+Assist sa 4 radara u uglovima vozila (FBJAB)
+- Active Park Assist sa memorijsko
+- Lane Centering sa asistencijom promene trake
+- 360° kamera
+- Grejanje upravljača
+- 230V konvertor napona (utičnica 230V)
+Comfort paket
+- MegaConsole sa držačima za čaše i ventilacijom
+- 2x USB-C priključka u drugom redu
+- Seat Pack 2 - sportska sedišta, integrisani naslon za glavu,
+Sensico® presvlake sa platnom -Black Onyx, sedište vozača
+podesivo u 12 smerova sa memorijom, električna lumbalna
+podrška, masažna funkcija sedišta, grejanje prednjih sedišta,
+zadnja klupa deljiva 60/40 sa otvorom za skije
+- Električno sklapanje retrovizora sa grejanjem, pokazivačem
+pravca, logo projekcijom i memorijom
+- Grejanje upravljača
+- Wireless punjač
+- Električno otvaranje prtljažnika
+Travel paket
+- Nosači za pregradu za pse - 1. i 2. red
+- Prednji prtljažni prostor
+- Dodatna kutija za odlaganje u prtljažniku
+Premium B&O ozvučenje
+- 10 zvučnika uključujući soundbar i subwoofer
+21 " Aluminijumski naplatci 235/45 R21 i 255/40 R21 sa
+sigurnosnim šrafovima
+Fiksni panorama krov sa nebom u crnoj boji
+Kuka za vuču
+19 " Aluminijumski naplatci 235/55 R19 i 255/50 R19
+Energetski eﬁkasna toplotna pumpa
+Comfort paket
+- MegaConsole sa držačima za čaše i ventilacijom
+- 2x USB-C priključka u drugom redu
+- Seat Pack 2 - sportska sedišta, integrisani naslon za glavu,
+Sensico® presvlake sa platnom -Black Onyx, sedište vozača
+elektro podesivo u 12 smerova i ručno podesivo u 6 smerova sa
+memorijom, električna lumbalna podrška, masažna funkcija
+sedišta,grejanje prednjih sedišta, zadnja klupa deljiva 60/40 sa
+otvorom za skije
+- Električno sklapanje retrovizora sa grejanjem, pokazivačem
+pravca, logo projekcijom i memorijom
+- Grejanje upravljača
+- Wireless punjač
+- Elektrohromatski unutrašnji retrovizor
+Comfort paket sa AGR sedištima
+- MegaConsole sa držačima za čaše i ventilacijom
+- 2x USB-C priključka u drugom redu
+- Seat Pack 2 - ergomomska (AGR) sportska sedišta,
+podesiv naslon za glavu u 4 smera, Sensico® presvlake sa
+platnom -Black Onyx, sedište vozača podesivo u 12 smerova
+sa memorijom, električna lumbalna podrška, masažna funkcija
+sedišta, grejanje prednjih sedišta, zadnja klupa deljiva 60/40 sa
+otvorom za skije
+- Grejanje i električno sklapanje retrovizora sa pokazivačem
+pravca, logo projekcijom i memorijom
+- Grejanje upravljača
+- Wireless punjač
+- Električno otvaranje prtljažnika
+Ergonomic Seats paket
+- Prednja ergonomska (AGR) sedišta sa sportskim
+proﬁlom
+- Sensico® presvlake sa platnom – Black Onyx
+- Prednji nasloni za glavu ručno podesivi u 4 smera
+- Prednja sedišta elektro podesiva u 12 smerova i ručno
+podesiva u 6 smerova sa memorijom i produžetkom
+sedalnog dela
+- Grejanje prednjih sedišta
+- Električno podešavanje lumbalne podrške sa masažnom
+funkcijom
+- Zadnja klupa deljiva 60/40, potpuno prerklopiva, sa otvorom
+za skije
+- Zadnji nasloni za glavu podesivi u 2 smera
+- Električno sklapanje retrovizora sa grejanjem, pokazivačem
+pravca, logo projekcijom i memorijom
+- Grejanje upravljača
+Cena sa PDV-om
+(EUR)
+500
+AGEAD O - - 1500
+AGEAE - O - 1700
+AGEAE - - 0 800
+ICFAG - - O 500
+D2GCY - - O 600
+AC--V O O 0 1100
+A1GAN - - O 1200
+C1MAD O - O 1000
+D2GDC O S - 600
+AGEAD - O - 1300
+BVFAG O O O 300
+DBCAR O O O 1600
+*Fotograﬁja je informativnog karaktera. 
+ 
+FORD PUMA
+BOJE I ENTERIJER
+Frozen White
+Vivid Yellow
+Agate Black
+Magnetic Grey
+Blye My Mind
+BOJE
+O
+O
+O
+O
+S
+Premium
+O
+O
+O
+O
+S
+Select
+O
+O
+O
+O
+S
+Style
+nemetalik
+metalik
+nemetalik
+metalik
+metalik
+PN4LS
+PN4GM
+PN3G

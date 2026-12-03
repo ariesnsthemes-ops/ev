@@ -1,0 +1,7 @@
+# byd-sealion-7  2026-12-03
+
+izvor uvoznik: https://byd-auto.rs/modeli/byd-sealion-7/ -> not-found: greška (TimeoutError: Page.goto: Timeout 60000ms exceeded.)
+
+====================================================================================================
+https://byd-auto.rs/modeli/byd-sealion-7/
+(nije učitano: greška (TimeoutError: Page.goto: Timeout 60000ms exceeded.))

@@ -1,0 +1,3450 @@
+# skoda-elroq  2026-12-03
+
+izvor uvoznik: https://www.skoda-auto.rs/kontakti/cenovnik -> not-found: html, cenovnik se bira po naslovu; pregledano linkova: 1
+izvor autocacak-promet.rs: https://www.autocacak-promet.rs/models/elroq/elroq.php -> ok: html, uz "od/cena"
+izvor skoda-alpros.rs: https://skoda-alpros.rs/skoda-automobil/novi-skoda-elroq/ -> ok: pdf sa stranice (Elroq-B.pdf), prva cena posle naziva modela
+izvor autocentarstojanovic.rs: https://autocentarstojanovic.rs/automobili/elroq/ -> ok: html, najniža cena na strani
+izvor intersrem.co.rs: https://www.intersrem.co.rs/elroq/ -> ok: html, najniža cena na strani
+izvor aks-drive.co.rs: https://www.aks-drive.co.rs/modeli/elroq.html -> blocked: robots.txt ne dozvoljava
+izvor autohermes.rs: https://www.autohermes.rs/skoda/elroq/index.html -> not-found: html, nema cene u EUR
+izvor tomicauto034.rs: https://www.tomicauto034.rs/models/teaser/elroq.php -> blocked: robots.txt ne dozvoljava
+izvor autocentarcune.rs: https://www.autocentarcune.rs/models/elroq/elroq.php -> blocked: robots.txt ne dozvoljava
+izvor abc-test.rs: None -> no-url: model nije pronađen na sajtu
+izvor autoaca.com: https://autoaca.com/odmah-dostupna-vozila/ -> not-found: html, nema cene u EUR
+
+====================================================================================================
+https://www.skoda-auto.rs/kontakti/cenovnik
+[html, 5131 znakova]
+Skip to main content
+Automobili
+Automobili
+Ponude
+Ponude
+Škoda vozači
+Škoda vozači
+eMobilnost
+eMobilnost
+Škoda svet
+Škoda svet
+Polovni automobili
+Polovni automobili
+Kontakti
+Kontakti
+SR
+Specijalna ponuda Octavia 30 godina
+Octavia 30 godina ponuda
+Najnovije promocije
+Neodoljiva ponuda za zimske setove
+
+Istražite izuzetnu ponudu za zimske setove za odabrane modele Kodiaq, Superb, Octavia i Karoq. Kreirali smo posebne...
+
+Više
+Važi od 2. 11. 2026.
+Sada je pravi trenutak za Kodiaq. Izuzetna ponuda
+
+Za svaki plan. Za svaki put. Za svaki trenutak. Istražite izuzetnu ponudu za odabrane Kodiaq verzije. Kreirali smo...
+
+Više
+Važi od 17. 9. 2026.
+Octavia neodoljiva lizing ponuda sa 0% kamate*
+
+Kada se poklope vaše želje i posebni uslovi, otvaraju se nove mogućnosti. Pripremili smo specijalne lizing uslove finansiranja za...
+
+Više
+Važi od 22. 7. 2026.
+Najnovije promocije
+Lista modela novih putničkih vozila
+	
+pdf (317 KB)
+	Preuzmi
+Vodič o ekonomičnosti potrošnje i emisije 2026
+	
+pdf (4.4 MB)
+	Preuzmi
+Peaq
+Škoda Peaq SportLine
+	
+pdf (71 KB)
+	Preuzmi
+Elroq
+Novi Elroq
+	
+pdf (71.1 KB)
+	Preuzmi
+
+Novi Elroq Sportline
+	
+pdf (71.6 KB)
+	Preuzmi
+
+Novi Elroq RS
+	
+pdf (71.4 KB)
+	Preuzmi
+Enyaq
+Novi Enyaq
+	
+pdf (70.5 KB)
+	Preuzmi
+
+Novi Enyaq Sportline
+	
+pdf (72.1 KB)
+	Preuzmi
+
+Novi Enyaq RS
+	
+pdf (71 KB)
+	Preuzmi
+Enyaq Coupe
+Novi Enyaq Coupé
+	
+pdf (70.4 KB)
+	Preuzmi
+
+Novi Enyaq Coupé Sportline
+	
+pdf (72.3 KB)
+	Preuzmi
+
+Novi Enyaq Coupé RS
+	
+pdf (71.2 KB)
+	Preuzmi
+Superb
+Superb
+	
+pdf (76.3 KB)
+	Preuzmi
+
+Superb Sportline
+	
+pdf (75.5 KB)
+	Preuzmi
+
+Superb L&K
+	
+pdf (75.8 KB)
+	Preuzmi
+
+Superb Combi
+	
+pdf (76.3 KB)
+	Preuzmi
+
+Superb Combi Sportline
+	
+pdf (75.4 KB)
+	Preuzmi
+
+Superb Combi L&K
+	
+pdf (75.2 KB)
+	Preuzmi
+Specijalna ponuda - Superb Selection Plus
+	
+pdf (76.8 KB)
+	Preuzmi
+
+Specijalna ponuda - Superb L&K Plus
+	
+pdf (78.1 KB)
+	Preuzmi
+Kodiaq
+Kodiaq
+	
+pdf (72.9 KB)
+	Preuzmi
+
+Kodiaq Sportline
+	
+pdf (74.5 KB)
+	Preuzmi
+
+Kodiaq RS
+	
+pdf (72.8 KB)
+	Preuzmi
+
+Kodiaq L&K
+	
+pdf (75.8 KB)
+	Preuzmi
+Specijalna ponuda - Kodiaq RS
+	
+pdf (72.8 KB)
+	Preuzmi
+
+Specijalna ponuda - Kodiaq Selection Plus
+	
+pdf (74.6 KB)
+	Preuzmi
+
+Specijalna ponuda - Kodiaq Sportline Plus
+	
+pdf (76.5 KB)
+	Preuzmi
+Octavia FL
+Octavia FL
+	
+pdf (73.1 KB)
+	Preuzmi
+
+Octavia FL Sportline
+	
+pdf (71.9 KB)
+	Preuzmi
+
+Octavia Combi FL
+	
+pdf (72.8 KB)
+	Preuzmi
+
+Octavia Combi FL Sportline
+	
+pdf (71.9 KB)
+	Preuzmi
+
+Octavia FL RS & Octavia Combi FL RS
+	
+pdf (71 KB)
+	Preuzmi
+Specijalna ponuda - Octavia FL Selection Plus
+	
+pdf (71.7 KB)
+	Preuzmi
+
+Specijalna ponuda - Octavia Combi FL Selection Plus
+	
+pdf (71.9 KB)
+	Preuzmi
+Karoq FL
+Karoq FL
+	
+pdf (73.9 KB)
+	Preuzmi
+
+Karoq FL Selection Plus
+	
+pdf (76.6 KB)
+	Preuzmi
+
+Karoq FL Sportline Plus
+	
+pdf (75.4 KB)
+	Preuzmi
+
+Karoq FL Sportline
+	
+pdf (72.9 KB)
+	Preuzmi
+Kamiq FL
+Kamiq FL
+	
+pdf (62.5 KB)
+	Preuzmi
+
+Kamiq FL Essence Plus
+	
+pdf (63 KB)
+	Preuzmi
+
+Kamiq FL Monte Carlo
+	
+pdf (71 KB)
+	Preuzmi
+
+Kamiq FL Monte Carlo Plus
+	
+pdf (72.3 KB)
+	Preuzmi
+
+Kamiq FL Selection Plus
+	
+pdf (62.4 KB)
+	Preuzmi
+Scala FL
+Scala FL
+	
+pdf (72.3 KB)
+	Preuzmi
+
+Scala FL Monte Carlo
+	
+pdf (71.9 KB)
+	Preuzmi
+Fabia
+Fabia
+	
+pdf (136.4 KB)
+	Preuzmi
+
+Fabia Essence Plus
+	
+pdf (75.7 KB)
+	Preuzmi
+
+Fabia Monte Carlo
+	
+pdf (73.7 KB)
+	Preuzmi
+
+Fabia Monte Carlo Plus
+	
+pdf (76.7 KB)
+	Preuzmi
+
+Fabia Selection Plus
+	
+pdf (138.8 KB)
+	Preuzmi
+Škoda Lifestyle proizvodi katalog
+
+Za sve informacije o cenama i načinu poručivanja možete se obratiti Vašem prodavcu.
+
+Škoda Lifestyle katalog
+	
+pdf (22 MB)
+	Preuzmi
+Škoda aluminijumske felne katalog
+Škoda aluminijumske felne katalog
+	
+pdf (10.7 MB)
+	Preuzmi
+Email
+podrska@autocacak.co.rs
+Kontakt formular
+Pogledajte i sledeće
+Škoda konfigurator
+Škoda partneri
+Škoda uputstva
+Zahtev za test vožnju
+Zahtev za ponudu
+Pogledajte sve automobile
+Epiq
+Peaq
+Elroq
+Enyaq
+Enyaq Coupé
+Kodiaq
+Superb
+Superb Combi
+Octavia
+Octavia Combi
+Kamiq
+Scala
+Fabia
+Karoq
+Ponude
+Zahtev za ponudu
+Ponuda za finansiranje
+Škoda vozači
+Škoda redovno održavanje
+Škoda ovlašćeni servisi
+Škoda dodatna oprema
+Zahtev za zakazivanje servisa
+Škoda Connect
+MyŠkoda aplikacija
+Škoda Lifestyle
+Škoda pozivne kampanje
+Zahtev za žalbe i sugestije
+eMobilnost
+Uvod u eMobilnost
+Baterija i bezbednost
+Saveti i trikovi
+Škoda svet
+Škoda brend
+Škoda modeli
+Škoda istorija
+Bezbednost
+Škoda Vision O
+Polovni automobili
+Polovni automobili ponuda
+Polovni automobili obećanja
+Kontakti
+O kompaniji
+Kontakti
+Prodajno-servisna mreža
+Cenovnici i katalozi
+Škoda muzej
+Škoda Magazin
+Izjava o odricanju od odgovornosti
+©2024 Škoda Autočačak
+Konfiguriši kolačiće
+Lični podaci
+Politika privatnosti
+Laura 3rd Party Licences
+Kolačić
+SR
+ME
+Cenimo vašu privatnost
+Kolačići se koriste za čuvanje vaših podešavanja i postavki, za analizu našeg saobraćaja, pružanje funkcija društvenih mreža i za personalizaciju sadržaja i oglasa. Takođe delimo informacije o korišćenju naše internet stranice sa našim partnerima koji se bave društvenim mrežama, oglašavanjem i analitikom. Dajete svoju saglasnost kompaniji Škoda Auto a.s., Auto Čačak d.o.o. i distributivnoj mreži Škoda. Pročitajte više u našim Pravilima o kolačićima.
+Odbaci sve
+Prihvatite sve
+Upravljajte kolačićima
+
+--- linkovi (href | tekst | naslov kartice) ---
+https://www.skoda-auto.rs/kontakti/cenovnik#main-content | Skip to main content | 
+https://www.skoda-auto.rs/kontakti/cenovnik# |  | 
+https://www.skoda-auto.rs/ |  | 
+https://www.skoda-auto.rs/kontakti/cenovnik# | Automobili Automobili | 
+https://www.skoda-auto.rs/kontakti/cenovnik# | Ponude Ponude | 
+https://www.skoda-auto.rs/kontakti/cenovnik# | Škoda vozači Škoda vozači | 
+https://www.skoda-auto.rs/kontakti/cenovnik# | eMobilnost eMobilnost | 
+https://www.skoda-auto.rs/kontakti/cenovnik# | Škoda svet Škoda svet | 
+https://www.skoda-auto.rs/kontakti/cenovnik# | Polovni automobili Polovni automobili | 
+https://www.skoda-auto.rs/kontakti/cenovnik# | Kontakti Kontakti | 
+https://www.skoda-auto.rs/promotions/promotion-detail/promo-octavia-30-god | Octavia 30 godina ponuda | 
+https://www.skoda-auto.rs/promotions/promotion-detail/zimski-set-ponuda | Više | Neodoljiva ponuda za zimske setove
+https://www.skoda-auto.rs/promotions/promotion-detail/kodiaq-ponuda | Više | Sada je pravi trenutak za Kodiaq. Izuzetna ponuda
+https://www.skoda-auto.rs/promotions/promotion-detail/octavia-lizing-ponuda | Više | Octavia neodoljiva lizing ponuda sa 0% kamate*
+https://www.skoda-auto.rs/promotions/promotion-detail/promo-octavia-30-god | Najnovije promocije | Najnovije promocije
+https://www.skoda-auto.rs/_doc/eb716bb7-e8a8-44c1-9ea2-eb57481b21d2 | Preuzmi | Lista modela novih putničkih vozila
+https://www.skoda-auto.rs/_doc/55ea5cb1-1d0b-47c2-8e85-991febc75f5a | Preuzmi | Vodič o ekonomičnosti potrošnje i emisije 2026
+https://www.skoda-auto.rs/_doc/c2e41919-ee40-4559-99a2-3b6f3dbd8e74 | Preuzmi | Škoda Peaq SportLine
+https://www.skoda-auto.rs/_doc/340c9c04-afc8-4d90-8de1-8c61aa842096 | Preuzmi | Novi Elroq
+https://www.skoda-auto.rs/_doc/3fc88335-66ee-437c-9e95-2c1af7c1d8d8 | Preuzmi | Novi Elroq Sportline
+https://www.skoda-auto.rs/_doc/aa87507e-30d7-450e-9e5e-8c0165145283 | Preuzmi | Novi Elroq RS
+https://www.skoda-auto.rs/_doc/0f16be25-6453-45c1-a215-08c2f09a07c5 | Preuzmi | Novi Enyaq
+https://www.skoda-auto.rs/_doc/40dd174b-7d7e-487f-ab8c-75596f75be46 | Preuzmi | Novi Enyaq Sportline
+https://www.skoda-auto.rs/_doc/fb4d3826-2e3a-44a6-b19f-24fc8e128487 | Preuzmi | Novi Enyaq RS
+https://www.skoda-auto.rs/_doc/3b82805a-776e-4f2e-a46f-6f363bf51cb6 | Preuzmi | Novi Enyaq Coupé
+https://www.skoda-auto.rs/_doc/dfbb134b-f0b1-4813-a031-372108e35f8e | Preuzmi | Novi Enyaq Coupé Sportline
+https://www.skoda-auto.rs/_doc/3e6414d9-d77b-483d-a5f2-ee0b3c94728e | Preuzmi | Novi Enyaq Coupé RS
+https://www.skoda-auto.rs/_doc/e06c7f51-8798-4334-9484-7f6b2c374460 | Preuzmi | Superb
+https://www.skoda-auto.rs/_doc/4e1c13a5-f173-4efd-895c-76bd19817ad9 | Preuzmi | Superb Sportline
+https://www.skoda-auto.rs/_doc/c478fd6a-c5ff-40c3-947d-2c17d34e640d | Preuzmi | Superb L&K
+https://www.skoda-auto.rs/_doc/22b17497-fc94-4d7e-ae5a-71fe5997fe86 | Preuzmi | Superb Combi
+https://www.skoda-auto.rs/_doc/0b735e6d-6578-4aa4-a4cd-9b54574601fe | Preuzmi | Superb Combi Sportline
+https://www.skoda-auto.rs/_doc/4bcc942a-37be-4da4-8bb0-eecad72272a8 | Preuzmi | Superb Combi L&K
+https://www.skoda-auto.rs/_doc/ab658e00-fbee-4807-9cf8-18464286b9e1 | Preuzmi | Specijalna ponuda - Superb Selection Plus
+https://www.skoda-auto.rs/_doc/97eafb93-f294-4558-bb87-f93d548f1152 | Preuzmi | Specijalna ponuda - Superb L&K Plus
+https://www.skoda-auto.rs/_doc/7f552652-9e02-4b33-a528-b41af6c393d7 | Preuzmi | Kodiaq
+https://www.skoda-auto.rs/_doc/f947dcf3-0446-4aa5-92be-0c2a98e549f0 | Preuzmi | Kodiaq Sportline
+https://www.skoda-auto.rs/_doc/20bbca9e-9987-48ee-83e1-7324d226e43a | Preuzmi | Kodiaq RS
+https://www.skoda-auto.rs/_doc/7b047935-b1e4-4bf2-9771-2a521de34864 | Preuzmi | Kodiaq L&K
+https://www.skoda-auto.rs/_doc/62ad2216-ee0d-44b5-8d81-6454ef31c128 | Preuzmi | Specijalna ponuda - Kodiaq RS
+https://www.skoda-auto.rs/_doc/5aea3f82-ba2a-48f3-b0b5-388041c02d72 | Preuzmi | Specijalna ponuda - Kodiaq Selection Plus
+https://www.skoda-auto.rs/_doc/35013ba1-177a-4618-a721-d7cc5e9b85a2 | Preuzmi | Specijalna ponuda - Kodiaq Sportline Plus
+https://www.skoda-auto.rs/_doc/97dcb8b9-a479-467e-80a3-1c37cdd1ff54 | Preuzmi | Octavia FL
+https://www.skoda-auto.rs/_doc/08fb0c2d-a3d9-4682-b360-526f82c183eb | Preuzmi | Octavia FL Sportline
+https://www.skoda-auto.rs/_doc/1c281145-ac7a-4c28-ad06-867a2fe36b4b | Preuzmi | Octavia Combi FL
+https://www.skoda-auto.rs/_doc/8a36540f-91a1-4b67-ae18-24bfbfa18dce | Preuzmi | Octavia Combi FL Sportline
+https://www.skoda-auto.rs/_doc/fcc61eb4-1915-4cb7-a0f6-897b4ee6e5a3 | Preuzmi | Octavia FL RS & Octavia Combi FL RS
+https://www.skoda-auto.rs/_doc/1e640df9-119b-48ca-97d6-fcd7ab077eb6 | Preuzmi | Specijalna ponuda - Octavia FL Selection Plus
+https://www.skoda-auto.rs/_doc/f34a66f9-eab6-4447-9f2f-cbc0a35acece | Preuzmi | Specijalna ponuda - Octavia Combi FL Selection Plus
+https://www.skoda-auto.rs/_doc/67239b69-49b2-46d6-a129-272a007f1149 | Preuzmi | Karoq FL
+https://www.skoda-auto.rs/_doc/3f907bf8-5e3a-4375-be81-0437a7fe8271 | Preuzmi | Karoq FL Selection Plus
+https://www.skoda-auto.rs/_doc/341dc1b1-b4ca-4cf2-a4ed-10d1f9d5c56e | Preuzmi | Karoq FL Sportline Plus
+https://www.skoda-auto.rs/_doc/46ef82c3-180b-4aed-a9b1-e967e2db016d | Preuzmi | Karoq FL Sportline
+https://www.skoda-auto.rs/_doc/a26d4547-4f73-4a76-81ff-7887174aa70d | Preuzmi | Kamiq FL
+https://www.skoda-auto.rs/_doc/6f06b76c-63ec-4643-af84-87a4fe8a6983 | Preuzmi | Kamiq FL Essence Plus
+https://www.skoda-auto.rs/_doc/f98201b4-d94c-4719-8e23-6da70b3f08b8 | Preuzmi | Kamiq FL Monte Carlo
+https://www.skoda-auto.rs/_doc/2f875a44-c4b7-4a71-83a3-73cb13bddc6b | Preuzmi | Kamiq FL Monte Carlo Plus
+https://www.skoda-auto.rs/_doc/660ffba3-b18c-43ec-acf8-2e986df3f34f | Preuzmi | Kamiq FL Selection Plus
+https://www.skoda-auto.rs/_doc/5e11b18a-7e54-4476-98d4-7bc32aabac9b | Preuzmi | Scala FL
+https://www.skoda-auto.rs/_doc/5520aae5-b6a8-409f-a0a6-1aba14fb897f | Preuzmi | Scala FL Monte Carlo
+https://www.skoda-auto.rs/_doc/f53b9885-2509-4aa9-bba4-f9a54181b14f | Preuzmi | Fabia
+https://www.skoda-auto.rs/_doc/c01924fc-e7e9-4531-8248-0a7010c87a96 | Preuzmi | Fabia Essence Plus
+https://www.skoda-auto.rs/_doc/a69885aa-3b66-435f-bf54-fdc0ca8ac99f | Preuzmi | Fabia Monte Carlo
+https://www.skoda-auto.rs/_doc/a6c342c0-f946-4308-bd78-86b037f1311c | Preuzmi | Fabia Monte Carlo Plus
+https://www.skoda-auto.rs/_doc/a72f5157-68dd-45ca-bec0-2d83581286f2 | Preuzmi | Fabia Selection Plus
+https://www.skoda-auto.rs/_doc/f4e245f5-b4c6-4f98-9b1f-ccc59dd98f9a | Preuzmi | Škoda Lifestyle katalog
+https://www.skoda-auto.rs/_doc/eff4f773-8c3e-4439-82d7-b0be4c671a08 | Preuzmi | Škoda aluminijumske felne katalog
+mailto:podrska@autocacak.co.rs | podrska@autocacak.co.rs | Email
+mailto:podrska@autocacak.co.rs | podrska@autocacak.co.rs | Email
+https://www.skoda-auto.rs/owners/kontakt-forma | Kontakt formular | Email
+https://www.skoda-auto.rs/owners/kontakt-forma | Kontakt formular | Email
+https://www.facebook.com/skoda.serbia | Facebook | Email
+https://www.instagram.com/skoda.srbija/ | Instagram | Email
+https://www.youtube.com/channel/UCqpCUk4d2UpIu3QUxZBXPGQ | Youtube | Email
+https://clg.skoda-auto.com/api/link?bid=457&culture=sr-Latn-CS&instanceName=SRB&pageGroup=Website&salesProgram=SRB&tool= | Škoda konfigurator | Škoda konfigurator
+https://clg.skoda-auto.com/api/link?bid=457&culture=sr-latn-CS&instanceName=SRB&pageGroup=Website&salesProgram=SRB&tool= | Škoda partneri | Škoda konfigurator
+https://clg.skoda-auto.com/api/link?bid=457&culture=sr-Latn-CS&instanceName=SRB&pageGroup=Website&salesProgram=SRB&tool= | Škoda uputstva | Škoda konfigurator
+https://clg.skoda-auto.com/api/link?bid=457&culture=sr-Latn-CS&instanceName=SRB&pageGroup=Website&salesProgram=SRB&tool= | Zahtev za test vožnju | Škoda konfigurator
+https://clg.skoda-auto.com/api/link?bid=457&culture=sr-Latn-CS&instanceName=SRB&pageGroup=Website&salesProgram=SRB&tool= | Zahtev za ponudu | Škoda konfigurator
+https://apps.apple.com/gb/app/skoda-connect/id1161648654 | AppleStore | Pogledajte i sledeće
+https://play.google.com/store/apps/details?id=cz.skodaauto.connect&hl=en | GoogleStore | Pogledajte i sledeće
+https://www.skoda-auto.rs/models/range | Pogledajte sve automobile | 
+https://www.skoda-auto.rs/models/teaser/epiq-covered-drive | Epiq | 
+https://www.skoda-auto.rs/models/teaser/peaq-covered-drive | Peaq | 
+https://www.skoda-auto.rs/models/elroq/elroq | Elroq | 
+https://www.skoda-auto.rs/models/enyaq/enyaq-new | Enyaq | 
+https://www.skoda-auto.rs/models/enyaq/enyaq-coupe-new | Enyaq Coupé | 
+https://www.skoda-auto.rs/models/novi-kodiaq/novi-kodiaq | Kodiaq | 
+https://www.skoda-auto.rs/models/novi-superb/novi-superb | Superb | 
+https://www.skoda-auto.rs/models/novi-superb/novi-superb-combi | Superb Combi | 
+https://www.skoda-auto.rs/models/new-octavia/new-octavia | Octavia | 
+https://www.skoda-auto.rs/models/new-octavia/new-octavia-combi | Octavia Combi | 
+https://www.skoda-auto.rs/models/kamiq-fl/kamiq-fl | Kamiq | 
+https://www.skoda-auto.rs/models/scala-fl/scala-fl | Scala | 
+https://www.skoda-auto.rs/models/new-fabia/new-fabia | Fabia | 
+https://www.skoda-auto.rs/models/new-karoq/new-karoq | Karoq | 
+https://www.skoda-auto.rs/ponude/zahtev-za-ponudu | Zahtev za ponudu | 
+https://www.skoda-auto.rs/ponude/finance | Ponuda za finansiranje | 
+https://www.skoda-auto.rs/owners/regular-maintenance | Škoda redovno održavanje | 
+https://www.skoda-auto.rs/owners/authorised-service | Škoda ovlašćeni servisi | 
+https://www.skoda-auto.rs/owners/accessories | Škoda dodatna oprema | 
+https://www.skoda-auto.rs/owners/book-a-service | Zahtev za zakazivanje servisa | 
+https://www.skoda-auto.rs/owners/connect | Škoda Connect | 
+https://www.skoda-auto.rs/owners/myskoda-app | MyŠkoda aplikacija | 
+https://www.skoda-auto.rs/owners/lifestyle | Škoda Lifestyle | 
+https://www.skoda-auto.rs/owners/recall-campaigns | Škoda pozivne kampanje | 
+https://www.skoda-auto.rs/owners/kontakt-forma | Zahtev za žalbe i sugestije | 
+https://www.skoda-auto.rs/emobilnost/emobility-new | Uvod u eMobilnost | 
+https://www.skoda-auto.rs/emobilnost/battery-safety | Baterija i bezbednost | 
+https://www.skoda-auto.rs/emobilnost/tips-tricks | Saveti i trikovi | 
+https://www.skoda-auto.rs/company/skoda-brand | Škoda brend | 
+https://www.skoda-auto.rs/company/range | Škoda modeli | 
+https://www.skoda-auto.rs/company/history | Škoda istorija | 
+https://www.skoda-auto.rs/company/safety-new | Bezbednost | 
+https://www.skoda-auto.rs/company/vision-o-new | Škoda Vision O | 
+https://www.skoda-auto.rs/used-cars/offer | Polovni automobili ponuda | 
+https://www.skoda-auto.rs/used-cars/used-cars-promises | Polovni automobili obećanja | 
+https://www.skoda-auto.rs/kontakti/autocacak | O kompaniji | 
+https://www.skoda-auto.rs/kontakti/kontakti | Kontakti | 
+https://www.skoda-auto.rs/kontakti/prodajnoservisnamreza | Prodajno-servisna mreža | 
+https://www.skoda-auto.rs/kontakti/cenovnik | Cenovnici i katalozi | 
+https://www.skoda-auto.rs/kontakti/muzej | Škoda muzej | 
+https://www.skoda-auto.rs/kontakti/newslettermagazin | Škoda Magazin | 
+https://www.skoda-auto.rs/other1/personal-data | Lični podaci | 
+https://www.skoda-auto.rs/other1/privacy-policy | Politika privatnosti | 
+https://compositorblue.cpv3prodwek8s.skoda-auto.com/_doc/16f1d3bf-77cb-4ae9-aea2-4bd47c9ec1f6?_host=www.skoda-auto.rs | Laura 3rd Party Licences | 
+https://www.skoda-auto.rs/system/cookie-settings | Kolačić | 
+https://www.skoda-auto.me/kontakti/cenovnik | ME | 
+https://www.skoda-auto.rs/system/cookie-settings | Pravilima o kolačićima. | Cenimo vašu privatnost
+https://www.skoda-auto.rs/system/cookie-settings | Više informacija | Centar za podešavanje privatnosti
+https://www.onetrust.com/solutions/consent-and-preferences/ |  | Centar za podešavanje privatnosti
+
+====================================================================================================
+https://www.skoda-auto.rs/_doc/340c9c04-afc8-4d90-8de1-8c61aa842096
+(nije učitano: greška (Error: Page.goto: net::ERR_ABORTED at https://www.skoda-auto.rs/_doc/340c9c04-afc8-4d90))
+
+====================================================================================================
+https://www.autocacak-promet.rs/models/elroq/elroq.php
+[html, 10580 znakova]
+Skip to main content
+Automobili
+Automobili
+AUTOČAČAK PROMET
+AUTOČAČAK PROMET
+Elroq
+Energičan električni automobil
+Konfigurator
+Zahtev za ponudu
+Uporedi automobile
+Od
+1
+41 900,00EUR
+Električni
+Elektro kombinovana potrošnja
+15
+-
+18
+kWh/100km
+Elektro CO₂ emisija
+0.00
+g/km
+Domet
+408.00
+-
+575.00
+km
+1
+
+Cena od na početnom baneru model stranice označava trenutnu početnu punu cenu za najniži paket opreme konkretnog Škoda modela i prikazana je u EUR. U segmentu izbor opreme cena od označava trenutnu početnu punu cenu za dostupne pakete opreme za konkretan Škoda model i prikazane su u EUR. Već od cena na promo banerima na naslovnoj strani označava trenutnu promo cenu za određenu verziju Škoda modela i prikazana je u EUR. Zadržavamo pravo izmene cena i specifikacija opreme bez prethodne najave. Za konačnu cenu vozila kontaktirajte ovlašćenog Škoda partnera. Plaćanje je u dinarskoj protivvrednosti po srednjem kursu Narodne Banke Srbije za devize na dan plaćanja. U cenu vozila je uračunata carina, carinske dažbine, svi zavisni troškovi i PDV, do skladišta prodavca. U cenu nije uračunata dodatna oprema.
+
+Radoznali kao električni Elroq
+Energičan kao veverica
+
+Smestite sve sa lakoćom. Poput veverice koje vešto čuvaju svoja blaga, Elroq nudi izuzetan kapacitet za skladištenje. Sa prtljažnikom od 470 litara koji se može proširiti na impresivnih 1.580 litara sa sklopljenim zadnjim sedištima, ima mesta za sve što vam je potrebno, Unutra, pametna rešenja za skladištenje drže neophodne stvari na dohvat ruke, osiguravajući da automobil ima dovoljno prostora.
+
+Energičan kao flamingo
+
+Stoji visoko sa povišenim razmakom od tla. Sednite u Elroq i, slično veličanstvenom flamingu, uživajte u uzvišenom pogledu na svet oko vas. Zahvaljujući višoj poziciji sedenja, ulazak i izlazak iz automobila nikada nije bio lakši. Sa povećanim klirensom od tla i opcionim pogonom 4x4, Elroq je spreman da vas odvede na nova i uzbudljiva mesta udobno i bezbedno.
+
+Eneričan kao Mesec
+
+Osvetlite put sa LED Matrix prednjim svetlima. Moderni farovi značajno poboljšavaju vidljivost kako noću, tako i tokom dana, obezbeđujući bezbedno putovanje gde god da krenete. Prilagodljivi LED Matrix farovi pružaju maksimalnu udobnost na putovanjima, a sa funkcijom All-weather Light, možete bez obzira na vremenske prilike lako da savladate bilo koju prepreku.
+
+Energičan kao oblak
+
+Neometano putovanje za dometom preko 560 km. Kako bi osigurao da nijedna destinacija nije van domašaja, Elroq se može pohvaliti najsavremenijim tehnologijama, baterijom kapaciteta do 82 kWh i nizom aerodinamičkih karakteristika za maksimalan domet. Možete udobno putovati tokom svih godišnjih doba gde god vas putanja odvede.
+
+Neodoljiv Modern Solid dizajn
+Elroq će vas očarati. Ovo je prvi Škoda model koji odražava potpuno novi Modern Solid dizajn stil.
+Prednji deo Tech-Deck Face, LED Matrix farovi i novi natpis na haubi će vas očarati na prvi pogled.
+Sa blago nagnutom linijom krova i aerodinamičnim točkovima, Elroq pruža koeficijent otpora od samo 0,26.
+Svakodnevni istraživači mogu da se raduju prtljažniku kapaciteta od 470 litara, koji može da se proširi do 1.580 litara.
+Svetla u obliku slova C sa dinamičkim indikatorima, poznata karakteristika Škoda automobila, ističu jedinstveni izgled.
+Enterijer koji podstiče avanturistički duh
+Otkrijte strast za istraživanjem u prostranoj kabini opremljenoj ekolopškim materijalima i najnovijom tehnologijom.
+Head-up displej sa AI funkcijom, digitalni kokpit i veliki centralni ekran unaprediće iskustvo u vožnji.
+Putovanje će biti užitak i za putnike pozadi, zahvaljujući velikom prostoru i grejanim sedištima.
+Veliki prtljažni prostor i Simply Clever funkcije su tu da olakšaju svakodnevnicu.
+Izaberite dizajn enterijera
+Suite
+Loft
+Lodge
+Studio
+Stilizovane sportske verzije
+Elroq First Edition
+Ekskluzivna verzija modela Elroq First Edition sa dodacima u crnoj boji.
+Elroq Sportline
+Detalji kod verzije Elroq Sportline modela ističu sportski performanse.
+Bezbroj razloga da zavolite Elroq
+Za Škoda dizajn počinje nova era
+
+Elroq dolazi sa novim Modern Solid dizajn stilom. Funkcionalan model sa minimalistički jednostavnim dizajnom, zadržava prepoznatljive Škoda dizajn karakteristike. Kao rezultat toga, Elroq odiše autentičnošću i robusnošću.
+
+Više
+Nije samo pogon ekološki prihvatljiv
+
+Prostrana kabina puna najnovijih funkcija osvojiće vas tokom prve vožnje. Pored modernih tehnologija, sigurno ćete biti oduševljeni enterijer dizajn opcijama koje uključuju veliki broj detalja izrađenih od održivih materijala.
+
+Više
+Potpuno nova dimenzija udobnosti putovanja
+
+Drago nam je što ste zainteresovani za otkrivanje novih destinacija. Elroq će biti sa vama na svakom koraku, pružajući maksimalnu udobnost. Uživajte u udobnim sedištima sa funkcijom za masažu, 3-zonskoj klimatizaciji i drugim funkcijama dizajniranim za vašu udobnost.
+
+Više
+Sigurnost na koju možete da računate
+
+Kada je u pitanju bezbednost naših vozila, ništa ne prepuštamo slučaju. Brojni sistemi i asistencije čuvaju vašu bezbednost na svim putovanjima. Budite mirni znajući da vas u slučaju saobraćajne nezgode štite do devet vazdušnih jastuka i drugih bezbednosnih funkcija.
+
+Više
+Tehnologija koja olakšava svakodnevnicu
+
+Bez obzira da li se vozite urbanim mestima ili istražujete seoske puteve, Elroq najsavremenija tehnologija čini svakodnevnicu boljom, jednostavnijom, održivijom – jednostavno rečeno pametnijom.
+
+Više
+Vaš novi Škoda automobil
+Konfigurator automobila
+Kliknite i konfigurišite Elroq u skladu sa vašim željama.
+Više
+Zakažite test vožnju
+Otkrijte sve prednosti modela Elroq tokom test vožnje.
+Više
+Pronađite prodavca
+Obratite se najbližem prodavcu za detaljne informacije.
+Više
+Kreirajte Elroq 3D model verziju
+Nikad nije bilo lakše
+Odštampajte 3D model Elroq i oduševićete se njegovim elegantnim linijama.
+Preuzmi svoj Elroq
+Atmosfera sa svetske premijere
+Elroq asistencije za podršku u vožnji
+Asistent za putovanje
+Lako parkiranje
+Lako parkiranje
+Asistent za bezbednost
+Asistent za bezbednost
+LED farovi
+LED farovi
+Travel Assist preuzima delimičnu kontrolu nad automobilom kako bi olakšao vožnju.
+Više
+Povezani i tokom vožnje
+
+U današnjem digitalnom svetu normalno je uvek biti onlajn, pa zašto ne bi bio i vaš automobil. Uparite mobilni uređaj sa modelom Elroq, istražite mogućnosti za povezvanje i otključajte potpuno novi svet mogućnosti.
+
+Više
+Paketi prilagođeni vašim potrebama
+Smart
+
+Osnovni paket sa praktičnim funkcija koje će vam pomoći da svakodnevno istražujete nove horizonte.
+
+Više
+Clever
+
+Odlučite se za Clever paket da olakšate putovanje sa KESSY Advanced, Travel Assist 2.6 i drugim funkcijama koje će vam pružiti podršku gde god da krenete.
+
+Više
+Plus
+
+LED Matrix farovi i LED zadnja svetla sa dinamičkim indikatorima nisu jedini razlozi zbog kojih će vam se svideti ovaj paket.
+
+Više
+Advanced
+
+Paket uključuje head-up displej sa proširenom realnošću, Area View pregled okruženja, CANTON Sound Sistem i mnoge druge napredne funkcije.
+
+Više
+Maxx
+
+Ako tražite vrhunsku udobnost na putovanju Maxx paket je odličan izbor, jer sadrži električno podesiva prednja memorijska sedišta sa funkcijom za masažu.
+
+Više
+Transport
+
+Kreirali smo Transpor paket tako da možete radoznalo da krenete u istraživanje i bez napora prevezete sve što vam je potrebno u realizaciji porodičnih avantura.
+
+Više
+Driver
+
+Prilagodljiva šasija, izbor režima vožnje i druge funkcije su dizajnirane da osiguraju da uživate u svakoj vožnji.
+
+Više
+Winter
+
+Zaboravite na struganje leda sa vetrobranskog stakla! Ugrejte sebe i sve svoje putnike na hladnim zimskim putovanjima.
+
+Više
+Posebne opcije
+
+Pored navedenih paketa možete da birate između niza samostalnih funkcija kako biste putovanje u Elroq automobilu učinili još boljim iskustvom.
+
+Više
+Pametna podrška u vožnji
+Pametni detalji
+Pametna tehnologija
+Pametna tehnologija
+Funkcije komfora
+Funkcije komfora
+Praktični prtljažnik
+Praktični prtljažnik
+Ekološki strugač za led
+Više
+Mesto za odlaganje za putnike pozadi
+Više
+Džepovi za mobilni telefon
+Više
+Ambijentalno osvetljenje
+Više
+Više prostora za prtljag
+Kada su nasloni zadnjih sedišta uspravni automobil ima 470 litara prtljažnog prostora za do pet putnika.
+Ako treba da prevezete veće predmete, jednostavno preklopite naslone u odnosu 60:40.
+Preklapanjem naslona zadnjih sedišta ukupni prtljažni prostor se povećava na 1.580 litara.
+Veliki prtljažnik može lako da primi sve što želite da ponesete na svoja putovanja.
+Tehničke specifikacije
+Koje su Elroq performanse? Upoznajte se sa detaljnim tehničkim specifikacijama ovog modela.
+Pogledajte tehničke detalje
+Elroq
+Cena od 41.900 EUR
+Zahtev za ponudu
+Zakažite test vožnju
+Novi Elroq cenovnik
+	
+pdf (71.5 KB)
+	Preuzmi
+
+Novi Elroq Sportline cenovnik
+	
+pdf (72 KB)
+	Preuzmi
+
+Novi Elroq RS cenovnik
+	
+pdf (71.9 KB)
+	Preuzmi
+Vaš novi Škoda automobil
+Škoda konfigurator automobila
+Zakažite test vožnju
+Pošaljite zahtev za ponudu
+Pronađite prodavca
+Kontakt za pomoć
++381 32 303 577
+Email
+office@autocacak-promet.rs
+Pogledajte i sledeće
+ŠKODA Konfigurator
+ŠKODA Partneri
+ŠKODA Uputstva
+Test vožnja
+POGLEDAJTE SVE AUTOMOBILE
+Fabia
+Scala
+Kamiq
+Superb
+Superb COMBI
+Octavia
+Octavia COMBI
+Enyaq Coupe
+KONFIGURATOR AUTOMOBILA
+TEST VOŽNJA
+Kodiaq
+Karoq
+Enyaq
+Enyaq Coupe
+Elroq
+KONTAKTI
+ŠKODA PARTNERI
+PONUDE
+KONFIGURATOR AUTOMOBILA
+TEST VOŽNJA
+ŠKODA PARTNERI
+KONTAKTI
+KONTAKTI
+ŠKODA PARTNERI
+POLOVNA VOZILA
+Auto Čačak Promet
+Kontakt
+Cenovnici i katalozi
+Izjava o odricanju od odgovornosti
+©2026 Autočačak Promet
+Konfiguriši kolačiće
+Kolačić
+SR
+Cenimo vašu privatnost
+
+Kolačići se koriste za čuvanje vaših podešavanja, analizu našeg saobraćaja i prikazivanje relevantnih oglasa. Neophodni kolačići su uvek uključeni. Analitičke i marketinške kolačiće koristimo samo uz vašu saglasnost, koju možete promeniti u svakom trenutku. Pročitajte više u našoj Politici kolačića.
+
+Odbaci sve
+Prihvatite sve
+Upravljajte kolačićima
+Elroq
+Enyaq
+Enyaq Coupé
+Kodiaq
+Superb
+Superb Combi
+Octavia
+Octavia Combi
+Kamiq
+Scala
+Fabia
+Karoq
+Izaberi drugi automobil
+Dodaj automobil
+Izaberi drugi automobil
+Dodaj automobil
+Uporedi
+Cenimo vašu privatnost
+Kolačići se koriste za čuvanje vaših podešavanja i postavki, za analizu našeg saobraćaja, pružanje funkcija društvenih mreža i za personalizaciju sadržaja i oglasa. Takođe delimo informacije o korišćenju naše internet stranice sa našim partnerima koji se bave društvenim mrežama, oglašavanjem i analitikom. Dajete svoju saglasnost kompaniji Škoda Auto a.s., Auto Čačak d.o.o. i distributivnoj mreži Škoda. Pročitajte više u našim Pravilima o kolačićima.
+Odbaci sve
+Prihvatite sve
+Upravljajte kolačićima
+
+--- linkovi (href | tekst | naslov kartice) ---
+https://www.autocacak-promet.rs/models/elroq/elroq.php#main-content | Skip to main content | 
+https://www.autocacak-promet.rs/models/elroq/elroq.php# |  | 
+https://www.autocacak-promet.rs/ |  | 
+https://www.autocacak-promet.rs/models/elroq/elroq.php# | Automobili Automobili | 
+https://www.autocacak-promet.rs/models/elroq/elroq.php# | AUTOČAČAK PROMET AUTOČAČAK PROMET | 
+https://clg.skoda-auto.com/api/link?bid=457&bodyCode=62004&carLine=62004&culture=sr-Latn-CS&instanceName=SRB&mbv=PYL&mod | Konfigurator | Elroq
+https://clg.skoda-auto.com/api/link?bid=457&bodyCode=62004&carLine=62004&culture=sr-Latn-CS&instanceName=SRB&mbv=PYL&mod | Zahtev za ponudu | Elroq
+https://www.autocacak-promet.rs/models/elroq/elroq/skoda-elroq-design | Više | Za Škoda dizajn počinje nova era
+https://www.autocacak-promet.rs/models/elroq/elroq/skoda-elroq-interior | Više | Nije samo pogon ekološki prihvatljiv
+https://www.autocacak-promet.rs/models/elroq/elroq/skoda-elroq-comfort | Više | Potpuno nova dimenzija udobnosti putovanja
+https://www.autocacak-promet.rs/models/elroq/elroq/skoda-elroq-safety | Više | Sigurnost na koju možete da računate
+https://www.autocacak-promet.rs/models/elroq/elroq/skoda-elroq-technology | Više | Tehnologija koja olakšava svakodnevnicu
+https://clg.skoda-auto.com/api/link?bid=457&bodyCode=62004&carLine=62004&culture=sr-Latn-CS&instanceName=SRB&mbv=PYL&mod | Više | Konfigurator automobila
+https://clg.skoda-auto.com/api/link?bid=457&bodyCode=62004&carLine=62004&culture=sr-Latn-CS&instanceName=SRB&mbv=PYL&mod | Više | Zakažite test vožnju
+https://clg.skoda-auto.com/api/link?bid=457&bodyCode=62004&carLine=62004&culture=sr-Latn-CS&instanceName=SRB&mbv=PYL&mod | Više | Pronađite prodavca
+https://www.printables.com/en/@skoda | Preuzmi svoj Elroq | Nikad nije bilo lakše
+https://www.printables.com/en/@skoda | Preuzmi svoj Elroq | Nikad nije bilo lakše
+https://www.autocacak-promet.rs/models/elroq/elroq/skoda-elroq-travel-assist | Više | 
+https://www.autocacak-promet.rs/models/elroq/elroq/skoda-elroq-easy-parking | Više | 
+https://www.autocacak-promet.rs/models/elroq/elroq/skoda-elroq-safety-assists | Više | 
+https://www.autocacak-promet.rs/models/elroq/elroq/skoda-elroq-led-lights | Više | 
+https://www.autocacak-promet.rs/models/elroq/elroq/skoda-elroq-connectivity | Više | Povezani i tokom vožnje
+https://www.autocacak-promet.rs/models/elroq/elroq/skoda-elorq-smart | Više | Smart
+https://www.autocacak-promet.rs/models/elroq/elroq/skoda-elroq-clever | Više | Clever
+https://www.autocacak-promet.rs/models/elroq/elroq/skoda-elroq-plus | Više | Plus
+https://www.autocacak-promet.rs/models/elroq/elroq/skoda-elroq-advanced | Više | Advanced
+https://www.autocacak-promet.rs/models/elroq/elroq/skoda-elroq-maxx | Više | Maxx
+https://www.autocacak-promet.rs/models/elroq/elroq/skoda-elroq-transport | Više | Transport
+https://www.autocacak-promet.rs/models/elroq/elroq/skoda-elroq-driver | Više | Driver
+https://www.autocacak-promet.rs/models/elroq/elroq/skoda-elroq-winter | Više | Winter
+https://www.autocacak-promet.rs/models/elroq/elroq/skoda-elroq-standalone | Više | Posebne opcije
+https://www.autocacak-promet.rs/models/elroq/elroq/skoda-elroq-clever-details | Više | Ekološki strugač za led
+https://www.autocacak-promet.rs/models/elroq/elroq/skoda-elroq-clever-details | Više | Mesto za odlaganje za putnike pozadi
+https://www.autocacak-promet.rs/models/elroq/elroq/skoda-elroq-clever-details | Više | Džepovi za mobilni telefon
+https://www.autocacak-promet.rs/models/elroq/elroq/skoda-elroq-clever-details | Više | Ambijentalno osvetljenje
+https://www.autocacak-promet.rs/models/elroq/elroq/skoda-elroq-smart-technology | Više | Digitalni kokpit
+https://www.autocacak-promet.rs/models/elroq/elroq/skoda-elroq-smart-technology | Više | Vrata prtljažnika sa virtuelnom pedalom
+https://www.autocacak-promet.rs/models/elroq/elroq/skoda-elroq-smart-technology | Više | KESSY Advanced
+https://www.autocacak-promet.rs/models/elroq/elroq/skoda-elroq-smart-technology | Više | Elektro-sklopiva kuka za vuču
+https://www.autocacak-promet.rs/models/elroq/elroq/skoda-elroq-comfort-features | Više | Grejanje volana
+https://www.autocacak-promet.rs/models/elroq/elroq/skoda-elroq-comfort-features | Više | Naslon za ruke sa dva držača za čaše
+https://www.autocacak-promet.rs/models/elroq/elroq/skoda-elroq-comfort-features | Više | Dva zadnja USB-C porta
+https://www.autocacak-promet.rs/models/elroq/elroq/skoda-elroq-comfort-features | Više | Ekološki kišobran u vozačevim vratima
+https://www.autocacak-promet.rs/models/elroq/elroq/skoda-elroq-flexible-boot | Više | Kabl za punjenje uredno na svom mestu
+https://www.autocacak-promet.rs/models/elroq/elroq/skoda-elroq-flexible-boot | Više | Elementi za fiksiranje stvari
+https://www.autocacak-promet.rs/models/elroq/elroq/skoda-elroq-flexible-boot | Više | Srednji položaj police
+https://www.autocacak-promet.rs/models/elroq/elroq/skoda-elroq-flexible-boot | Više | Mesta za odlaganje
+https://www.autocacak-promet.rs/models/elroq/elroq/skoda-elroq-dimensions | Pogledajte tehničke detalje | Tehničke specifikacije
+https://clg.skoda-auto.com/api/link?bid=457&bodyCode=62004&carLine=62004&culture=sr-Latn-CS&instanceName=SRB&mbv=PYL&mod | Zahtev za ponudu | Cena od 41.900 EUR
+https://clg.skoda-auto.com/api/link?bid=457&bodyCode=62004&carLine=62004&culture=sr-Latn-CS&instanceName=SRB&mbv=PYL&mod | Zakažite test vožnju | Cena od 41.900 EUR
+https://www.autocacak-promet.rs/_doc/Cenovnici/Elroq.pdf?v=20261115 | Preuzmi | Novi Elroq cenovnik
+https://www.autocacak-promet.rs/_doc/Cenovnici/Elroq%20Sportline.pdf?v=20261115 | Preuzmi | Novi Elroq Sportline cenovnik
+https://www.autocacak-promet.rs/_doc/Cenovnici/Elroq%20RS.pdf?v=20261115 | Preuzmi | Novi Elroq RS cenovnik
+https://clg.skoda-auto.com/api/link?bid=457&bodyCode=62004&carLine=62004&culture=sr-Latn-CS&instanceName=SRB&mbv=PYL&mod | Škoda konfigurator automobila | 
+https://clg.skoda-auto.com/api/link?bid=457&bodyCode=62004&carLine=62004&culture=sr-Latn-CS&instanceName=SRB&mbv=PYL&mod | Zakažite test vožnju | 
+https://clg.skoda-auto.com/api/link?bid=457&bodyCode=62004&carLine=62004&culture=sr-Latn-CS&instanceName=SRB&mbv=PYL&mod | Pošaljite zahtev za ponudu | 
+https://clg.skoda-auto.com/api/link?bid=457&bodyCode=62004&carLine=62004&culture=sr-Latn-CS&instanceName=SRB&mbv=PYL&mod | Pronađite prodavca | 
+tel: +381 32 303 577 | +381 32 303 577 | Kontakt za pomoć
+tel: +381 32 303 577 | +381 32 303 577 | Kontakt za pomoć
+mailto:office@autocacak-promet.rs | office@autocacak-promet.rs | Email
+mailto:office@autocacak-promet.rs | office@autocacak-promet.rs | Email
+https://www.facebook.com/people/Auto%C4%8Ca%C4%8Dak-Promet/100064404025322/ | Facebook | Kontakt za pomoć
+https://www.instagram.com/autocacak.promet | Instagram | Kontakt za pomoć
+https://www.youtube.com/channel/UCKjfLqe4iWw7BpdWn5uG7xQ | Youtube | Kontakt za pomoć
+https://clg.skoda-auto.com/api/link?bid=457&culture=sr-latn-CS&instancename=SRB&pageGroup=Website&salesprogram=SRB&tool= | ŠKODA Konfigurator | ŠKODA Konfigurator
+https://clg.skoda-auto.com/api/link?bid=457&culture=sr-latn-CS&instancename=SRB&pageGroup=Website&salesprogram=SRB&tool= | ŠKODA Partneri | ŠKODA Konfigurator
+https://clg.skoda-auto.com/api/link?bid=457&culture=sr-latn-CS&instancename=SRB&pageGroup=Website&salesprogram=SRB&tool= | ŠKODA Uputstva | ŠKODA Konfigurator
+https://clg.skoda-auto.com/api/link?bid=457&culture=sr-latn-CS&instancename=SRB&pageGroup=Website&salesprogram=SRB&tool= | Test vožnja | ŠKODA Konfigurator
+https://apps.apple.com/gb/app/skoda-connect/id1161648654 | AppleStore | Pogledajte i sledeće
+https://play.google.com/store/apps/details?id=cz.skodaauto.connect&hl=en | GoogleStore | Pogledajte i sledeće
+https://www.autocacak-promet.rs/models/range.php | POGLEDAJTE SVE AUTOMOBILE | 
+https://www.autocacak-promet.rs/models/new-fabia/new-fabia.php | Fabia | 
+https://www.autocacak-promet.rs/models/scala-fl/scala-fl.php | Scala | 
+https://www.autocacak-promet.rs/models/kamiq-fl/kamiq-fl.php | Kamiq | 
+https://www.autocacak-promet.rs/models/novi-superb/novi-superb.php | Superb | 
+https://www.autocacak-promet.rs/models/novi-superb/novi-superb-combi.php | Superb COMBI | 
+https://www.autocacak-promet.rs/models/new-octavia/new-octavia.php | Octavia | 
+https://www.autocacak-promet.rs/models/new-octavia/new-octavia-combi.php | Octavia COMBI | 
+https://www.autocacak-promet.rs/models/enyaq/enyaq-coupe-new | Enyaq Coupe | 
+https://clg.skoda-auto.com/api/link?bid=457&culture=sr-latn-CS&instancename=SRB&pageGroup=Website&salesprogram=SRB&tool= | KONFIGURATOR AUTOMOBILA | 
+https://clg.skoda-auto.com/api/link?bid=457&culture=sr-latn-CS&instancename=SRB&pageGroup=Website&salesprogram=SRB&tool= | TEST VOŽNJA | 
+https://www.autocacak-promet.rs/models/novi-kodiaq/novi-kodiaq.php | Kodiaq | 
+https://www.autocacak-promet.rs/models/new-karoq/new-karoq.php | Karoq | 
+https://www.autocacak-promet.rs/models/enyaq/enyaq-new | Enyaq | 
+https://www.autocacak-promet.rs/models/enyaq/enyaq-coupe-new | Enyaq Coupe | 
+https://www.autocacak-promet.rs/models/elroq/elroq.php | Elroq | 
+https://www.autocacak-promet.rs/kontakti/kontakti.php | KONTAKTI | 
+https://clg.skoda-auto.com/api/link?bid=457&culture=sr-latn-CS&instancename=SRB&pageGroup=Website&salesprogram=SRB&tool= | ŠKODA PARTNERI | 
+https://clg.skoda-auto.com/api/link?bid=457&culture=sr-latn-CS&instancename=SRB&pageGroup=Website&salesprogram=SRB&tool= | KONFIGURATOR AUTOMOBILA | 
+https://clg.skoda-auto.com/api/link?bid=457&culture=sr-latn-CS&instancename=SRB&pageGroup=Website&salesprogram=SRB&tool= | TEST VOŽNJA | 
+https://clg.skoda-auto.com/api/link?bid=457&culture=sr-latn-CS&instancename=SRB&pageGroup=Website&salesprogram=SRB&tool= | ŠKODA PARTNERI | 
+https://www.autocacak-promet.rs/kontakti/kontakti.php | KONTAKTI | 
+https://clg.skoda-auto.com/api/link?bid=457&culture=sr-latn-CS&instancename=SRB&pageGroup=Website&salesprogram=SRB&tool= | ŠKODA PARTNERI | 
+http://www.autocacak-polovnavozila.co.rs/ | POLOVNA VOZILA | 
+https://www.autocacak-promet.rs/models/elroq/elroq.php# | Auto Čačak Promet | 
+https://www.autocacak-promet.rs/kontakti/kontakti.php | Kontakt | 
+https://www.autocacak-promet.rs/kontakti/cenovnik.php | Cenovnici i katalozi | 
+https://www.autocacak-promet.rs/system/cookie-settings | Kolačić | 
+https://www.autocacak-promet.rs/system/cookie-settings | Politici kolačića | Cenimo vašu privatnost
+https://www.autocacak-promet.rs/models/elroq/&mbv1=&carline1=&mbv2=&carline2= | Uporedi | Izaberi drugi automobil Dodaj automobil
+https://www.skoda-auto.rs/system/cookie-settings | Pravilima o kolačićima. | Cenimo vašu privatnost
+https://www.skoda-auto.rs/system/cookie-settings | Više informacija | Centar za podešavanje privatnosti
+https://www.onetrust.com/solutions/consent-and-preferences/ |  | Centar za podešavanje privatnosti
+
+====================================================================================================
+https://skoda-alpros.rs/skoda-automobil/novi-skoda-elroq/
+[html, 26230 znakova]
+Modeli
+Svi Škoda modeli
+
+Konfigurišite Škoda automobil
+
+Konfigurator automobila
+
+Zakažite Škoda test vožnju
+
+Test vožnja
+
+Ponuda Škoda Plus - dostupni automobili
+
+Vozila na lageru
+
+Fabia
+Scala
+Kamiq
+Karoq
+Kodiaq
+NOVO
+Octavia FL
+NOVO
+Octavia Combi FL
+NOVO
+Superb
+NOVO
+Superb Combi
+NOVO
+Enyaq
+ELEKTRIČNI
+Enyaq Coupe
+ELEKTRIČNI
+Elroq
+ELEKTRIČNI
+Alpros auto
+
+Konfigurišite Škoda automobil
+
+Konfigurator automobila
+
+Zakažite Škoda test vožnju
+
+Test vožnja
+
+Ponuda Škoda vozila na lageru
+
+Vozila na lageru
+
+Zakazivanje servisa
+
+ŠKODA SERVIS
+
+PRODAJA
+Finansiranje
+Cenovnik vozila
+Polovni automobili
+Akcija
+O nama
+Zaposlenje
+Vesti
+ZAKUP
+Zakup vozila
+Rent a car
+SERVIS
+Servisna ponuda
+Katalog dodatne opreme
+Radno vreme servisa
+Škoda originalni rezervni delovi
+Rečnik pojmova
+REGISTRACIJA I
+TEHNIČKI PREGLED
+Registracija vozila
+Tehnički pregled
+KONTAKT
+Polovni automobili
+Prečice
+Polovni automobili
+Polovna vozila
+Škoda Plus
+Ostala vozila
+Polovni automobili ponuda
+Polovni automobili obećanja
+Registracija vozila
+Škoda servis
+EN SR
+Konfigurator automobila
+Test vožnja
+Škoda Elroq
+
+Svestrani električni automobil
+
+
+
+
+
+Budite radoznali kao Elroq
+Previous
+Budite kao flamingo
+
+stoji visoko iznad tla. Sednite u Elroq i, slično flamingu, uživajte u uzvišenom pogledu na svet oko Vas. Zahvaljujući višoj poziciji sedenja, ulazak i izlazak iz automobila nikada nije bio lakši. Sa povećanim klirensom od tla i opcionim pogonom 4x4, Elroq je spreman da Vas odvede na nova i uzbudljiva mesta uz vrhunsku udobnost i bezbednost.
+
+Budite kao Mesec
+
+sijajte sjajno sa LED Matrix prednjim svetlima. Moderni farovi pružaju izuzetno osvetljenje i značajno poboljšavaju vidljivost, obezbeđujući bezbedno putovanje gde god da krenete. Prilagodljivi LED Matrix farovi pružaju maksimalnu udobnost na Vašim putovanjima, a sa funkcijom All-veather Light možete bez napora da se nosite sa bilo kojom preprekom, bez obzira na vremenske prilike.
+
+Budite kao oblak
+
+plutajte bez napora sa preko 560 km dometa. Kako bi osigurao da nijedna destinacija nije van domašaja, Elroq se može pohvaliti najsavremenijim tehnologijama, baterijom kapaciteta do 82 kWh i nizom aerodinamičkih karakteristika za maksimalan domet. Dakle, možete putovati gde god Vas vetar odnese bez žrtvovanja udobnosti, bez obzira na godišnje doba.
+
+Next
+
+
+
+Budite primećeni sa Modern
+Solid dizajnom
+Previous
+Next
+5% completed
+
+
+
+
+Enterijer koji podstiče Vaš
+avanturistički duh
+Previous
+Next
+5% completed
+
+
+
+
+Izaberite svoj dizajn
+Suite
+Lodge
+Loft
+Studio
+
+
+
+
+
+
+
+Imajte više stila, budite sportski tip
+
+
+
+Elroq First Edition
+
+Iskoristite našu ponudu da dođete do ekskluzivnog Elroq First Edition.
+
+Elroq Sportline
+
+Pogledajte kako svaki detalj oživljava model Elroq Sportline .
+
+Bezbroj razloga da volite Elroq
+Previous
+Za Škoda dizajn počinje nova era
+
+Elroq dolazi sa novim Modern Solid dizajnerskim jezikom. Funkcionalan je, minimalistički i čist, zadržavajući karakteristike dizajna koje su obeležja Škode. Kao rezultat toga, Elroq odiše autentičnošću i robusnošću.
+
+Pročitajte više
+Nije samo pogon ekološki prihvatljiv
+
+Čista, prostrana kabina puna najnovijih funkcija osvojiće Vas od prve vožnje. Pored modernih tehnologija, sigurno ćete biti oduševljeni jednim od nekoliko izbora dizajna koji uključuju veliki broj ekoloških materijala.
+
+Pročitajte više
+Potpuno nova dimenzija udobnosti putovanja
+
+Drago nam je što ste zainteresovani za otkrivanje novih mesta. Elroq će biti sa Vama na svakom koraku, pružajući maksimalnu udobnost. Uživajte u luksuzu masažnih sedišta, klimatizaciji sa tri zone i drugim funkcijama dizajniranim za Vašu udobnost.
+
+Pročitajte više
+Sigurnost na koju možete računati
+
+Kada je u pitanju bezbednost naših vozila, ništa ne prepuštamo slučaju. Brojni sistemi čuvaju Vašu bezbednost na svim putovanjima. Budite mirni znajući da je do devet vazdušnih jastuka i drugih bezbednosnih funkcija tu da Vas zaštite u slučaju nezgode.
+
+Pročitajte više
+Tehnologija koja će Vam olakšati život
+
+Bez obzira da li se vozite gradskim bulevarima ili istražujete seoske puteve, Elroq-ova najsavremenija tehnologija čini život boljim, jednostavnijim, održivijim – jednom rečju, pametnijim.
+
+Pročitajte više
+Next
+Previous
+Svi će primetiti smelo novo lice
+
+Škoda natpis u jedinstvenom tamnom hromu na poklopcu motora i crna Tech-Deck Face visokog sjaja – prepoznatljiva tradicionalna rešetka hladnjaka – odražavaju Škodin novi korporativni identitet. Ovaj CI se odnosi na Modern Solid dizajnerski jezik, koji donosi funkcionalan, minimalistički i čist izgled. Sa prednje strane, Elroq privlači pažnju svojim sa „četvorookim“ LED Matrix farovima, prepoznatljivim oblikom poklopca motora i čvrstim branikom sa jedinstvenim Dark Chrome umetkom.
+
+Silueta koja privlači pažnju
+
+Elroq-ov bočni profil karakteriše dinamična linija koja počinje od A-stuba i proteže se do blago nagnute linije krova, neprimetno prelazeći u krovni spojler iznad prtljažnika. Robustan izgled automobila je naglašen odvažnim prednjim i zadnjim branicima, donjom ivicom vrata i aerodinamično optimizovanim točkovima prečnika do 21 inča. Linija tornada koja se proteže duž bočne strane dodaje dinamičnu ivicu, dok krovni nosači i prozori u jedinstvenomDark Chrome dodatno poboljšavaju eleganciju Elroq-a.
+
+Savršenstvo iz svakog ugla
+
+Zadnjim delom Elroq-a dominiraju natpisi na vratima prtljažnika Škoda i zadnja LED svetla sa svetlosnom grafikom u obliku slova C i delimično osvetljenim kristalnim elementima u skladu sa Modern Solid dizajnom. Ukupna robusnost i autentičnost je poboljšana prepoznatljivim zadnjim branikom sa jedinstvenim Dark Chrome umetkom. Zadnji spojler i zadnji difuzor ne samo da izgledaju fantastično, već i – što je još važnije – obezbeđuju da protok vazduha iza automobila bude simetričan.
+
+Next
+Previous
+Moderan ekološki enterijer
+
+Unutrašnjost Elroq-a je u potpunosti u skladu sa Modern Solid dizajnerskim jezikom i odlikuje se jednostavnošću, prostranošću i čistim linijama. Jednostavan je za upotrebu, sadrži digitalni kokpit od pet inča, head-up displej proširene stvarnosti i intuitivni infotainment sistem sa 13-inčnim ekranom osetljivim na dodir. Unutrašnjost, ispunjena održivim, izdržljivim i praktičnim materijalima, dopunjena je multifunkcionalnim volanom koji po prvi put nosi natpis Škoda umesto klasičnog logotipa. Centralna konzola ima minimalistički dizajn i sadrži praktičan prostor za odlaganje stvari, birač stepena prenosa i dugme električne parkirne kočnice. Prijatna i privlačna atmosfera je poboljšana sofisticiranim ambijentalnim osvetljenjem koje možete podesiti tako da precizno odražava Vaše raspoloženje.
+
+Važne informacije u Vašem vidnom polju
+
+Jedna od odličnih i korisnih karakteristika Škoda Elroq-a je head-up displej, koji projektuje trenutnu brzinu, uputstva za navigaciju i druge informacije na vetrobransko staklo. Digitalni kokpit od 5” sa nekoliko različitih rasporeda nudi detaljnije informacije. 13-inčni infotainment ekran, udobno pozicioniran u vidnom polju vozača, dolazi sa Apple CarPlay-om i Android Auto-om i nudi najnovije informacije sa Škoda Connect onlajn uslugama.
+
+Prostor za porodicu i prijatelje
+
+Pozovite svoju porodicu i prijatelje i nikada ne morate da brinete o njihovoj udobnosti. Svi će moći da putuju u najvećem luksuzu i uživaju u prostoru. Podrazumeva se da se Isofix držači nalaze na zadnjim spoljnim sedištima, a mogu se naći i na sedištu suvozača.
+
+Velikodušan prtljažni prostor
+
+Sa Elroq-om, više neće biti briga o tome da morate bilo šta ostaviti. Jednostavno je - možete složiti sve što Vam je potrebno. Prtljažni prostor ima 470 l, povećavajući se na 1 580 l kada se zadnja sedišta preklope. Ovo čini Elroqov prtljžnik jednom od najvećih u svojoj klasi.
+
+Mesta za odlaganje i Simply Clever detalji
+
+Ne samo da Elroq nudi obilje unutrašnjeg prostora za sve putnike i izdašan prtljažnik, već postoji i mnoštvo prostora za odlaganje svega što želite da držite pri ruci na putovanjima. Podrazumeva se da postoje i mnoge Simply Clever funkcije koje Vaše svakodnevno iskustvo sa Elroq-om čine pravim zadovoljstvom.
+
+Kvalitet i ekologija idu ruku pod ruku
+
+Svaki deo enterijera Elroq-a napravljen je sa najvećom pažnjom na kvalitetnu izradu i korišćenje vrhunskih materijala, sve imajući na umu održivost i očuvanje prirodne sredine. Ovo je razlog zašto Lodge Design Selection koristi TechnoFil, materijal koji se sastoji od ECONIL® recikliranih vlakana, napravljenih obnavljanjem najlonskog otpada kao što su mreže za pecanje, ostaci tkanine i istrošeni tepisi. Zatim, tu je Loft Design Selection, gde obilato koristimo ReciTitan, reciklirani materijal koji se sastoji od 78% recikliranog PET-a. Pošto se fokusiramo i na najsitnije detalje, kišobran i strugač za led su takođe napravljeni od održivih materijala. Osim toga, tapacirung poda i prostirke za tepihe koje se mogu ukloniti sadrže reciklirani poliester.
+
+Next
+Previous
+Ista udobnost kao i Vaša dnevna soba
+
+Električno podesiva sedišta vozača i suvozača pružaju Vam udobnost gde god da krenete. Na dugim putovanjima, električna lumbalna potpora, potpora za butine i pneumatska masaža će Vam dobro doći. Cenićete grejana sedišta zimi i ventilisana sedišta leti. Ne morate biti zabrinuti ni za druge putnike u Elroq-u, jer će i oni uživati u puno prostora i udobnosti tokom Vaših zajedničkih putovanja.
+
+Nema više prepirke oko podešavanja klima uređaja
+
+Vama je uvek vruće, Vašoj ženi hladno, a Vaša deca imaju sasvim drugačiji pojam o idealnoj temperaturi. Ovo nije problem u Elroq-u, jer klima-uređaj sa tri zone olakšava svakome da podesi temperaturu koju želi.
+
+Idealna temperatura pre nego što krenete
+
+Uz Elroq, ne morate da brinete o struganju zaleđenih prozora zimi ili o neumoljivoj vrućini kada se vratite u svoj vrući automobil u vrelim letnjim mesecima. Jednostavno koristite aplikaciju da uključite grejanje ili ventilaciju u bilo kom trenutku i Elroq će Vas čekati sa ugodnom unutrašnjom temperaturom.
+
+Jedinstveno muzičko iskustvo
+
+Uživajte u omiljenim numerama u najvišem kvalitetu. Zvučni sistem CANTON – koji dolazi sa jedanaest zvučnika, sabvuferom koji dodaje dinamiku celom sistemu, 16-kanalnim pojačalom i digitalnim ekvilajzerom – isporučuje 675 vati ukupne snage u unutrašnjost.
+
+Next
+Previous
+Sistemi za pomoć vozaču
+
+Elroq je opremljen najsavremenijim sistemima za pomoć vozaču koji čuvaju ne samo Vas i Vaše putnike, već i pešake, bicikliste i druge učesnike u saobraćaju. Oslanjaćete se na ove sisteme i u užurbanom gradskom saobraćaju i na otvorenom putu.
+
+Vazdušni jastuci i zaštita od udara
+
+U slučaju nezgode, putnici su zaštićeni čvrstom karoserijom sa velikim zonama gužvanja i do 9 vazdušnih jastuka, pružajući fino podešenu interakciju sa automatskim sigurnosnim pojasevima u tri tačke i sigurnosnim naslonima za glavu. Ostale bezbednosne karakteristike uključuju moderne elektronske sisteme dizajnirane da ublaže posledice udesa, kao što su kočenje u slučaju lančanih sudara i opcioni Crew Protect Assist napred i pozadi.
+
+ePoziv
+
+Elroq poseduje sistem eCall, koji prenosi informacije kao što su lokacija automobila, broj osoba u automobilu, položaj automobila pre i posle nezgode i status u slučaju nezgode. Takođe se može aktivirati ručno u bilo kom trenutku preko prekidača u krovnom modulu.
+
+Next
+Previous
+Režimi vožnje i podesiva šasija
+
+Kao što je običaj kod drugih Škoda modela, Elroq je dostupan sa funkcijom Izbor režima vožnje. Postoji 5 ili 6 režima vožnje, u zavisnosti od verzije. Verzija sa pogonom na zadnje točkove nudi sledeći izbor režima: Eco, Comfort, Normal, Sport i Individual. Verzija sa pogonom na sve točkove takođe nudi Traction režim. Vozač može da koristi izbor režima vožnje da kontroliše ne samo reakciju vozila na papučicu gasa, već i raspoloživi obrtni moment, najveću brzinu, efekat servo upravljača i intenzitet klima-uređaja.
+
+Progresivno upravljanje
+
+Progresivno upravljanje kombinuje dinamičku kontrolu automobila sa lakim manevrisanjem (u gradskom saobraćaju ili prilikom parkiranja) pod većim uglom rotacije vol
+
+--- linkovi (href | tekst | naslov kartice) ---
+https://skoda-alpros.rs/ |  | Svi Škoda modeli
+javascript:void(0) | Modeli | Svi Škoda modeli
+https://cc.skoda-auto.com/srb/sr-Latn-CS/ | Konfigurišite Škoda automobil  Konfigurator automobila | Fabia
+https://skoda-alpros.rs/test-voznja | Zakažite Škoda test vožnju  Test vožnja | Fabia
+https://skoda-alpros.rs/polovni-automobili-skoda/ | Ponuda Škoda Plus - dostupni automobili  Vozila na lageru | Fabia
+https://skoda-alpros.rs/skoda-automobil/skoda-fabia | Fabia | Fabia
+https://skoda-alpros.rs/skoda-automobil/skoda-scala | Scala | Scala
+https://skoda-alpros.rs/skoda-automobil/skoda-kamiq | Kamiq | Kamiq
+https://skoda-alpros.rs/skoda-automobil/skoda-karoq | Karoq | Karoq
+https://skoda-alpros.rs/skoda-automobil/novi-kodiaq/ | Kodiaq NOVO | Kodiaq
+https://skoda-alpros.rs/skoda-automobil/octavia-fl/ | Octavia FL NOVO | Octavia FL
+https://skoda-alpros.rs/skoda-automobil/octavia-combi-fl/ | Octavia Combi FL NOVO | Octavia Combi FL
+https://skoda-alpros.rs/skoda-automobil/skoda-new-superb/ | Superb NOVO | Superb
+https://skoda-alpros.rs/skoda-automobil/skoda-superb-combi | Superb Combi NOVO | Superb Combi
+https://skoda-alpros.rs/skoda-automobil/skoda-enyaq/ | Enyaq ELEKTRIČNI | Enyaq
+https://skoda-alpros.rs/skoda-automobil/skoda-enyaq-coupe | Enyaq Coupe ELEKTRIČNI | Enyaq Coupe
+https://skoda-alpros.rs/skoda-automobil/novi-skoda-elroq/ | Elroq ELEKTRIČNI | Elroq
+javascript:void(0) | Alpros auto | PRODAJA
+https://cc.skoda-auto.com/srb/sr-Latn-CS/ | Konfigurišite Škoda automobil  Konfigurator automobila | PRODAJA
+https://skoda-alpros.rs/test-voznja | Zakažite Škoda test vožnju  Test vožnja | PRODAJA
+https://www.polovniautomobili.com/alpros | Ponuda Škoda vozila na lageru  Vozila na lageru | PRODAJA
+https://skoda-alpros.rs/servis/zakazite-servis/ | Zakazivanje servisa  ŠKODA SERVIS | PRODAJA
+https://skoda-alpros.rs/finansiranje/ | Finansiranje | PRODAJA
+https://skoda-alpros.rs/cenovnik | Cenovnik vozila | PRODAJA
+https://skoda-alpros.rs/polovni-automobili | Polovni automobili | PRODAJA
+https://skoda-alpros.rs/akcijska-ponuda | Akcija | PRODAJA
+https://skoda-alpros.rs/o-nama | O nama | PRODAJA
+https://skoda-alpros.rs/zaposlenje | Zaposlenje | PRODAJA
+https://skoda-alpros.rs/vesti | Vesti | PRODAJA
+https://skoda-alpros.rs/finansiranje/zakup-vozila/ | Zakup vozila | ZAKUP
+https://skoda-alpros.rs/rent-a-car | Rent a car | ZAKUP
+https://skoda-alpros.rs/servisna-ponuda | Servisna ponuda | SERVIS
+https://skoda-alpros.rs/originalna-skoda-dodatna-oprema/ | Katalog dodatne opreme | SERVIS
+https://skoda-alpros.rs/radno-vreme-servisa | Radno vreme servisa | SERVIS
+https://skoda-alpros.rs/skoda-originalni-rezervni-delovi/ | Škoda originalni rezervni delovi | SERVIS
+https://skoda-alpros.rs/recnik-pojmova/ | Rečnik pojmova | SERVIS
+https://skoda-alpros.rs/registracija-vozila-i-tehnicki-pregled | Registracija vozila | REGISTRACIJA I TEHNIČKI PREGLED
+https://skoda-alpros.rs/registracija-vozila-i-tehnicki-pregled | Tehnički pregled | REGISTRACIJA I TEHNIČKI PREGLED
+https://skoda-alpros.rs/kontakt | KONTAKT | KONTAKT
+javascript:void(0) | Polovni automobili | Prečice
+https://skoda-alpros.rs/polovni-automobili/ | Polovni automobili | Prečice
+https://skoda-alpros.rs/polovni-automobili-skoda/ | Škoda Plus | Polovna vozila
+https://skoda-alpros.rs/polovni-automobili-ostale-marke/ | Ostala vozila | Polovna vozila
+https://skoda-alpros.rs/polovni-automobili-ponuda/ | Polovni automobili ponuda | Polovna vozila
+https://skoda-alpros.rs/polovni-automobili-obecanja/ | Polovni automobili obećanja | Polovna vozila
+https://skoda-alpros.rs/registracija-vozila-i-tehnicki-pregled/ | Registracija vozila | Svi Škoda modeli
+https://skoda-alpros.rs/servis | Škoda servis | Svi Škoda modeli
+https://skoda-alpros.rs/skoda-automobil/novi-skoda-elroq/# | EN | Svi Škoda modeli
+https://skoda-alpros.rs/skoda-automobil/novi-skoda-elroq/# | SR | Svi Škoda modeli
+https://cc.skoda-auto.com/srb/sr-Latn-CS/ | Konfigurator automobila | Svi Škoda modeli
+https://skoda-alpros.rs/test-voznja/ | Test vožnja | Svi Škoda modeli
+https://skoda-alpros.rs/skoda-automobil/novi-skoda-elroq/ | Elroq First Edition  Iskoristite našu ponudu da dođete do ekskluzivnog Elroq First Edition. | Elroq First Edition
+https://skoda-alpros.rs/skoda-automobil/novi-skoda-elroq/ | Elroq Sportline  Pogledajte kako svaki detalj oživljava model Elroq Sportline . | Elroq Sportline
+javascript:void(0) | Pročitajte više | Za Škoda dizajn počinje nova era
+javascript:void(0) | Pročitajte više | Nije samo pogon ekološki prihvatljiv
+javascript:void(0) | Pročitajte više | Potpuno nova dimenzija udobnosti putovanja
+javascript:void(0) | Pročitajte više | Sigurnost na koju možete računati
+javascript:void(0) | Pročitajte više | Tehnologija koja će Vam olakšati život
+https://skoda-alpros.rs/skoda-automobil/novi-skoda-elroq/# | Više | Vaša nova Škoda Vas čeka
+https://skoda-alpros.rs/skoda-automobil/novi-skoda-elroq/# | Više | Vaša nova Škoda Vas čeka
+https://skoda-alpros.rs/skoda-automobil/novi-skoda-elroq/# | Više | Vaša nova Škoda Vas čeka
+https://www.printables.com/en/@skoda | Uzmi svoj Elroq | Nikad nije bilo lakše
+https://skoda-alpros.rs/skoda-automobil/novi-skoda-elroq/#technology_1 | Travel Assist | Travel Assist
+https://skoda-alpros.rs/skoda-automobil/novi-skoda-elroq/#technology_2 | Lako parkiranje | Lako parkiranje
+https://skoda-alpros.rs/skoda-automobil/novi-skoda-elroq/#technology_3 | Bezbednosne asistencije | Bezbednosne asistencije
+https://skoda-alpros.rs/skoda-automobil/novi-skoda-elroq/#technology_4 | LED farovi | LED farovi
+javascript:void(0) | Pročitajte više | Travel Assist preuzima delimičnu kontrolu nad automobilom kako bi Vam olakšao vožnju.
+javascript:void(0) | Pročitajte više | Parkiranje nikada nije bilo lakše. Samo pritisnite dugme ili dodirnite svoj pametni telefon.
+javascript:void(0) | Pročitajte više | Najsavremeniji sistemi za Vašu sigurnost putovanja.
+javascript:void(0) | Pročitajte više | Najsavremenije LED osvetljenje pruža odlične performanse i korisne bezbednosne funkcije.
+javascript:void(0) | Pročitajte više | Ostanite povezani, bez obzira gde ste
+https://skoda-alpros.rs/wp-content/uploads/2025/01/Elroq-B.pdf | Preuzmi | Elroq Vas čuva
+https://skoda-alpros.rs/wp-content/uploads/2025/01/Elroq-Sportline-B.pdf | Preuzmi | Elroq Vas čuva
+https://skoda-alpros.rs/skoda-automobil/novi-skoda-elroq/# |  | Svi Škoda modeli
+tel:+381117151900 | +381 11 7151 900 | ŠKODA MODELI
+mailto:info@alpros.rs | info@alpros.rs | ŠKODA MODELI
+https://www.facebook.com/people/Alpros-auto-doo/100054291200468/ |  | ŠKODA MODELI
+https://www.instagram.com/skoda_alpros/ |  | ŠKODA MODELI
+https://www.linkedin.com/company/alpros-auto/ |  | ŠKODA MODELI
+https://www.youtube.com/channel/UCwL0mQTaARty-3aHj1lUeOw |  | ŠKODA MODELI
+https://www.tiktok.com/@skoda_srbija |  | ŠKODA MODELI
+https://cc.skoda-auto.com/srb/sr-Latn-CS | Škoda Car Configurator | ŠKODA MODELI
+https://skoda-alpros.rs/polovni-automobili/ | Vozila na lageru | ŠKODA MODELI
+https://skoda-alpros.rs/test-voznja | Test vožnja | ŠKODA MODELI
+https://skoda-alpros.rs/servis/zakazite-servis/ | Zakažite servis | ŠKODA MODELI
+https://skoda-alpros.rs/obratite-nam-se/ | Obratite nam se | ŠKODA MODELI
+https://apps.apple.com/gb/app/skoda-connect/id1161648654 |  | ŠKODA MODELI
+https://play.google.com/store/apps/details?id=cz.skodaauto.connect&hl=en |  | ŠKODA MODELI
+https://skoda-alpros.rs/skoda-automobil/skoda-fabia | Fabia | ŠKODA MODELI
+https://skoda-alpros.rs/skoda-automobil/skoda-scala | Scala | ŠKODA MODELI
+https://skoda-alpros.rs/skoda-automobil/skoda-kamiq | Kamiq | ŠKODA MODELI
+https://skoda-alpros.rs/skoda-automobil/skoda-karoq | Karoq | ŠKODA MODELI
+https://skoda-alpros.rs/skoda-automobil/novi-kodiaq/ | Kodiaq | ŠKODA MODELI
+https://skoda-alpros.rs/skoda-automobil/octavia-fl/ | Octavia | ŠKODA MODELI
+https://skoda-alpros.rs/skoda-automobil/octavia-combi-fl/ | Octavia Combi | ŠKODA MODELI
+https://skoda-alpros.rs/skoda-automobil/skoda-new-superb/ | Superb | ŠKODA MODELI
+https://skoda-alpros.rs/skoda-automobil/novi-skoda-superb-combi/ | Superb Combi | ŠKODA MODELI
+https://skoda-alpros.rs/skoda-automobil/skoda-enyaq/ | Enyaq | ŠKODA MODELI
+https://skoda-alpros.rs/skoda-automobil/skoda-enyaq-coupe/ | Enyaq Coupe | ŠKODA MODELI
+https://skoda-alpros.rs/skoda-automobil/novi-skoda-elroq/ | Elroq | ŠKODA MODELI
+https://skoda-alpros.rs/cenovnik | Cenovnici i katalozi | ŠKODA SVET
+https://skoda-alpros.rs/servisna-ponuda | Servisna ponuda | ŠKODA SVET
+https://skoda-alpros.rs/coming-soon | Električna Mobilnost | ŠKODA SVET
+https://skoda-alpros.rs/skoda-connect/ | Škoda Connect | ŠKODA SVET
+https://skoda-alpros.rs/akcijska-ponuda/ | Akcija | ALPROS PONUDA
+https://skoda-alpros.rs/polovni-automobili | Prodaja polovnih vozila | ALPROS PONUDA
+https://skoda-alpros.rs/registracija-vozila-i-tehnicki-pregled | Tehnički pregled i registracija vozila | ALPROS PONUDA
+https://skoda-alpros.rs/zakup-vozila | Zakup vozila | ALPROS PONUDA
+https://skoda-alpros.rs/originalna-skoda-dodatna-oprema/ | Škoda dodatna oprema | ALPROS PONUDA
+https://skoda-alpros.rs/rent-a-car | Rent a Car | ALPROS PONUDA
+https://skoda-alpros.rs/coming-soon | Asistencija na putu | ALPROS PONUDA
+https://skoda-alpros.rs/skoda-originalni-rezervni-delovi/ | Škoda originalni rezervni delovi | ALPROS PONUDA
+https://skoda-alpros.rs/recnik-pojmova/ | Rečnik pojmova | ALPROS PONUDA
+https://skoda-alpros.rs/finansiranje/kredit/ | Kredit | FINANSIJE
+https://skoda-alpros.rs/finansiranje/finansijski-lizing/ | Finansijski lizing | FINANSIJE
+https://skoda-alpros.rs/finansiranje/operativni-lizing/ | Operativni lizing | FINANSIJE
+https://skoda-alpros.rs/kontakt | KONTAKT | KONTAKT
+https://skoda-alpros.rs/o-nama | O Nama | KONTAKT
+https://skoda-alpros.rs/reference | Reference | KONTAKT
+https://skoda-alpros.rs/zaposlenje | Zaposlenje | KONTAKT
+https://skoda-alpros.rs/vesti | Vesti | KONTAKT
+https://skoda-alpros.rs/radno-vreme-servisa/ | RADNO VREME | RADNO VREME
+
+====================================================================================================
+https://skoda-alpros.rs/wp-content/uploads/2025/01/Elroq-B.pdf
+[pdf, 3021 znakova]
+Alpros d.o.o. Beograd 
+Pilota Mihaila Petrovića 77a
+Vojvode Stepe 361 
+11000 Beograd, Srbija 
+call centar:   381 11 7151 900 
+www.skoda-alpros.rs 
+Banca Intesa:   160-165040-44 
+ProCredit Bank:             220 -31245-59   
+Raiﬀeisen banka   265-1680310000187-80
+PIB      102004615 
+matični broj     17350897 
+šifra delatnosti     4511 
+reg. br. kod APR     4115/2005 
+      
+ 
+  
+Elroq MY2025 
+                  
+Šifra modela Model                                                                       
+PYLCD2  50 55 kWh 125 kW/170 ks      38.988
+PYLGJ2  60 63 kWh 150 kW/204 ks     40.476
+PYLJK2  85 82 kWh 210 kW/285 ks            46.992
+ 
+Boja 
+Doplata za metalik boju je 606 EUR-a. 
+ 
+* Cene su u EUR. Plaćanje u dinarskoj protivvrednosti. U cenu vozila je uračunata carina, carinske dažbine, svi zavisni troškovi i PDV, do 
+skladišta prodavca. Nije uračunata dodatna oprema. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Serijska oprema 
+Airbag za vozača i suvozača, suvozačev airbag 
+sa deaktivacijom 
+Prednji bočni airbag – ovi 
+Vazdušne zavese 
+Lane keeping system 
+Lane change assist ( side assist ) 
+Driver alert 
+Front assist 
+Climatronic ( 1 -zona ) 
+Climatronic ( 2-zone ) ( za model 85 ) 
+Kožni multifunkcionalni servo volan 
+Kožni multifunkcionalni servo volan, grejani ( za 
+model 85 ) 
+Centralno zaključavanje sa daljinskom 
+komandom 
+Keyless Go 
+Elektro podizači prednjih i zadnjih stakala 
+Elektro podesivi, sklopivi i grejani spoljašnji 
+retrovizori sa automatskim zatamnjenjem 
+LED farovi 
+LED zadnja svetla 
+Zadnji senzori za parkiranje 
+Prednji i zadnji senzori za parkiranje ( za model 
+85 ) 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Kamera za pomoć pri parkiranju unazad 
+Driving proﬁle selection ( za model 85 ) 
+Grejači prednjih sedišta ( za model 85 ) 
+Cruise control 
+Speed limiter 
+Cockpit Infotainment 
+Standardni navigacioni sistem sa media i 
+internet paketom ( za model 85 ) 
+8 zvučnika 
+Vozačevo i suvozačevo sedište podesivo po 
+visini 
+Vozačevo i suvozačevo sedište sa lumbalnom 
+podrškom 
+Čelične felne 8J x 1 9" 
+Pneumatici 235/55 R1 9 
+Aluminijumske felne Proteus 8J x 19"  ( za 
+model 85 ) 
+Pneumatici 235/55 R19 napred, 255/50 R19 
+pozadi ( za model 85 ) 
+Comfort telefoniranje 
+Indikator pritiska u pneumaticima  
+Disk kočnice napred 
+Doboš kočnice pozadi 
+Coming and leaving home funkcija 
+ 
+ 
+ 
+ 
+Kabal za punjenje mod 3, tip 2/3, 16 A  
+Unutrašnji retrovizor sa automatskim 
+zatamnjenjem 
+Nedeljiva zadnja klupa, deljiv i sklopiv naslon 
+zadnjeg sedišta 
+Tri sigurnosna pojasa pozadi 
+Tri naslona za glavu pozadi 
+Podsetnik sigurnosnog pojasa 
+Priprema za dečije sedište 
+Crne dekorativne lajsne 
+Hrom dekorativne lajsne ( za model 85 ) 
+Unutrašnje ambijentalno osvetljenje, tip 1 ( za 
+model 85 ) 
+Unutrašnje osvetljenje u predelu nogu napred i 
+pozadi ( za model 85 ) 
+Crni krovni nosači 
+Svetli krovni nosači ( za model 85 ) 
+Patosnice ( za model 85 ) 
+Priprema za kuku ( za model 85 ) 
+USB tip C 
+DAB – Digitalni radio prijemnik 
+Remote Access / Online Infotainment 
+MirrorLink 
+Zadnji brisač 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+====================================================================================================
+https://autocentarstojanovic.rs/automobili/elroq/
+[html, 8199 znakova]
+Skip to content
+Skip to content
+Automobili
+Ponude
+Škoda vozači
+eMobilnost
+Škoda plus
+Kontakt
+Kontakt
+Konfigurator
+Test vožnja
+Energičan električni automobil
+
+Elroq
+
+Od1 39 000,00 EUR
+1 Cena na baneru
+Play Video
+Radoznali kao električni Elroq
+Energičan kao oblak
+
+Neometano putovanje za dometom preko 560 km. Kako bi osigurao da nijedna destinacija nije van domasaja, Elroq se može pohvaliti najsavremenijim tehnologijama, baterijom kapaciteta do 82 kWh i nizom aerodinamičkih karakteristika za maksimalan domet. Možete udobno putovati tokom svih godiśnjih doba gde god vas putanja odvede.
+
+Energičan kao veverica
+
+Smestite sve sa lakoćom. Poput veverice koje vešto čuvaju svoja blaga, Elroq nudi izuzetan kapacitet za skladistenje. Sa prtljažnikom od 470 litara koji se može proširiti na impresivnih 1.580 litara sa sklopljenim zadnjim sedištima, ima mesta za sve što vam je potrebno, Unutra, pametna rešenja za skladistenje drze neophodne stvari na dohvat ruke, osiguravajući da automobil ima dovoljno prostora.
+
+Energičan kao flamingo
+
+Stoji visoko sa povišenim razmakom od tla. Sednite u Elroq i, slično veličanstvenom flamingu, uzivajte u uzvisenom pogledu na svet oko vas. Zahvaljujući višoj poziciji sedenja, ulazak i izlazak iz automobila nikada nije bio laksi. Sa povecanim klirensom od tla i opcionim pogonom 4x4, Elroq je spreman da vas odvede na nova i uzbudljiva mesta udobno i bezbedno.
+
+Eneričan kao Mesec
+
+Osvetlite put sa LED Matrix prednjim svetlima. Moderni farovi značajno poboljšavaju vidljivost kako noću, tako i tokom dana, obezbedujuci bezbedno putovanje gde god da krenete. Prilagodjivi LED Matrix farovi pružaju maksimalnu udobnost na putovanjima, a sa funkcijom All-weather Light, možete bez obzira na vremenske prilike lako da savladate bilo koju prepreku.
+
+Energičan kao oblak
+
+Neometano putovanje za dometom preko 560 km. Kako bi osigurao da nijedna destinacija nije van domasaja, Elroq se može pohvaliti najsavremenijim tehnologijama, baterijom kapaciteta do 82 kWh i nizom aerodinamičkih karakteristika za maksimalan domet. Možete udobno putovati tokom svih godiśnjih doba gde god vas putanja odvede.
+
+Energičan kao veverica
+
+Smestite sve sa lakoćom. Poput veverice koje vešto čuvaju svoja blaga, Elroq nudi izuzetan kapacitet za skladistenje. Sa prtljažnikom od 470 litara koji se može proširiti na impresivnih 1.580 litara sa sklopljenim zadnjim sedištima, ima mesta za sve što vam je potrebno, Unutra, pametna rešenja za skladistenje drze neophodne stvari na dohvat ruke, osiguravajući da automobil ima dovoljno prostora.
+
+Neodoljiv Modern Solid dizajn
+Eksterijer
+Enterijer
+Svetla u obliku slova C sa dinamičkim indikatorima, poznata karakteristika Śkoda automobila, ističu jedinstveni izgled.
+Elroq ce vas očarati. Ovo je prvi Škoda model koji odražava potpuno novi Modern Solid dizajn stil.
+Prednji deo Tech-Deck Face, LED Matrix farovi i novi natpis na haubi ce vas očarati na prvi pogled.
+Sa blago nagnutom linijom krova i aerodinamičnim točkovima, Elroq pruža koeficijent otpora od samo 0,26.
+Svakodnevni istraživači mogu da se raduju prtljažniku kapaciteta od 470 litara, koji može da se proširi do 1.580 litara.
+Svetla u obliku slova C sa dinamičkim indikatorima, poznata karakteristika Śkoda automobila, ističu jedinstveni izgled.
+Elroq ce vas očarati. Ovo je prvi Škoda model koji odražava potpuno novi Modern Solid dizajn stil.
+Izaberite svoj stil opreme
+Studio
+Suite
+Lodge
+
+Elegantna crna kožna unutrašnjost sa ventiliranim prednjim sedištima.
+
+Loft
+Studio
+Suite
+Stilizovane sportske verzije
+Elroq First Edition
+Ekskluzivna verzija modela Elroq First Edition sa dodacima u crnoj boji.
+Elroq Sportline
+Detalji kod verzije Elroq Sportline modela ističu sportski performanse.
+Bezbroj razloga da zavolite Elroq
+Tehnologija koja olakšava svakodnevnicu
+
+Bez obzira da li se vozite urbanim mestima ili istražujete seoske puteve, Elroq najsavremenija tehnologija cini svakodnevnicu boljom, jednostavnijom, održivijom - jednostavno rečeno pametnijom.
+
+Više 
+Za Škoda dizajn počinje nova era
+
+Elroq dolazi sa novim Modern Solid dizajn stilom. Funkcionalan model sa minimalistički jednostavnim dizajnom, zadržava prepoznatijive Skoda dizajn karakteristike. Kao rezultat toga, Elroq odiše autentičnošću i robusnošću.
+
+Više 
+Nije samo pogon ekološki
+
+Prostrana kabina puna najnovijih funkcija osvojiće vas tokom prve vožnje. Pored modernih tehnologija, sigurno cete biti oduševljeni enterijer dizajn opcijama koje uključuju veliki broj detalja izradenih od odrzivih materijala.
+
+Više 
+Potpuno nova dimenzija udobnosti putovanja
+
+Drago nam je sto ste zainteresovani za otkrivanje novih destinacija. Elroq će biti sa vama na svakom koraku, pružajući maksimalnu udobnost. Uživajte u udobnim sedištima sa funkcijom za masažu, 3-zonskoj klimatizaciji i drugim funkcijama dizajniranim za vašu udobnost.
+
+Više 
+Sigurnost na koju možete da računate
+
+Kada je u pitanju bezbednost naših vozila, nista ne prepuštamo slučaju. Brojni sistemi i asistencije čuvaju vašu bezbednost na svim putovanjima. Budite mirni znajući da vas u slučaju saobraćajne nezgode štite do devet vazdušnih jastuka i drugih bezbednosnih funkcija.
+
+Više 
+Tehnologija koja olakšava svakodnevnicu
+
+Bez obzira da li se vozite urbanim mestima ili istražujete seoske puteve, Elroq najsavremenija tehnologija cini svakodnevnicu boljom, jednostavnijom, održivijom - jednostavno rečeno pametnijom.
+
+Više 
+Za Škoda dizajn počinje nova era
+
+Elroq dolazi sa novim Modern Solid dizajn stilom. Funkcionalan model sa minimalistički jednostavnim dizajnom, zadržava prepoznatijive Skoda dizajn karakteristike. Kao rezultat toga, Elroq odiše autentičnošću i robusnošću.
+
+Više 
+Elroq asistencije za podršku u vožnji
+Asistent za vožnju
+Lako parkiranje
+Asistent za bezbednost
+LED farovi
+Travel Assist preuzima delimičnu kontrolu nad automobilom kako bi olakšao vožnju.
+Više
+Povezani i tokom vožnje
+
+U današnjem digitalnom svetu normalno je uvek biti onlajn, pa zašto ne bi bio i vaš automobil. Uparite mobilni uredaj sa modelom Elroq, istražite mogućnosti za povezvanje i otkijučajte potpuno novi svet mogucnosti.
+
+Više 
+Pametna podrška u vožnji
+Pametni detalji
+Pametna tehnologija
+Funkcije komfora
+Praktični prtljažnik
+
+Ekološki kišobran u vozačevim vratima
+
+Više
+
+Mesto za odlaganje za putnike pozadi
+
+Više
+
+Džepovi za mobilni telefon
+
+Više
+
+Ambijentalno osvetljenje
+
+Više
+Više prostora za prtljag
+Veliki prtljažnik može lako da primi sve što želite da ponesete na svoja putovanja.
+Kada su nasloni zadnjih sedišta uspravni automobil ima 470 litara prtjažnog prostora za do pet putnika.
+Ako treba da prevezete vece predmete, jednostavno preklopite naslone u odnosu 60:40.
+Preklapanjem naslona zadnjih sedišta ukupni prtljažni prostor se povecava na 1.580 litara.
+Veliki prtljažnik može lako da primi sve što želite da ponesete na svoja putovanja.
+Kada su nasloni zadnjih sedišta uspravni automobil ima 470 litara prtjažnog prostora za do pet putnika.
+Tehničke specifikacije
+Elroq
+Preuzmi
+Elroq Sportline
+Preuzmi
+Elroq RS
+Preuzmi
+Elroq katalog
+Preuzmi
+Elroq katalog dodatne opreme
+Preuzmi
+Kontakt za pomoć
++381 11 655 76 40
+Email
+office@acs45.rs
+Kontakt formular
+Facebook
+ 
+Instagram
+ 
+Youtube
+Pogledajte i sledeće
+ŠKODA Cenovnici
+Test vožnja
+ŠKODA Konfigurator
+Vozila na lageru
+Specijalne promocije
+ŠKODA AUTOMOBILI
+Fabia
+Scala
+Elroq
+Enyaq
+Enyaq Coupe
+Kamiq
+Karoq
+Kodiaq
+Superb
+Superb Combi
+Octavia
+Octavia Combi
+PONUDE
+Konfigurator automobila
+Zakaži test vožnju
+Vozila na lageru
+Finansiranje
+Cenovnici i katalozi
+Specijalne ponude
+ŠKODA VOZAČI
+Škoda servis
+Škoda dodatna oprema
+Škoda Lifestyle
+Saveti i trikovi
+Bezbednost
+eMobilnost
+KONTAKT
+O nama
+Vesti
+Galerija
+KONTAKT INFORMACIJE
+Jurija Gagarina 225
++381 11 655 76 40
++381 11 655 76 41
+autocentarstojanovic.rs
+office@acs45.rs
+IZJAVA O ODRICANJU OD ODGOVORNOSTI
+2026 © ŠKODA AC Stojanović
+Lični podaci
+Politika privatnosti
+Kolačić
+Design and Development by Monday Morning
+
+We respect your privacy
+
+Cookies help us improve your experience, deliver personalized content, and analyze traffic. You can choose which cookies to allow by clicking Customize. Click Accept All to consent or Reject All to decline non-essential cookies.
+
+Customize
+Reject All
+Accept All
+Powered by
+
+--- linkovi (href | tekst | naslov kartice) ---
+https://autocentarstojanovic.rs/automobili/elroq/#content | Skip to content | Automobili
+https://autocentarstojanovic.rs/automobili/elroq/#content | Skip to content | Automobili
+https://autocentarstojanovic.rs/ |  | Automobili
+https://autocentarstojanovic.rs/ | Automobili | Automobili
+https://clg.skoda-auto.com/api/link?bid=457&culture=sr-latn-CS&instanceName=SRB&pageGroup=Website&salesProgram=SRB&tool= |  | 
+https://autocentarstojanovic.rs/ponude/test-voznja/ |  | 
+https://autocentarstojanovic.rs/ponude/zahtev-za-ponudu/ |  | 
+https://autocentarstojanovic.rs/specijalne-ponude/ |  | 
+https://autocentarstojanovic.rs/cenovnici-i-katalozi/ |  | 
+https://autocentarstojanovic.rs/skoda-vozaci/zakazite-servis/ |  | 
+https://autocentarstojanovic.rs/emobilnost/uvod-u-emobilnost/ |  | 
+https://autocentarstojanovic.rs/emobilnost/baterija-i-bezbednost/ |  | 
+https://autocentarstojanovic.rs/automobili/epiq/ |  | 
+https://autocentarstojanovic.rs/automobili/peaq/ |  | 
+https://autocentarstojanovic.rs/automobili/elroq/ |  | 
+https://autocentarstojanovic.rs/automobili/enyaq/ |  | 
+https://autocentarstojanovic.rs/automobili/enyaq-coupe/ |  | 
+https://autocentarstojanovic.rs/automobili/kodiaq/ |  | 
+https://autocentarstojanovic.rs/automobili/superb/ |  | 
+https://autocentarstojanovic.rs/automobili/superb-combi/ |  | 
+https://autocentarstojanovic.rs/automobili/octavia/ |  | 
+https://autocentarstojanovic.rs/automobili/octavia-combi/ |  | 
+https://autocentarstojanovic.rs/automobili/kamiq/ |  | 
+https://autocentarstojanovic.rs/automobili/scala/ |  | 
+https://autocentarstojanovic.rs/automobili/fabia/ |  | 
+https://autocentarstojanovic.rs/automobili/karoq/ |  | 
+https://autocentarstojanovic.rs/automobili/elroq/# | Ponude | Ponude
+https://clg.skoda-auto.com/api/link?bid=457&culture=sr-latn-CS&instanceName=SRB&pageGroup=Website&salesProgram=SRB&tool= |  | 
+https://autocentarstojanovic.rs/ponude/test-voznja/ |  | 
+https://autocentarstojanovic.rs/ponude/zahtev-za-ponudu/ |  | 
+https://autocentarstojanovic.rs/cenovnici-i-katalozi/ |  | 
+https://autocentarstojanovic.rs/skoda-vozaci/zakazite-servis/ |  | 
+https://autocentarstojanovic.rs/emobilnost/uvod-u-emobilnost/ |  | 
+https://autocentarstojanovic.rs/emobilnost/baterija-i-bezbednost/ |  | 
+https://autocentarstojanovic.rs/ponude/vozila-na-lageru/ |  | 
+https://autocentarstojanovic.rs/ponude/finansiranje/ |  | 
+https://autocentarstojanovic.rs/ponude/test-voznja/ |  | 
+https://autocentarstojanovic.rs/automobili/elroq/# | Škoda vozači | Škoda vozači
+https://clg.skoda-auto.com/api/link?bid=457&culture=sr-latn-CS&instanceName=SRB&pageGroup=Website&salesProgram=SRB&tool= |  | 
+https://autocentarstojanovic.rs/ponude/test-voznja/ |  | 
+https://autocentarstojanovic.rs/ponude/zahtev-za-ponudu/ |  | 
+https://autocentarstojanovic.rs/cenovnici-i-katalozi/ |  | 
+https://autocentarstojanovic.rs/skoda-vozaci/zakazite-servis/ |  | 
+https://autocentarstojanovic.rs/emobilnost/uvod-u-emobilnost/ |  | 
+https://autocentarstojanovic.rs/emobilnost/baterija-i-bezbednost/ |  | 
+https://autocentarstojanovic.rs/automobili/redovno-odrzavanje-automobila/ |  | 
+https://autocentarstojanovic.rs/skoda-vozaci/skoda-dodatna-oprema/ |  | 
+https://autocentarstojanovic.rs/skoda-vozaci/zakazite-servis/ |  | 
+https://autocentarstojanovic.rs/skoda-vozaci/skoda-lifestyle/ |  | 
+https://autocentarstojanovic.rs/automobili/elroq/# | eMobilnost | eMobilnost
+https://clg.skoda-auto.com/api/link?bid=457&culture=sr-latn-CS&instanceName=SRB&pageGroup=Website&salesProgram=SRB&tool= |  | 
+https://autocentarstojanovic.rs/ponude/test-voznja/ |  | 
+https://autocentarstojanovic.rs/ponude/zahtev-za-ponudu/ |  | 
+https://autocentarstojanovic.rs/specijalne-ponude/ |  | 
+https://autocentarstojanovic.rs/cenovnici-i-katalozi/ |  | 
+https://autocentarstojanovic.rs/skoda-vozaci/zakazite-servis/ |  | 
+https://autocentarstojanovic.rs/emobilnost/uvod-u-emobilnost/ |  | 
+https://autocentarstojanovic.rs/emobilnost/baterija-i-bezbednost/ |  | 
+https://autocentarstojanovic.rs/emobilnost/uvod-u-emobilnost/ |  | 
+https://autocentarstojanovic.rs/emobilnost/baterija-i-bezbednost/ |  | 
+https://autocentarstojanovic.rs/emobilnost/saveti-i-trikovi/ |  | 
+https://autocentarstojanovic.rs/automobili/elroq/# | Škoda plus | Škoda plus
+https://autocentarstojanovic.rs/automobili/elroq/# | Kontakt | Kontakt
+https://clg.skoda-auto.com/api/link?bid=457&culture=sr-latn-CS&instanceName=SRB&pageGroup=Website&salesProgram=SRB&tool= |  | 
+https://autocentarstojanovic.rs/ponude/test-voznja/ |  | 
+https://autocentarstojanovic.rs/ponude/zahtev-za-ponudu/ |  | 
+https://autocentarstojanovic.rs/specijalne-ponude/ |  | 
+https://autocentarstojanovic.rs/cenovnici-i-katalozi/ |  | 
+https://autocentarstojanovic.rs/skoda-vozaci/zakazite-servis/ |  | 
+https://autocentarstojanovic.rs/emobilnost/uvod-u-emobilnost/ |  | 
+https://autocentarstojanovic.rs/emobilnost/baterija-i-bezbednost/ |  | 
+https://autocentarstojanovic.rs/o-nama/ |  | 
+https://autocentarstojanovic.rs/kontakt/ |  | 
+https://autocentarstojanovic.rs/kontakt/ | Kontakt | Automobili
+https://autocentarstojanovic.rs/ |  | Automobili
+https://autocentarstojanovic.rs/ |  | 
+https://clg.skoda-auto.com/api/link?bid=457&culture=sr-latn-CS&instanceName=SRB&pageGroup=Website&salesProgram=SRB&tool= |  | 
+https://autocentarstojanovic.rs/ponude/test-voznja/ |  | 
+https://autocentarstojanovic.rs/ponude/zahtev-za-ponudu/ |  | 
+https://autocentarstojanovic.rs/specijalne-ponude/ |  | 
+https://autocentarstojanovic.rs/cenovnici-i-katalozi/ |  | 
+https://autocentarstojanovic.rs/skoda-vozaci/zakazite-servis/ |  | 
+https://autocentarstojanovic.rs/emobilnost/uvod-u-emobilnost/ |  | 
+https://autocentarstojanovic.rs/emobilnost/baterija-i-bezbednost/ |  | 
+https://autocentarstojanovic.rs/automobili/epiq/ |  | 
+https://autocentarstojanovic.rs/automobili/peaq/ |  | 
+https://autocentarstojanovic.rs/automobili/elroq/ |  | 
+https://autocentarstojanovic.rs/automobili/enyaq/ |  | 
+https://autocentarstojanovic.rs/automobili/enyaq-coupe/ |  | 
+https://autocentarstojanovic.rs/automobili/kodiaq/ |  | 
+https://autocentarstojanovic.rs/automobili/superb/ |  | 
+https://autocentarstojanovic.rs/automobili/superb-combi/ |  | 
+https://autocentarstojanovic.rs/automobili/octavia/ |  | 
+https://autocentarstojanovic.rs/automobili/octavia-combi/ |  | 
+https://autocentarstojanovic.rs/automobili/kamiq/ |  | 
+https://autocentarstojanovic.rs/automobili/scala/ |  | 
+https://autocentarstojanovic.rs/automobili/fabia/ |  | 
+https://autocentarstojanovic.rs/automobili/karoq/ |  | 
+https://autocentarstojanovic.rs/automobili/elroq/# |  | 
+https://clg.skoda-auto.com/api/link?bid=457&culture=sr-latn-CS&instanceName=SRB&pageGroup=Website&salesProgram=SRB&tool= |  | 
+https://autocentarstojanovic.rs/ponude/test-voznja/ |  | 
+https://autocentarstojanovic.rs/ponude/zahtev-za-ponudu/ |  | 
+https://autocentarstojanovic.rs/cenovnici-i-katalozi/ |  | 
+https://autocentarstojanovic.rs/skoda-vozaci/zakazite-servis/ |  | 
+https://autocentarstojanovic.rs/emobilnost/uvod-u-emobilnost/ |  | 
+https://autocentarstojanovic.rs/emobilnost/baterija-i-bezbednost/ |  | 
+https://autocentarstojanovic.rs/ponude/vozila-na-lageru/ |  | 
+https://autocentarstojanovic.rs/ponude/finansiranje/ |  | 
+https://autocentarstojanovic.rs/ponude/test-voznja/ |  | 
+https://autocentarstojanovic.rs/automobili/elroq/# |  | 
+https://clg.skoda-auto.com/api/link?bid=457&culture=sr-latn-CS&instanceName=SRB&pageGroup=Website&salesProgram=SRB&tool= |  | 
+https://autocentarstojanovic.rs/ponude/test-voznja/ |  | 
+https://autocentarstojanovic.rs/ponude/zahtev-za-ponudu/ |  | 
+https://autocentarstojanovic.rs/cenovnici-i-katalozi/ |  | 
+https://autocentarstojanovic.rs/skoda-vozaci/zakazite-servis/ |  | 
+https://autocentarstojanovic.rs/emobilnost/uvod-u-emobilnost/ |  | 
+https://autocentarstojanovic.rs/emobilnost/baterija-i-bezbednost/ |  | 
+https://autocentarstojanovic.rs/automobili/redovno-odrzavanje-automobila/ |  | 
+https://autocentarstojanovic.rs/skoda-vozaci/skoda-dodatna-oprema/ |  | 
+https://autocentarstojanovic.rs/skoda-vozaci/zakazite-servis/ |  | 
+https://autocentarstojanovic.rs/skoda-vozaci/skoda-lifestyle/ |  | 
+https://autocentarstojanovic.rs/automobili/elroq/# |  | 
+https://clg.skoda-auto.com/api/link?bid=457&culture=sr-latn-CS&instanceName=SRB&pageGroup=Website&salesProgram=SRB&tool= |  | 
+https://autocentarstojanovic.rs/ponude/test-voznja/ |  | 
+https://autocentarstojanovic.rs/ponude/zahtev-za-ponudu/ |  | 
+https://autocentarstojanovic.rs/specijalne-ponude/ |  | 
+https://autocentarstojanovic.rs/cenovnici-i-katalozi/ |  | 
+https://autocentarstojanovic.rs/skoda-vozaci/zakazite-servis/ |  | 
+https://autocentarstojanovic.rs/emobilnost/uvod-u-emobilnost/ |  | 
+https://autocentarstojanovic.rs/emobilnost/baterija-i-bezbednost/ |  | 
+https://autocentarstojanovic.rs/emobilnost/uvod-u-emobilnost/ |  | 
+https://autocentarstojanovic.rs/emobilnost/baterija-i-bezbednost/ |  | 
+https://autocentarstojanovic.rs/emobilnost/saveti-i-trikovi/ |  | 
+https://autocentarstojanovic.rs/automobili/elroq/# |  | 
+https://autocentarstojanovic.rs/automobili/elroq/# |  | 
+https://clg.skoda-auto.com/api/link?bid=457&culture=sr-latn-CS&instanceName=SRB&pageGroup=Website&salesProgram=SRB&tool= |  | 
+https://autocentarstojanovic.rs/ponude/test-voznja/ |  | 
+https://autocentarstojanovic.rs/ponude/zahtev-za-ponudu/ |  | 
+https://autocentarstojanovic.rs/specijalne-ponude/ |  | 
+https://autocentarstojanovic.rs/cenovnici-i-katalozi/ |  | 
+https://autocentarstojanovic.rs/skoda-vozaci/zakazite-servis/ |  | 
+https://autocentarstojanovic.rs/emobilnost/uvod-u-emobilnost/ |  | 
+https://autocentarstojanovic.rs/emobilnost/baterija-i-bezbednost/ |  | 
+https://autocentarstojanovic.rs/o-nama/ |  | 
+https://autocentarstojanovic.rs/kontakt/ |  | 
+https://autocentarstojanovic.rs/kontakt/ |  | Automobili
+https://autocentarstojanovic.rs/ | Početna | 
+https://autocentarstojanovic.rs/automobili/ | Automobili | 
+https://cc.skoda-auto.com/srb/sr-Latn-CS/ | Konfigurator automobila | Automobili
+https://autocentarstojanovic.rs/ | Početna | 
+https://autocentarstojanovic.rs/automobili/ | Automobili | 
+https://cc.skoda-auto.com/srb/sr-Latn-CS/ | Konfigurator automobila | Automobili
+https://cc.skoda-auto.com/srb/sr-latn-CS/start-configuration?mbvCode=PYL&modelcode=PY&pagegroup=Website&salesprogram=SRB | Konfigurator | Energičan električni automobil
+https://autocentarstojanovic.rs/ponude/test-voznja/ | Test vožnja | Energičan električni automobil
+https://autocentarstojanovic.rs/automobili/elroq/# | Više | Tehnologija koja olakšava svakodnevnicu
+https://autocentarstojanovic.rs/automobili/elroq/# | Više | Za Škoda dizajn počinje nova era
+https://autocentarstojanovic.rs/automobili/elroq/# | Više | Nije samo pogon ekološki
+https://autocentarstojanovic.rs/automobili/elroq/# | Više | Potpuno nova dimenzija udobnosti putovanja
+https://autocentarstojanovic.rs/automobili/elroq/# | Više | Sigurnost na koju možete da računate
+https://autocentarstojanovic.rs/automobili/elroq/# | Više | Tehnologija koja olakšava svakodnevnicu
+https://autocentarstojanovic.rs/automobili/elroq/# | Više | Za Škoda dizajn počinje nova era
+https://autocentarstojanovic.rs/automobili/elroq/# | Više | Travel Assist preuzima delimičnu kontrolu nad automobilom kako bi olakšao vožnju.
+https://autocentarstojanovic.rs/automobili/elroq/# | Više | Parkiranje nikada nije bilo lakše. Samo pritisnite dugme ili upotrebite pametni telefon.
+https://autocentarstojanovic.rs/automobili/elroq/# | Više | Najsavremeniji sistemi za sigurnost tokom putovanja.
+https://autocentarstojanovic.rs/automobili/elroq/# | Više | Najsavremenije LED osvetljenje pruža odlične performanse i korisne bezbednosne funkcije.
+https://autocentarstojanovic.rs/automobili/elroq/# | Više | Povezani i tokom vožnje
+https://autocentarstojanovic.rs/automobili/elroq/# | Više | Ekološki kišobran u vozačevim vratima
+https://autocentarstojanovic.rs/automobili/elroq/# | Više | Mesto za odlaganje za putnike pozadi
+https://autocentarstojanovic.rs/automobili/elroq/# | Više | Džepovi za mobilni telefon
+https://autocentarstojanovic.rs/automobili/elroq/# | Više | Ambijentalno osvetljenje
+https://autocentarstojanovic.rs/automobili/elroq/# | Više | Digitalni kokpit
+https://autocentarstojanovic.rs/automobili/elroq/# | Više | Vrata prtljažnika sa virtuelnom pedalom
+https://autocentarstojanovic.rs/automobili/elroq/# | Više | KESSY Advanced
+https://autocentarstojanovic.rs/automobili/elroq/# | Više | Elektro-sklopiva kuka za vuču
+https://autocentarstojanovic.rs/automobili/elroq/# | Više | Grejanje volana
+https://autocentarstojanovic.rs/automobili/elroq/# | Više | Naslon za ruke sa dva držača za čaše
+https://autocentarstojanovic.rs/automobili/elroq/# | Više | Dva zadnja USB-C porta
+https://autocentarstojanovic.rs/automobili/elroq/# | Više | Ekološki kišobran u vozačevim vratima
+https://autocentarstojanovic.rs/automobili/elroq/# | Više | Kabl za punjenje uredno na svom mestu
+https://autocentarstojanovic.rs/automobili/elroq/# | Više | Elementi za fiksiranje stvari
+https://autocentarstojanovic.rs/automobili/elroq/# | Više | Srednji položaj police
+https://autocentarstojanovic.rs/automobili/elroq/# | Više | Mesta za odlaganje
+https://autocentarstojanovic.rs/wp-content/uploads/2026/06/Elroq.pdf | Preuzmi | Elroq
+https://autocentarstojanovic.rs/wp-content/uploads/2026/06/Elroq-Sportline.pdf | Preuzmi | Elroq Sportline
+https://autocentarstojanovic.rs/wp-content/uploads/2026/06/Elroq-RS.pdf | Preuzmi | Elroq RS
+https://autocentarstojanovic.rs/wp-content/uploads/2026/04/Elroq_katalog-SRB_WEB.pdf | Preuzmi | Elroq katalog
+https://autocentarstojanovic.rs/wp-content/uploads/2026/04/Enyaq-katalog-dodatna-oprema.pdf | Preuzmi | Elroq katalog dodatne opreme
+https://autocentarstojanovic.rs/automobili/enyaq/ | Previous  Enyaq | Energičan električni automobil
+https://autocentarstojanovic.rs/automobili/peaq/ | Next   Peaq | Energičan električni automobil
+tel:+381116557640 | +381 11 655 76 40 | Kontakt za pomoć
+https://autocentarstojanovic.rs/automobili/elroq/ | office@acs45.rs | Email
+https://autocentarstojanovic.rs/kontakt/ | Kontakt formular | Kontakt za pomoć
+https://www.facebook.com/acstojanovic/ | Facebook | Kontakt za pomoć
+https://www.instagram.com/acstojanovic/ | Instagram | Kontakt za pomoć
+https://www.youtube.com/user/acstojanovic | Youtube | Kontakt za pomoć
+https://autocentarstojanovic.rs/cenovnici-i-katalozi/ | ŠKODA Cenovnici | Pogledajte i sledeće
+https://autocentarstojanovic.rs/ponude/test-voznja/ | Test vožnja | Pogledajte i sledeće
+https://cc.skoda-auto.com/srb/sr-Latn-CS/ | ŠKODA Konfigurator | Pogledajte i sledeće
+https://autocentarstojanovic.rs/ponude/vozila-na-lageru/ | Vozila na lageru | Pogledajte i sledeće
+https://apps.apple.com/gb/app/skoda-connect/id1161648654 |  | Pogledajte i sledeće
+https://play.google.com/store/apps/details?id=cz.skodaauto.connect&hl=en |  | Pogledajte i sledeće
+https://autocentarstojanovic.rs/automobili/fabia/ | Fabia | ŠKODA AUTOMOBILI
+https://autocentarstojanovic.rs/automobili/scala/ | Scala | ŠKODA AUTOMOBILI
+https://autocentarstojanovic.rs/automobili/elroq/ | Elroq | ŠKODA AUTOMOBILI
+https://autocentarstojanovic.rs/automobili/enyaq/ | Enyaq | ŠKODA AUTOMOBILI
+https://autocentarstojanovic.rs/automobili/enyaq-coupe/ | Enyaq Coupe | ŠKODA AUTOMOBILI
+https://autocentarstojanovic.rs/automobili/kamiq/ | Kamiq | ŠKODA AUTOMOBILI
+https://autocentarstojanovic.rs/automobili/karoq/ | Karoq | ŠKODA AUTOMOBILI
+https://autocentarstojanovic.rs/automobili/kodiaq/ | Kodiaq | ŠKODA AUTOMOBILI
+https://autocentarstojanovic.rs/automobili/superb/ | Superb | ŠKODA AUTOMOBILI
+https://autocentarstojanovic.rs/automobili/superb-combi/ | Superb Combi | ŠKODA AUTOMOBILI
+https://autocentarstojanovic.rs/automobili/octavia/ | Octavia | ŠKODA AUTOMOBILI
+https://autocentarstojanovic.rs/automobili/octavia-combi/ | Octavia Combi | ŠKODA AUTOMOBILI
+https://cc.skoda-auto.com/srb/sr-Latn-CS/ | Konfigurator automobila | PONUDE
+https://autocentarstojanovic.rs/ponude/test-voznja/ | Zakaži test vožnju | PONUDE
+https://autocentarstojanovic.rs/ponude/vozila-na-lageru/ | Vozila na lageru | PONUDE
+https://autocentarstojanovic.rs/ponude/finansiranje/ | Finansiranje | PONUDE
+https://autocentarstojanovic.rs/cenovnici-i-katalozi/ | Cenovnici i katalozi | PONUDE
+https://autocentarstojanovic.rs/specijalne-ponude/ | Specijalne ponude | PONUDE
+https://autocentarstojanovic.rs/skoda-vozaci/skoda-redovno-odrzavanje/ | Škoda servis | ŠKODA VOZAČI
+https://autocentarstojanovic.rs/skoda-vozaci/skoda-dodatna-oprema/ | Škoda dodatna oprema | ŠKODA VOZAČI
+https://autocentarstojanovic.rs/skoda-vozaci/skoda-lifestyle/ | Škoda Lifestyle | ŠKODA VOZAČI
+https://autocentarstojanovic.rs/emobilnost/saveti-i-trikovi/ | Saveti i trikovi | ŠKODA VOZAČI
+https://autocentarstojanovic.rs/emobilnost/baterija-i-bezbednost/ | Bezbednost | ŠKODA VOZAČI
+https://autocentarstojanovic.rs/emobilnost/uvod-u-emobilnost/ | eMobilnost | ŠKODA VOZAČI
+https://autocentarstojanovic.rs/o-nama/ | O nama | KONTAKT
+https://autocentarstojanovic.rs/vesti/ | Vesti | KONTAKT
+https://autocentarstojanovic.rs/galerija/ | Galerija | KONTAKT
+tel:+381%2011%20655%2076%2040 | +381 11 655 76 40 | KONTAKT INFORMACIJE
+tel:+381%2011%20655%2076%2041 | +381 11 655 76 41 | KONTAKT INFORMACIJE
+http://www.skoda-connect.com/ | http://www.skoda-connect.com | IZJAVA O ODRICANJU OD ODGOVORNOSTI
+https://autocentarstojanovic.rs/licni-podaci/ | Lični podaci | 2026 © ŠKODA AC Stojanović
+https://autocentarstojanovic.rs/privacy-policy/ | Politika privatnosti | 2026 © ŠKODA AC Stojanović
+https://autocentarstojanovic.rs/kolacici/ | Kolačić | 2026 © ŠKODA AC Stojanović
+https://mondaymorning.digital/ | Design and Development by Monday Morning | 2026 © ŠKODA AC Stojanović
+https://cookieadmin.net/?utm_source=wpplugin&utm_medium=footer | Powered by | Automobili
+https://cookieadmin.net/?utm_source=wpplugin&utm_medium=footer | Powered by .a{fill:#001d39}.b{fill:#985e23} | Personalize Your Cookie Preferences
+https://autocentarstojanovic.rs/automobili/elroq/ | Accessibility statement | Hide
+https://go.elementor.com/acc-wp-dash-footer-main?utm_source=autocentarstojanovic.rs | Ally by Elementor | Hide
+
+====================================================================================================
+https://www.intersrem.co.rs/elroq/
+[html, 1678 znakova]
+Automobili
+ 
+Vozila na Lageru
+ 
+Cenovnici i Katalozi
+ 
+Kontakti
+ZAKAŽI TEST VOŽNJU
+Elroq
+
+Otkrivamo nove destinacije
+
+Konfigurator
+Test vožnja
+Od
+1
+39.000,00 EUR
+Cenovnik
+1
+
+Cena od na početnom baneru model stranice označava trenutnu početnu punu cenu za najniži paket opreme konkretnog Škoda modela i prikazana je u EUR. U segmentu izbor opreme cena od označava trenutnu početnu punu cenu za dostupne
+pakete opreme za konkretan Škoda model i prikazane su u EUR. Već od cena na promo banerima na naslovnoj strani označava trenutnu promo cenu za određenu verziju Škoda modela i prikazana je u EUR. Zadržavamo pravo izmene cena i
+specifikacija opreme bez prethodne najave. Za konačnu cenu vozila kontaktirajte naše prodajne savetnike. Plaćanje je u dinarskoj protivvrednosti po srednjem kursu Narodne Banke Srbije za devize na dan plaćanja. U cenu vozila je uračunata carina,
+carinske dažbine, svi zavisni troškovi i PDV, do skladišta prodavca. U cenu nije uračunata dodatna oprema.
+
+Dizajn
+Eksterijer
+Enterijer
+Previous
+Next
+Istražite model
+
+Izaberite boju
+
+Konfigurator
+Dimenzije
+Cenovnik Elroq
+Cenovnik Elroq
+
+Kontakt za pomoc
+
++381 21 6851 800
+
+Kontakt servis
+
++381 21 6851 814
+
+Prodaja
+
++381 62 251 924
+
+Email
+
+nebojsa.ivkovic@intersrem.co.rs
+
+Email
+
+finansije@intersrem.co.rs
+
+Pogledajte i sledeće
+
+ŠKODA Konfigurator
+ŠKODA Partneri
+ŠKODA Uputstva
+Test vožnja
+
+POGLEDAJTE SVE AUTOMOBILE
+
+Fabia
+Scala
+Kamiq
+Superb
+Superb COMBI
+Octavia
+Octavia COMBI
+Kodiaq
+Karoq
+Enyaq
+Enyaq Coupe
+
+PONUDE
+
+KONFIGURATOR AUTOMOBILA
+TEST VOŽNJA
+ŠKODA PARTNERI
+
+KONTAKTI
+
+KONTAKTI
+ŠKODA PARTNERI
+VOZILA NA LAGERU
+Kontakt
+Cenovnici i katalozi
+
+IZJAVA O ODRICANJU OD ODGOVORNOSTI
+
+2025 AC Intersrem
+
+--- linkovi (href | tekst | naslov kartice) ---
+https://www.intersrem.co.rs/ |  | 
+https://www.intersrem.co.rs/automobili/ | Automobili | 
+https://www.intersrem.co.rs/shop/ | Vozila na Lageru | 
+https://www.intersrem.co.rs/cenovnici-i-katalozi/ | Cenovnici i Katalozi | 
+https://www.intersrem.co.rs/kontakti/ | Kontakti | 
+https://www.intersrem.co.rs/test-voznja/ | ZAKAŽI TEST VOŽNJU | 
+https://www.intersrem.co.rs/elroq/# |  | 
+https://cc.skoda-auto.com/srb/sr-Latn-CS/ | Konfigurator | Elroq
+mailto:test@intersrem.co.rs | Test vožnja | Elroq
+https://www.intersrem.co.rs/cenovnici-i-katalozi/ | Cenovnik | Od 1 39.000,00 EUR
+https://cc.skoda-auto.com/srb/sr-Latn-CS/ | Konfigurator | Izaberite boju
+tel:+381 21 6851 800 | +381 21 6851 800 | Kontakt za pomoc
+tel:+381 21 6851 814 | +381 21 6851 814 | Kontakt servis
+tel:+381 62 251 924 | +381 62 251 924 | Prodaja
+mailto:nebojsa.ivkovic@intersrem.co.rs | nebojsa.ivkovic@intersrem.co.rs | Email
+mailto:finansije@intersrem.co.rs | finansije@intersrem.co.rs | Email
+https://www.facebook.com/profile.php?id=100063092957354 |  | Kontakt za pomoc
+https://www.instagram.com/skoda_acintersrem/ |  | Kontakt za pomoc
+https://cc.skoda-auto.com/srb/sr-Latn-CS/ | ŠKODA Konfigurator | Pogledajte i sledeće
+https://www.skoda-auto.rs/apps/retailers/ | ŠKODA Partneri | Pogledajte i sledeće
+https://www.skoda-auto.rs/apps/manuals/Models | ŠKODA Uputstva | Pogledajte i sledeće
+https://www.intersrem.co.rs/test-voznja/ | Test vožnja | Pogledajte i sledeće
+https://www.intersrem.co.rs/fabia/ | Fabia | 
+https://www.intersrem.co.rs/scala/ | Scala | 
+https://www.intersrem.co.rs/kamiq/ | Kamiq | 
+https://www.intersrem.co.rs/superb/ | Superb | 
+https://www.intersrem.co.rs/superb-combi/ | Superb COMBI | 
+https://www.intersrem.co.rs/octavia/ | Octavia | 
+https://www.intersrem.co.rs/octavia-combi/ | Octavia COMBI | 
+https://www.intersrem.co.rs/kodiaq/ | Kodiaq | 
+https://www.intersrem.co.rs/karoq/ | Karoq | 
+https://www.intersrem.co.rs/enyaq-2/ | Enyaq | 
+https://www.intersrem.co.rs/enyaq/ | Enyaq Coupe | 
+https://cc.skoda-auto.com/srb/sr-Latn-CS/ | KONFIGURATOR AUTOMOBILA | 
+https://www.intersrem.co.rs/test-voznja/ | TEST VOŽNJA | 
+https://www.skoda-auto.rs/apps/retailers/ | ŠKODA PARTNERI | 
+https://www.intersrem.co.rs/kontakti/ | KONTAKTI | 
+https://www.skoda-auto.rs/apps/retailers | ŠKODA PARTNERI | 
+https://www.intersrem.co.rs/shop/ | VOZILA NA LAGERU | 
+https://www.intersrem.co.rs/kontakti/ | Kontakt | 
+https://www.intersrem.co.rs/cenovnici-i-katalozi/ | Cenovnici i katalozi | 
+
+====================================================================================================
+https://www.autohermes.rs
+[html, 1808 znakova]
+ 
+ 
+ŠKODA
+	
+Auto-Hermes
+	
+Novosti
+	
+Servis
+	
+Rezervni delovi
+	
+Tehnički pregled
+	
+Polovni automobili
+	
+Upoznajte Škodu
+Pozovite nas 065/5 220 268
+024/603 603
+Fabia
+Scala
+Octavia
+Superb
+Kamiq
+Karoq
+Kodiaq
+Enyaq
+Elroq
+Auto-Hermes
+Prodaja vozila sa lagera
+ 
+Škoda delovi - Webshop
+ 
+Škoda Enyaq
+Samouveren električni SUV
+ 
+Škoda Enyaq Coupe
+Elegantan električni SUV
+ 
+Škoda Kamiq FL
+Savršeni pratilac u svakodnevnoj vožnji
+ 
+Škoda bezbednost
+Upoznajte sisteme za bezbedniju vožnju
+ 
+Vozila sa lagera
+Cenovnik vozila
+ŠKODA delovi - Webshop
+Zakaži servis
+Zahtev za ponudu
+Polovni automobili
+ŠKODA konfigurator
+Servisne akcije
+ŠKODA Vesti
+E-mail obaveštenja
+Galerija iz Auto-Hermesa
+Proverite svoj auto
+Otkrijte specijalne ponude
+Škoda Enyaq
+Škoda Fabia
+Cenovnik
+Istražite Škoda Kamiq FL
+Cenovnik
+Istražite Škoda Scala FL
+Škoda Enyaq Coupe
+Škoda Karoq
+Škoda Kodiaq
+Novosti
+Octavia stiže sa novim full hibridnim pogonskim sklopom - Tokom 30 godina moderne istorije, Škoda Octavia nudila je izuzetno širok izbor pogonskih sklopova. Sada se ponudi pridružuje još jedana verzija, novi full hibrid. Ova elektrifikovana Octavia može da se kreće i isključivo na električni pogon, a pritom ne mora da se priključuje na punjač.
+ 
+Svetska premijera novog električnog modela Škoda Peaq - Novi Škoda vodeći model sa sedam sedišta predvodi ponudu potpuno električnih modela sa dometom od preko 640 kilometara
+ 
+Svetska premijera novog električnog modela Škoda Epiq - Škoda Auto je 19.5. 2026. u Cirihu predstavila novi električni model Škoda Epiq. Škoda Epiq je novi potpuno električni model brenda Škoda i početni model električnog portfolia kompanije.
+ 
+ 
+Facebook
+Postanite fan!
+ 
+YouTube
+Gledajte video klipove!
+AutoHermes
+Cenovnici
+AKCIJA - vozila na lageru
+Servisne AKCIJE
+Novosti
+O nama
+Kontakt
+ 
+© ŠKODA AUTO a.s.
+ 
+ 
+ 
+
+--- linkovi (href | tekst | naslov kartice) ---
+https://www.autohermes.rs/cenovnici/cenovnici.html | ŠKODA | 
+https://www.autohermes.rs/cenovnici/cenovnici.html | CENOVNICI | 
+https://www.autohermes.rs/akcija/akcije.html | AKCIJA - Vozila na lageru | 
+https://www.autohermes.rs/zahtev-za-ponudu/zahtev-za-ponudu.html | Zahtev za ponudu | 
+https://www.autohermes.rs/accessories/accessories.html | Škoda originalna dodatna oprema | 
+https://cc.skoda-auto.com/srb/sr-Latn-CS/ | Škoda konfigurator | 
+https://www.autohermes.rs/auto-hermes/o-nama.html | Auto-Hermes | 
+https://www.autohermes.rs/auto-hermes/servisne-akcije.html | Servisne AKCIJE | 
+https://www.autohermes.rs/auto-hermes/o-nama.html | O nama | 
+https://www.autohermes.rs/auto-hermes/delatnosti.html | Delatnosti | 
+https://www.autohermes.rs/auto-hermes/kontakt.html | Kontakt | 
+https://www.autohermes.rs/auto-hermes/galerija.html | Galerija | 
+https://www.autohermes.rs/auto-hermes/galerija-iz-autohermesa.html | Galerija - Iz Auto Hermesa | 
+https://www.autohermes.rs/auto-hermes/e-mail-obavestenja.html | E-mail obaveštenja | 
+https://www.autohermes.rs/novosti/novosti.html | Novosti | 
+https://www.autohermes.rs/servis/servis.html | Servis | 
+https://www.autohermes.rs/servis/servis.html | Servis | 
+https://www.autohermes.rs/servis/prijava-za-servis.html | Prijava za servis | 
+https://www.autohermes.rs/rezervni-delovi/rezervni-delovi.html | Rezervni delovi | 
+https://www.autohermes.rs/rezervni-delovi/rezervni-delovi.html | Rezervni delovi | 
+https://www.autohermes.rs/rezervni-delovi/dodatna-oprema.html | Dodatna oprema | 
+https://www.autohermes.rs/tehnicki-pregled/tehnicki-pregled.html | Tehnički pregled | 
+https://www.autohermes.rs/tehnicki-pregled/tehnicki-pregled.html | Tehnički pregled | 
+https://www.autohermes.rs/tehnicki-pregled/cenovnik-tehnickog-pregleda.html | Cenovnik tehničkog pregleda | 
+https://www.autohermes.rs/polovni-automobili/polovni-automobili.html | Polovni automobili | 
+https://www.autohermes.rs/polovni-automobili/polovni-automobili.html | Prodaja polovnih automobila | 
+https://www.autohermes.rs/experience/global/global.html | Upoznajte Škodu | 
+https://www.autohermes.rs/experience/global/global.html | ŠKODA AUTO Global | 
+https://www.autohermes.rs/experience/concepts/concepts.html | ŠKODA koncept vozila | 
+https://www.autohermes.rs/experience/product-features/product-features.html | Moderna tehnologija | 
+https://www.autohermes.rs/experience/connect/connect.html | ŠKODA Connect | 
+https://www.autohermes.rs/experience/mobile-apps/mobile-apps.html | Mobile Apps - Aplikacije za mobilne uređaje | 
+https://www.autohermes.rs/experience/environment/environment.html | Okruženje | 
+https://www.autohermes.rs/experience/motorsport/motorsport.html | Motorsport | 
+https://www.autohermes.rs/experience/owners-manuals/owners-manuals.html | ŠKODA uputstva za upotrebu | 
+https://www.autohermes.rs/experience/events/events.html | Događaji & Sajmovi | 
+https://www.autohermes.rs/experience/istorija/istorija.html | Istorija | 
+https://www.autohermes.rs/experience/logo-kompanije/logo-kompanije.html | Logo kompanije | 
+https://www.autohermes.rs/experience/stari-modeli/stari-modeli.html | Stari modeli | 
+https://www.autohermes.rs/experience/nasledje/index.html | Naše nasleđe | 
+https://www.autohermes.rs/index.html |  | Fabia
+https://www.autohermes.rs/#mmenu |  | Fabia
+tel:0655220268 |  | Fabia
+https://www.autohermes.rs/skoda/fabia/fabia/index.html | Fabia | Fabia
+https://www.autohermes.rs/skoda/fabia/fabia/index.html | Fabia | Fabia
+https://www.autohermes.rs/skoda/fabia/fabia/index.html |  | Fabia
+https://www.autohermes.rs/skoda/fabia/fabia/index.html | Stranica modela | Fabia
+https://www.autohermes.rs/skoda/fabia/combi/index.html |  | Fabia Combi
+https://www.autohermes.rs/skoda/fabia/combi/index.html | Stranica modela | Fabia Combi
+https://www.autohermes.rs/skoda/scala/scala/index.html | Scala | Scala
+https://www.autohermes.rs/skoda/scala/scala/index.html | Scala | Scala
+https://www.autohermes.rs/skoda/scala/scala/index.html |  | Scala
+https://www.autohermes.rs/skoda/scala/scala/index.html | Stranica modela | Scala
+https://www.autohermes.rs/skoda/nova-octavia/index.html | Octavia | Octavia
+https://www.autohermes.rs/skoda/nova-octavia/index.html | Octavia | Octavia
+https://www.autohermes.rs/skoda/nova-octavia/index.html |  | Octavia
+https://www.autohermes.rs/skoda/nova-octavia/index.html | Stranica modela | Octavia
+https://www.autohermes.rs/skoda/superb/index.html | Superb | Superb
+https://www.autohermes.rs/skoda/superb/index.html | Superb | Superb
+https://www.autohermes.rs/skoda/superb/index.html |  | Superb
+https://www.autohermes.rs/skoda/superb/index.html | Stranica modela | Superb
+https://www.autohermes.rs/skoda/kamiq/kamiq/index.html | Kamiq | Kamiq
+https://www.autohermes.rs/skoda/kamiq/kamiq/index.html | Kamiq | Kamiq
+https://www.autohermes.rs/skoda/kamiq/kamiq/index.html |  | Kamiq
+https://www.autohermes.rs/skoda/kamiq/kamiq/index.html | Stranica modela | Kamiq
+https://www.autohermes.rs/skoda/karoq/karoq/index.html | Karoq | Karoq
+https://www.autohermes.rs/skoda/karoq/karoq/index.html | Karoq | Karoq
+https://www.autohermes.rs/skoda/karoq/karoq/index.html |  | Karoq
+https://www.autohermes.rs/skoda/karoq/karoq/index.html | Stranica modela | Karoq
+https://www.autohermes.rs/skoda/kodiaq/kodiaq/index.html | Kodiaq | Kodiaq
+https://www.autohermes.rs/skoda/kodiaq/kodiaq/index.html | Kodiaq | Kodiaq
+https://www.autohermes.rs/skoda/kodiaq/kodiaq/index.html |  | Kodiaq
+https://www.autohermes.rs/skoda/kodiaq/kodiaq/index.html | Stranica modela | Kodiaq
+https://www.autohermes.rs/skoda/enyaq/enyaq/index.html | Enyaq | Enyaq
+https://www.autohermes.rs/skoda/enyaq/enyaq/index.html | Enyaq | Enyaq
+https://www.autohermes.rs/skoda/enyaq/enyaq/index.html |  | Enyaq
+https://www.autohermes.rs/skoda/enyaq/enyaq/index.html | Stranica modela | Enyaq
+https://www.autohermes.rs/skoda/elroq/index.html | Elroq | Elroq
+https://www.autohermes.rs/skoda/elroq/index.html | Elroq | Elroq
+https://www.autohermes.rs/skoda/elroq/index.html |  | Elroq
+https://www.autohermes.rs/skoda/elroq/index.html | Stranica modela | Elroq
+https://www.autohermes.rs/akcija/akcije.html |  | Prodaja vozila sa lagera
+https://webshop.autohermes.rs/ |  | Škoda delovi - Webshop
+https://www.autohermes.rs/skoda/enyaq/enyaq/index.html |  | Škoda Enyaq
+https://www.autohermes.rs/skoda/enyaq/enyaq-coupe/index.html |  | Škoda Enyaq Coupe
+https://www.autohermes.rs/skoda/kamiq/kamiq/index.html |  | Škoda Kamiq FL
+https://www.autohermes.rs/experience/skoda-bezbednost/index.html |  | Škoda bezbednost
+https://www.autohermes.rs/akcija/akcije.html | Vozila sa lagera | Otkrijte specijalne ponude
+https://www.autohermes.rs/cenovnici/cenovnici.html | Cenovnik vozila | Otkrijte specijalne ponude
+https://webshop.autohermes.rs/ | ŠKODA delovi - Webshop | Otkrijte specijalne ponude
+https://www.autohermes.rs/servis/prijava-za-servis.html | Zakaži servis | Otkrijte specijalne ponude
+https://www.autohermes.rs/zahtev-za-ponudu/zahtev-za-ponudu.html | Zahtev za ponudu | Otkrijte specijalne ponude
+https://www.autohermes.rs/polovni-automobili/polovni-automobili.html | Polovni automobili | Otkrijte specijalne ponude
+https://cc.skoda-auto.com/srb/sr-Latn-CS/ | ŠKODA konfigurator | Otkrijte specijalne ponude
+https://www.autohermes.rs/auto-hermes/servisne-akcije.html | Servisne akcije | Otkrijte specijalne ponude
+https://www.autohermes.rs/novosti/novosti.html | ŠKODA Vesti | Otkrijte specijalne ponude
+https://www.autohermes.rs/auto-hermes/e-mail-obavestenja.html | E-mail obaveštenja | Otkrijte specijalne ponude
+https://www.autohermes.rs/auto-hermes/galerija-iz-autohermesa.html | Galerija iz Auto-Hermesa | Otkrijte specijalne ponude
+https://www.autohermes.rs/informacije/informacije.html |  | Otkrijte specijalne ponude
+https://www.autohermes.rs/informacije/informacije.html | Proverite svoj auto | Otkrijte specijalne ponude
+https://www.autohermes.rs/skoda/enyaq/enyaq/enyaq.html | Škoda Enyaq | Škoda Enyaq
+https://www.autohermes.rs/skoda/fabia/fabia/index.html | Škoda Fabia | Škoda Fabia
+https://www.skoda-auto.rs/kontakti/cenovnik#kamiq-M27-8c77077a | Cenovnik Istražite Škoda Kamiq FL | Cenovnik
+https://www.skoda-auto.rs/kontakti/cenovnik#scala-M27-d80bbfef | Cenovnik Istražite Škoda Scala FL | Cenovnik
+https://www.autohermes.rs/skoda/enyaq/coupe/index.html | Škoda Enyaq Coupe | Škoda Enyaq Coupe
+https://www.autohermes.rs/skoda/karoq/karoq/index.html | Škoda Karoq | Škoda Karoq
+https://www.autohermes.rs/skoda/kodiaq/kodiaq/index.html | Škoda Kodiaq | Škoda Kodiaq
+https://www.autohermes.rs/novosti/novosti.html | Novosti | Otkrijte specijalne ponude
+https://www.autohermes.rs/novosti/octavia-stize-sa-novim-full-hibridnim-pogonskim-sklopom_287.html | Octavia stiže sa novim full hibridnim pogonskim sklopom | Novosti
+https://www.autohermes.rs/novosti/svetska-premijera-novog-elektricnog-modela-skoda-peaq_286.html | Svetska premijera novog električnog modela Škoda Peaq | Novosti
+https://www.autohermes.rs/novosti/svetska-premijera-novog-elektricnog-modela-skoda-epiq_285.html | Svetska premijera novog električnog modela Škoda Epiq | Novosti
+http://www.facebook.com/autohermes | Facebook Postanite fan! | Facebook
+http://www.youtube.com/watch?v=Igpk0hSJZBg | YouTube Gledajte video klipove! | YouTube
+https://www.autohermes.rs/cenovnici/cenovnici.html | Cenovnici | AutoHermes
+https://www.autohermes.rs/akcija/akcije.html | AKCIJA - vozila na lageru | AutoHermes
+https://www.autohermes.rs/auto-hermes/servisne-akcije.html | Servisne AKCIJE | AutoHermes
+https://www.autohermes.rs/novosti/novosti.html | Novosti | AutoHermes
+https://www.autohermes.rs/auto-hermes/o-nama.html | O nama | AutoHermes
+https://www.autohermes.rs/auto-hermes/kontakt.html | Kontakt | AutoHermes
+http://www.facebook.com/autohermes |  | AutoHermes
+http://www.youtube.com/watch?v=Igpk0hSJZBg |  | AutoHermes
+https://www.instagram.com/skoda_autohermes/ |  | AutoHermes
+https://www.autohermes.rs/index.html |  | Fabia
+https://www.autohermes.rs/#mmenu |  | Fabia
+tel:024753555 |  | Fabia
+https://www.autohermes.rs/cenovnici/cenovnici.html | CENOVNICI | Fabia
+https://www.autohermes.rs/akcija/akcije.html | AKCIJA - VOZILA NA LAGERU | Fabia
+https://www.autohermes.rs/auto-hermes/servisne-akcije.html | SERVISNE AKCIJE | Fabia
+https://www.autohermes.rs/cenovnici/cenovnici.html | CENOVNICI | 
+https://www.autohermes.rs/akcija/akcije.html | AKCIJA - Vozila na lageru | 
+https://www.autohermes.rs/zahtev-za-ponudu/zahtev-za-ponudu.html | Zahtev za ponudu | 
+https://www.autohermes.rs/accessories/accessories.html | Škoda originalna dodatna oprema | 
+http://skoda-cc.cloudapp.net/srb/srb/sr-latn-cs | Škoda konfigurator | 
+https://www.autohermes.rs/skoda/fabia/fabia/index.html | FABIA | 
+https://www.autohermes.rs/skoda/scala/scala/index.html | SCALA | 
+https://www.autohermes.rs/skoda/nova-octavia/index.html | OCTAVIA | 
+https://www.autohermes.rs/skoda/superb/index.html | SUPERB | 
+https://www.autohermes.rs/skoda/kamiq/kamiq/index.html | KAMIQ | 
+https://www.autohermes.rs/skoda/karoq/karoq/index.html | KAROQ | 
+https://www.autohermes.rs/skoda/kodiaq/kodiaq/index.html | KODIAQ | 
+https://www.autohermes.rs/skoda/enyaq/enyaq/index.html | ENYAQ | 
+https://www.autohermes.rs/skoda/elroq/index.html | ELROQ | 
+https://www.autohermes.rs/auto-hermes/servisne-akcije.html | Servisne AKCIJE | 
+https://www.autohermes.rs/auto-hermes/o-nama.html | O nama | 
+https://www.autohermes.rs/auto-hermes/delatnosti.html | Delatnosti | 
+https://www.autohermes.rs/auto-hermes/kontakt.html | Kontakt | 
+https://www.autohermes.rs/auto-hermes/galerija.html | Galerija | 
+https://www.autohermes.rs/auto-hermes/galerija-iz-autohermesa.html | Galerija - Iz Auto Hermesa | 
+https://www.autohermes.rs/auto-hermes/e-mail-obavestenja.html | E-mail obaveštenja | 
+https://www.autohermes.rs/novosti/novosti.html | Novosti | Fabia
+https://www.autohermes.rs/servis/servis.html | Servis | 
+https://www.autohermes.rs/servis/prijava-za-servis.html | Prijava za servis | 
+https://www.autohermes.rs/rezervni-delovi/rezervni-delovi.html | Rezervni delovi | 
+https://www.autohermes.rs/rezervni-delovi/dodatna-oprema.html | Dodatna oprema | 
+https://www.autohermes.rs/tehnicki-pregled/tehnicki-pregled.html | Tehnički pregled | 
+https://www.autohermes.rs/tehnicki-pregled/cenovnik-tehnickog-pregleda.html | Cenovnik tehničkog pregleda | 
+https://www.autohermes.rs/polovni-automobili/polovni-automobili.html | Polovni automobili | Fabia
+https://www.autohermes.rs/experience/global/global.html | ŠKODA AUTO Global | 
+https://www.autohermes.rs/experience/concepts/concepts.html | ŠKODA koncept vozila | 
+https://www.autohermes.rs/experience/product-features/product-features.html | Moderna tehnologija | 
+https://www.autohermes.rs/experience/connect/connect.html | ŠKODA Connect | 
+https://www.autohermes.rs/experience/mobile-apps/mobile-apps.html | Mobile Apps - Aplikacije za mobilne uređaje | 
+https://www.autohermes.rs/experience/environment/environment.html | Okruženje | 
+https://www.autohermes.rs/experience/motorsport/motorsport.html | Motorsport | 
+https://www.autohermes.rs/experience/owners-manuals/owners-manuals.html | ŠKODA uputstva za upotrebu | 
+https://www.autohermes.rs/experience/events/events.html | Događaji & Sajmovi | 
+https://www.autohermes.rs/experience/istorija/istorija.html | Istorija | 
+https://www.autohermes.rs/experience/logo-kompanije/logo-kompanije.html | Logo kompanije | 
+https://www.autohermes.rs/experience/stari-modeli/stari-modeli.html | Stari modeli | 
+https://www.autohermes.rs/experience/nasledje/index.html | Naše nasleđe | 
+
+====================================================================================================
+https://www.autohermes.rs/skoda/elroq/index.html
+[html, 8966 znakova]
+ 
+ 
+ŠKODA
+	
+Auto-Hermes
+	
+Novosti
+	
+Servis
+	
+Rezervni delovi
+	
+Tehnički pregled
+	
+Polovni automobili
+	
+Upoznajte Škodu
+Pozovite nas 065/5 220 268
+024/603 603
+Fabia
+Scala
+Octavia
+Superb
+Kamiq
+Karoq
+Kodiaq
+Enyaq
+Elroq
+ 
+ŠKODA Elroq
+Elroq
+
+Energičan električni automobil
+
+Radoznali kao električni Elroq
+Previous
+Energičan kao oblak
+
+Neometano putovanje za dometom preko 560 km. Kako bi osigurao da nijedna destinacija nije van domašaja, Elroq se može pohvaliti najsavremenijim tehnologijama, baterijom kapaciteta do 82 kWh i nizom aerodinamičkih karakteristika za maksimalan domet. Možete udobno putovati tokom svih godišnjih doba gde god vas putanja odvede.
+
+Energičan kao veverica
+
+Smestite sve sa lakoćom. Poput veverice koje vešto čuvaju svoja blaga, Elroq nudi izuzetan kapacitet za skladištenje. Sa prtljažnikom od 470 litara koji se može proširiti na impresivnih 1.580 litara sa sklopljenim zadnjim sedištima, ima mesta za sve što vam je potrebno, Unutra, pametna rešenja za skladištenje drže neophodne stvrari na dohvat ruke, osiguravajući da automobil ima dovoljno prostora.
+
+Energičan kao flamingo
+
+Stoji visoko sa povišenim razmakom od tla. Sednite u Elroq i, slično veličanstvenom flamingu, uživajte u uzvišenom pogledu na svet oko vas. Zahvaljujući višoj poziciji sedenja, ulazak i izlazak iz automobila nikada nije bio lakši. Sa povećanim klirensom od tla i opcionim pogonom 4x4, Elroq je spreman da vas odvede na nova i uzbudljiva mesta udobno i bezbedno.
+
+Eneričan kao Mesec
+
+Osvetlite put sa LED Matrix prednjim svetlima. Moderni farovi značajno poboljšavaju vidljivost kako noću, tako i tokom dana, obezbedujući bezbedno putovanje gde god da krenete. Prilagodljivi LED Matrix farovi pružaju maksimalnu udobnost na putovanjima, a sa funkcijom All-weather Light, možete bez obzira na vremenske prilike lako da savladate bilo koju prepreku.
+
+Energičan kao oblak
+
+Neometano putovanje za dometom preko 560 km. Kako bi osigurao da nijedna destinacija nije van domašaja, Elroq se može pohvaliti najsavremenijim tehnologijama, baterijom kapaciteta do 82 kWh i nizom aerodinamičkih karakteristika za maksimalan domet. Možete udobno putovati tokom svih godišnjih doba gde god vas putanja odvede.
+
+Energičan kao veverica
+
+Smestite sve sa lakoćom. Poput veverice koje vešto čuvaju svoja blaga, Elroq nudi izuzetan kapacitet za skladištenje. Sa prtljažnikom od 470 litara koji se može proširiti na impresivnih 1.580 litara sa sklopljenim zadnjim sedištima, ima mesta za sve što vam je potrebno, Unutra, pametna rešenja za skladištenje drže neophodne stvrari na dohvat ruke, osiguravajući da automobil ima dovoljno prostora.
+
+Next
+Neodoljiv Modern Solid dizajn
+Previous
+Svetla u obliku slova C sa dinamičkim indikatorima, poznata karakteristika Škoda automobila, ističu jedinstveni izgled.
+Elroq će vas očarati. Ovo je prvi Škoda model koji odražava potpuno novi Modern Solid dizajn stil.
+Prednji deo Tech-Deck Face, LED Matrix farovi i novi natpis na haubi će vas očarati na prvi pogled.
+Sa blago nagnutom linijom krova i aerodinamičnim točkovima, Elroq pruža koeficijent otpora od samo 0,26.
+Svakodnevni istraživači mogu da se raduju prtljažniku kapaciteta od 470 litara, koji može da se proširi do 1.580 litara.
+Svetla u obliku slova C sa dinamičkim indikatorima, poznata karakteristika Škoda automobila, ističu jedinstveni izgled.
+Elroq će vas očarati. Ovo je prvi Škoda model koji odražava potpuno novi Modern Solid dizajn stil.
+Next
+Enterijer koji podstiče
+avanturistički duh
+Previous
+Veliki prtljažni prostor i Simply Clever funkcije su tu da olakšaju svakodnevnicu.
+Otkrijte strast za istraživanjem u prostranoj kabini opremljenoj ekolopškim materijalima i najnovijom tehnologijom.
+Head-up displej sa AI funkcijom, digitalni kokpit i veliki centralni ekran unaprediće iskustvo u vožnji.
+Putovanje će biti užitak i za putnike pozadi, zahvaljujući velikom prostoru i grejanim sedištima.
+Veliki prtljažni prostor i Simply Clever funkcije su tu da olakšaju svakodnevnicu.
+Otkrijte strast za istraživanjem u prostranoj kabini opremljenoj ekolopškim materijalima i najnovijom tehnologijom.
+Next
+Bezbroj razloga da zavolite Elroq
+Previous
+Tehnologija koja olakšava svakodnevnicu
+
+Bez obzira da li se vozite urbanim mestima ili istražujete seoske puteve, Elroq najsavremenija tehnologija čini svakodnevnicu boljom, jednostavnijom, održivijom — jednostavno rečeno pametnijom.
+
+Za Škoda dizajn počinje nova era
+
+Elroq dolazi sa novim Modern Solid dizajn stilom. Funkcionalan model sa minimalistički jednostavnim dizajnom, zadržava prepoznatljive Škoda dizajn karakteristike. Kao rezultat toga, Elroq odiše autentičnošću i robusnošću.
+
+Nije samo pogon ekološki prihvatljiv
+
+Prostrana kabina puna najnovijih funkcija osvojiće vas tokom prve vožnje. Pored modernih tehnologija, sigurno ćete biti oduševljeni enterijer dizajn opcijama koje uključuju veliki broj detalja izrađenih od održivih materijala.
+
+Potpuno nova dimenzija udobnosti putovanja
+
+Drago nam je što ste zainteresovani za otkrivanje novih destinacija. Elroq će biti sa vama na svakom koraku, pružajući maksimalnu udobnost Uživajte u udobnim sedištima sa funkcijom za masažu, 3-zonskoj klimatizaciji i drugim funkcijama dizajniranim za vašu udobnost.
+
+Sigurnost na koju možete da računate
+
+Kada je u pitanju naših vozila, ništa ne prepuštamo slučaju. Brojni sistemi i asistencije čuvaju vašu bezbednost na svim putovanjima. Budite mirni znajući da vas u slučaju saobraćajne nezgode štite do devet vazdušnih jastuka i drugih bezbednosnih funkcija.
+
+Tehnologija koja olakšava svakodnevnicu
+
+Bez obzira da li se vozite urbanim mestima ili istražujete seoske puteve, Elroq najsavremenija tehnologija čini svakodnevnicu boljom, jednostavnijom, održivijom — jednostavno rečeno pametnijom.
+
+Za Škoda dizajn počinje nova era
+
+Elroq dolazi sa novim Modern Solid dizajn stilom. Funkcionalan model sa minimalistički jednostavnim dizajnom, zadržava prepoznatljive Škoda dizajn karakteristike. Kao rezultat toga, Elroq odiše autentičnošću i robusnošću.
+
+Next
+Elroq asistencije
+za podršku u vožnji
+Asistent za putovanja
+Lako parkiranje
+Asistent za bezbednost
+LED farovi
+Travel Assist preuzima delimičnu kontrolu nad automobilom kako bi olakšao vožnju.
+Povezani i tokom vožnje
+
+U današnjem digitalnom svetu normalno je uvek biti onlajn, pa zašto ne bi bio i vaš automobil. Uparite mobilni uredaj sa modelom Elroq, istražite mogućnosti za povezvanje i otključajte potpuno novi svet mogućnosti.
+
+Paketi prilagođeni
+vašim potrebama
+Previous
+Posebne opcije
+
+Pored navedenih paketa možete da birate izmedu niza samostalnih funkcija kako biste putovanje u Elroq automobilu učinili još boljim iskustvom.
+
+Smart
+
+Osnovni paket sa praktičnim funkcija koje će vam pomoći da svakodnevno istražujete nove horizonte.
+
+Clever
+
+Odlučite se za Clever paket da olakšate putovanje sa KESSY Advanced, Travel Assist 2.6 i drugim funkcijama koje će vam pružiti podršku gde god da krenete.
+
+Plus
+
+LED Matrix farovi i LED zadnja svetla sa dinamičkim indikatorima nisu jedini razlozi kojih će vam se svideti ovaj paket.
+
+Advanced
+
+Paket uključuje head-up displej sa proširenom realnošću, Area View pregled okruženja, CANTON Sound Sistem i mnoge druge napredne funkcije.
+
+Maxx
+
+Ako tražite vrhunsku udobnost na putovanju Maxx paket je odličan izbor, jer sadrži električno podesiva prednja memorijska sedišta sa funkcijom za masažu.
+
+Transport
+
+Kreirali smo Transpor paket tako da možete radoznalo da krenete u istraživanje i bez napora prevezete sve što vam je potrebno u realizaciji porodičnih avantura.
+
+Driver
+
+Prilagodljiva šasija, izbor režima vožnje i druge funkcije su dizajnirane da osiguraju da uživate u svakoj vožnji.
+
+Winter
+
+Zaboravite na struganje leda sa vetrobranskog stakla! Ugrejte sebe i sve svoje putnike na hladnim zimskim putovanjima.
+
+Posebne opcije
+
+Pored navedenih paketa možete da birate izmedu niza samostalnih funkcija kako biste putovanje u Elroq automobilu učinili još boljim iskustvom.
+
+Smart
+
+Osnovni paket sa praktičnim funkcija koje će vam pomoći da svakodnevno istražujete nove horizonte.
+
+Next
+Pametna podrška u vožnji
+Pametni detalji
+Pametna tehnologija
+Funkcije komfora
+Praktični prtljažnik
+Ekološki strugač za led
+Mesto za odlaganje za putnike pozadi
+Džepovi za mobilni telefon
+Ambijentalno osvetljenje
+Više prostora za prtljag
+Previous
+Veliki prtljažnik može lako da primi sve što želite da ponesete na svoja putovanja.
+Kada su nasloni zadnjih sedišta uspravni automobil ima 470 litara prtljažnog prostora za do pet putnika.
+Ako treba da prevezete veće predmete, jednostavno preklopite naslone u odnosu 60:40.
+Preklapanjem naslona zadnjih sedišta ukupni prtljažni prostor se povećava na 1.580 litara.
+Veliki prtljažnik može lako da primi sve što želite da ponesete na svoja putovanja.
+Kada su nasloni zadnjih sedišta uspravni automobil ima 470 litara prtljažnog prostora za do pet putnika.
+Next
+AutoHermes
+Cenovnici
+AKCIJA - vozila na lageru
+Servisne AKCIJE
+Novosti
+O nama
+Kontakt
+ 
+© ŠKODA AUTO a.s.
+ 
+ 
+ 
+
+--- linkovi (href | tekst | naslov kartice) ---
+https://www.autohermes.rs/cenovnici/cenovnici.html | ŠKODA | 
+https://www.autohermes.rs/cenovnici/cenovnici.html | CENOVNICI | 
+https://www.autohermes.rs/akcija/akcije.html | AKCIJA - Vozila na lageru | 
+https://www.autohermes.rs/zahtev-za-ponudu/zahtev-za-ponudu.html | Zahtev za ponudu | 
+https://www.autohermes.rs/accessories/accessories.html | Škoda originalna dodatna oprema | 
+https://cc.skoda-auto.com/srb/sr-Latn-CS/ | Škoda konfigurator | 
+https://www.autohermes.rs/auto-hermes/o-nama.html | Auto-Hermes | 
+https://www.autohermes.rs/auto-hermes/servisne-akcije.html | Servisne AKCIJE | 
+https://www.autohermes.rs/auto-hermes/o-nama.html | O nama | 
+https://www.autohermes.rs/auto-hermes/delatnosti.html | Delatnosti | 
+https://www.autohermes.rs/auto-hermes/kontakt.html | Kontakt | 
+https://www.autohermes.rs/auto-hermes/galerija.html | Galerija | 
+https://www.autohermes.rs/auto-hermes/galerija-iz-autohermesa.html | Galerija - Iz Auto Hermesa | 
+https://www.autohermes.rs/auto-hermes/e-mail-obavestenja.html | E-mail obaveštenja | 
+https://www.autohermes.rs/novosti/novosti.html | Novosti | 
+https://www.autohermes.rs/servis/servis.html | Servis | 
+https://www.autohermes.rs/servis/servis.html | Servis | 
+https://www.autohermes.rs/servis/prijava-za-servis.html | Prijava za servis | 
+https://www.autohermes.rs/rezervni-delovi/rezervni-delovi.html | Rezervni delovi | 
+https://www.autohermes.rs/rezervni-delovi/rezervni-delovi.html | Rezervni delovi | 
+https://www.autohermes.rs/rezervni-delovi/dodatna-oprema.html | Dodatna oprema | 
+https://www.autohermes.rs/tehnicki-pregled/tehnicki-pregled.html | Tehnički pregled | 
+https://www.autohermes.rs/tehnicki-pregled/tehnicki-pregled.html | Tehnički pregled | 
+https://www.autohermes.rs/tehnicki-pregled/cenovnik-tehnickog-pregleda.html | Cenovnik tehničkog pregleda | 
+https://www.autohermes.rs/polovni-automobili/polovni-automobili.html | Polovni automobili | 
+https://www.autohermes.rs/polovni-automobili/polovni-automobili.html | Prodaja polovnih automobila | 
+https://www.autohermes.rs/experience/global/global.html | Upoznajte Škodu | 
+https://www.autohermes.rs/experience/global/global.html | ŠKODA AUTO Global | 
+https://www.autohermes.rs/experience/concepts/concepts.html | ŠKODA koncept vozila | 
+https://www.autohermes.rs/experience/product-features/product-features.html | Moderna tehnologija | 
+https://www.autohermes.rs/experience/connect/connect.html | ŠKODA Connect | 
+https://www.autohermes.rs/experience/mobile-apps/mobile-apps.html | Mobile Apps - Aplikacije za mobilne uređaje | 
+https://www.autohermes.rs/experience/environment/environment.html | Okruženje | 
+https://www.autohermes.rs/experience/motorsport/motorsport.html | Motorsport | 
+https://www.autohermes.rs/experience/owners-manuals/owners-manuals.html | ŠKODA uputstva za upotrebu | 
+https://www.autohermes.rs/experience/events/events.html | Događaji & Sajmovi | 
+https://www.autohermes.rs/experience/istorija/istorija.html | Istorija | 
+https://www.autohermes.rs/experience/logo-kompanije/logo-kompanije.html | Logo kompanije | 
+https://www.autohermes.rs/experience/stari-modeli/stari-modeli.html | Stari modeli | 
+https://www.autohermes.rs/experience/nasledje/index.html | Naše nasleđe | 
+https://www.autohermes.rs/index.html |  | Fabia
+https://www.autohermes.rs/skoda/elroq/elroq/index.html#mmenu |  | Fabia
+tel:0655220268 |  | Fabia
+https://www.autohermes.rs/skoda/fabia/fabia/index.html | Fabia | Fabia
+https://www.autohermes.rs/skoda/fabia/fabia/index.html | Fabia | Fabia
+https://www.autohermes.rs/skoda/fabia/fabia/index.html |  | Fabia
+https://www.autohermes.rs/skoda/fabia/fabia/index.html | Stranica modela | Fabia
+https://www.autohermes.rs/skoda/fabia/combi/index.html |  | Fabia Combi
+https://www.autohermes.rs/skoda/fabia/combi/index.html | Stranica modela | Fabia Combi
+https://www.autohermes.rs/skoda/scala/scala/index.html | Scala | Scala
+https://www.autohermes.rs/skoda/scala/scala/index.html | Scala | Scala
+https://www.autohermes.rs/skoda/scala/scala/index.html |  | Scala
+https://www.autohermes.rs/skoda/scala/scala/index.html | Stranica modela | Scala
+https://www.autohermes.rs/skoda/nova-octavia/index.html | Octavia | Octavia
+https://www.autohermes.rs/skoda/nova-octavia/index.html | Octavia | Octavia
+https://www.autohermes.rs/skoda/nova-octavia/index.html |  | Octavia
+https://www.autohermes.rs/skoda/nova-octavia/index.html | Stranica modela | Octavia
+https://www.autohermes.rs/skoda/superb/index.html | Superb | Superb
+https://www.autohermes.rs/skoda/superb/index.html | Superb | Superb
+https://www.autohermes.rs/skoda/superb/index.html |  | Superb
+https://www.autohermes.rs/skoda/superb/index.html | Stranica modela | Superb
+https://www.autohermes.rs/skoda/kamiq/kamiq/index.html | Kamiq | Kamiq
+https://www.autohermes.rs/skoda/kamiq/kamiq/index.html | Kamiq | Kamiq
+https://www.autohermes.rs/skoda/kamiq/kamiq/index.html |  | Kamiq
+https://www.autohermes.rs/skoda/kamiq/kamiq/index.html | Stranica modela | Kamiq
+https://www.autohermes.rs/skoda/karoq/karoq/index.html | Karoq | Karoq
+https://www.autohermes.rs/skoda/karoq/karoq/index.html | Karoq | Karoq
+https://www.autohermes.rs/skoda/karoq/karoq/index.html |  | Karoq
+https://www.autohermes.rs/skoda/karoq/karoq/index.html | Stranica modela | Karoq
+https://www.autohermes.rs/skoda/kodiaq/kodiaq/index.html | Kodiaq | Kodiaq
+https://www.autohermes.rs/skoda/kodiaq/kodiaq/index.html | Kodiaq | Kodiaq
+https://www.autohermes.rs/skoda/kodiaq/kodiaq/index.html |  | Kodiaq
+https://www.autohermes.rs/skoda/kodiaq/kodiaq/index.html | Stranica modela | Kodiaq
+https://www.autohermes.rs/skoda/enyaq/enyaq/index.html | Enyaq | Enyaq
+https://www.autohermes.rs/skoda/enyaq/enyaq/index.html | Enyaq | Enyaq
+https://www.autohermes.rs/skoda/enyaq/enyaq/index.html |  | Enyaq
+https://www.autohermes.rs/skoda/enyaq/enyaq/index.html | Stranica modela | Enyaq
+https://www.autohermes.rs/skoda/elroq/index.html | Elroq | Elroq
+https://www.autohermes.rs/skoda/elroq/index.html | Elroq | Elroq
+https://www.autohermes.rs/skoda/elroq/index.html |  | Elroq
+https://www.autohermes.rs/skoda/elroq/index.html | Stranica modela | Elroq
+https://www.autohermes.rs/cenovnici/cenovnici.html | Cenovnici | AutoHermes
+https://www.autohermes.rs/akcija/akcije.html | AKCIJA - vozila na lageru | AutoHermes
+https://www.autohermes.rs/auto-hermes/servisne-akcije.html | Servisne AKCIJE | AutoHermes
+https://www.autohermes.rs/novosti/novosti.html | Novosti | AutoHermes
+https://www.autohermes.rs/auto-hermes/o-nama.html | O nama | AutoHermes
+https://www.autohermes.rs/auto-hermes/kontakt.html | Kontakt | AutoHermes
+http://www.facebook.com/autohermes |  | AutoHermes
+http://www.youtube.com/watch?v=Igpk0hSJZBg |  | AutoHermes
+https://www.instagram.com/skoda_autohermes/ |  | AutoHermes
+https://www.autohermes.rs/index.html |  | Fabia
+https://www.autohermes.rs/skoda/elroq/elroq/index.html#mmenu |  | Fabia
+tel:024753555 |  | Fabia
+https://www.autohermes.rs/cenovnici/cenovnici.html | CENOVNICI | Fabia
+https://www.autohermes.rs/akcija/akcije.html | AKCIJA - VOZILA NA LAGERU | Fabia
+https://www.autohermes.rs/auto-hermes/servisne-akcije.html | SERVISNE AKCIJE | Fabia
+https://www.autohermes.rs/cenovnici/cenovnici.html | CENOVNICI | 
+https://www.autohermes.rs/akcija/akcije.html | AKCIJA - Vozila na lageru | 
+https://www.autohermes.rs/zahtev-za-ponudu/zahtev-za-ponudu.html | Zahtev za ponudu | 
+https://www.autohermes.rs/accessories/accessories.html | Škoda originalna dodatna oprema | 
+http://skoda-cc.cloudapp.net/srb/srb/sr-latn-cs | Škoda konfigurator | 
+https://www.autohermes.rs/skoda/fabia/fabia/index.html | FABIA | 
+https://www.autohermes.rs/skoda/scala/scala/index.html | SCALA | 
+https://www.autohermes.rs/skoda/nova-octavia/index.html | OCTAVIA | 
+https://www.autohermes.rs/skoda/superb/index.html | SUPERB | 
+https://www.autohermes.rs/skoda/kamiq/kamiq/index.html | KAMIQ | 
+https://www.autohermes.rs/skoda/karoq/karoq/index.html | KAROQ | 
+https://www.autohermes.rs/skoda/kodiaq/kodiaq/index.html | KODIAQ | 
+https://www.autohermes.rs/skoda/enyaq/enyaq/index.html | ENYAQ | 
+https://www.autohermes.rs/skoda/elroq/index.html | ELROQ | 
+https://www.autohermes.rs/auto-hermes/servisne-akcije.html | Servisne AKCIJE | 
+https://www.autohermes.rs/auto-hermes/o-nama.html | O nama | 
+https://www.autohermes.rs/auto-hermes/delatnosti.html | Delatnosti | 
+https://www.autohermes.rs/auto-hermes/kontakt.html | Kontakt | 
+https://www.autohermes.rs/auto-hermes/galerija.html | Galerija | 
+https://www.autohermes.rs/auto-hermes/galerija-iz-autohermesa.html | Galerija - Iz Auto Hermesa | 
+https://www.autohermes.rs/auto-hermes/e-mail-obavestenja.html | E-mail obaveštenja | 
+https://www.autohermes.rs/novosti/novosti.html | Novosti | Fabia
+https://www.autohermes.rs/servis/servis.html | Servis | 
+https://www.autohermes.rs/servis/prijava-za-servis.html | Prijava za servis | 
+https://www.autohermes.rs/rezervni-delovi/rezervni-delovi.html | Rezervni delovi | 
+https://www.autohermes.rs/rezervni-delovi/dodatna-oprema.html | Dodatna oprema | 
+https://www.autohermes.rs/tehnicki-pregled/tehnicki-pregled.html | Tehnički pregled | 
+https://www.autohermes.rs/tehnicki-pregled/cenovnik-tehnickog-pregleda.html | Cenovnik tehničkog pregleda | 
+https://www.autohermes.rs/polovni-automobili/polovni-automobili.html | Polovni automobili | Fabia
+https://www.autohermes.rs/experience/global/global.html | ŠKODA AUTO Global | 
+https://www.autohermes.rs/experience/concepts/concepts.html | ŠKODA koncept vozila | 
+https://www.autohermes.rs/experience/product-features/product-features.html | Moderna tehnologija | 
+https://www.autohermes.rs/experience/connect/connect.html | ŠKODA Connect | 
+https://www.autohermes.rs/experience/mobile-apps/mobile-apps.html | Mobile Apps - Aplikacije za mobilne uređaje | 
+https://www.autohermes.rs/experience/environment/environment.html | Okruženje | 
+https://www.autohermes.rs/experience/motorsport/motorsport.html | Motorsport | 
+https://www.autohermes.rs/experience/owners-manuals/owners-manuals.html | ŠKODA uputstva za upotrebu | 
+https://www.autohermes.rs/experience/events/events.html | Događaji & Sajmovi | 
+https://www.autohermes.rs/experience/istorija/istorija.html | Istorija | 
+https://www.autohermes.rs/experience/logo-kompanije/logo-kompanije.html | Logo kompanije | 
+https://www.autohermes.rs/experience/stari-modeli/stari-modeli.html | Stari modeli | 
+https://www.autohermes.rs/experience/nasledje/index.html | Naše nasleđe | 
+
+====================================================================================================
+https://www.tomicauto034.rs
+[html, 1416 znakova]
+Automobili
+TOMIĆ AUTO 034
+SR
+Tomić auto 034, Kragujevac
+Ulica Gornjomilanovačka 82a, 34000 Kragujevac
+Cenovnici i katalozi
+Svi Škoda modeli
+SviPoslovniGradskiPorodičniSUVSportskiElektrični
+Fabia
+Karoq
+Enyaq
+Električni
+Enyaq Coupé
+Električni
+Novo
+Kamiq
+Novo
+Scala
+Novo
+Octavia FL
+Novo
+Octavia Combi FL
+Novo
+Superb
+Novo
+Superb Combi
+PHEV
+Novo
+Kodiaq
+PHEV
+Pogledajte sve automobile
+Najnovije vesti
+Poštovani kupci, pred vama je nova web prezentacija kompanije Tomić Auto 034
+1. april 2024.
+Nova web prezentacija u skladu sa Škoda standardom.
+	
+Više
+Sve vesti
+Istražite Škoda modele
+
+Nova Octavia FL
+
+Škoda Enyaq
+
+Škoda Fabia
+
+Škoda Kamiq FL
+
+Škoda Scala FL
+
+Novi Kodiaq
+
+Škoda Enyaq Coupe
+
+Email
+office@tomicauto034.rs
+Pogledajte i sledeće
+Škoda konfigurator
+Pronađite nas
+Škoda uputstva
+Test vožnja
+Škoda Connect
+Pogledajte sve automobile
+Elroq
+Fabia
+Karoq
+Enyaq
+Enyaq Coupé
+Kamiq
+Scala
+Octavia FL
+Octavia Combi FL
+Superb
+Superb Combi
+Kodiaq
+Ponude
+Konfigurator automobila
+Test vožnja
+Zahtev za zakazivanje servisa
+Polovna vozila
+Pronađite nas
+Škoda vozači
+Pronađite nas
+Cenovnici i katalozi
+Test vožnja
+Cenovnici i katalozi
+Škoda uputstva
+Zahtev za zakazivanje servisa
+Zahtev za žalbe i sugestije
+Kontakti
+Pronađite nas
+Polovna vozila
+Cenovnici i katalozi
+O kompaniji
+Kontakti
+Cenovnici i katalozi
+Izjava o odricanju od odgovornosti	
+©2025 Tomić Auto 034
+Lični podaci
+Politika privatnosti
+Pravni disclaimer
+Kolačić
+SR
+
+--- linkovi (href | tekst | naslov kartice) ---
+https://www.tomicauto034.rs/# |  | 
+https://www.tomicauto034.rs/index.php |  | 
+https://www.tomicauto034.rs/# | Automobili | 
+https://www.tomicauto034.rs/# | TOMIĆ AUTO 034 | 
+https://www.tomicauto034.rs/other/cenovnici | Cenovnici i katalozi | Tomić auto 034, Kragujevac
+https://www.tomicauto034.rs/models/range.php#activeRangeFilterKey=Business | Poslovni | Svi Škoda modeli
+https://www.tomicauto034.rs/models/range.php#activeRangeFilterKey=City | Gradski | Svi Škoda modeli
+https://www.tomicauto034.rs/models/range.php#activeRangeFilterKey=Family | Porodični | Svi Škoda modeli
+https://www.tomicauto034.rs/models/range.php#activeRangeFilterKey=Outdoor | SUV | Svi Škoda modeli
+https://www.tomicauto034.rs/models/range.php#activeRangeFilterKey=Sport | Sportski | Svi Škoda modeli
+https://www.tomicauto034.rs/models/range.php#activeRangeFilterKey=Electro | Električni | Svi Škoda modeli
+https://www.tomicauto034.rs/models/new-fabia/new-fabia.php | Fabia | 
+https://www.tomicauto034.rs/models/new-karoq/new-karoq.php | Karoq | 
+https://www.tomicauto034.rs/models/enyaq/enyaq.php | EnyaqElektrični | 
+https://www.tomicauto034.rs/models/enyaq/enyaq-coupe.php | Enyaq CoupéElektrični | 
+https://www.tomicauto034.rs/models/kamiq-fl/kamiq-fl.php | NovoKamiq | 
+https://www.tomicauto034.rs/models/scala-fl/scala-fl.php | NovoScala | 
+https://www.tomicauto034.rs/models/new-octavia/new-octavia.php | NovoOctavia FL | 
+https://www.tomicauto034.rs/models/new-octavia/new-octavia-combi.php | NovoOctavia Combi FL | 
+https://www.tomicauto034.rs/models/novi-superb/novi-superb.php | NovoSuperb | 
+https://www.tomicauto034.rs/models/novi-superb/novi-superb-combi.php | NovoSuperb CombiPHEV | 
+https://www.tomicauto034.rs/models/novi-kodiaq/novi-kodiaq.php | NovoKodiaqPHEV | 
+https://www.tomicauto034.rs/models/new-fabia/new-fabia.php | Fabia | 
+https://www.tomicauto034.rs/models/new-karoq/new-karoq.php | Karoq | 
+https://www.tomicauto034.rs/models/enyaq/enyaq.php | Enyaq Električni | 
+https://www.tomicauto034.rs/models/enyaq/enyaq-coupe.php | Enyaq Coupé Električni | 
+https://www.tomicauto034.rs/models/kamiq-fl/kamiq-fl.php | Novo Kamiq | 
+https://www.tomicauto034.rs/models/scala-fl/scala-fl.php | Novo Scala | 
+https://www.tomicauto034.rs/models/new-octavia/new-octavia.php | Novo Octavia FL | 
+https://www.tomicauto034.rs/models/new-octavia/new-octavia-combi.php | Novo Octavia Combi FL | 
+https://www.tomicauto034.rs/models/novi-superb/novi-superb.php | Novo Superb | 
+https://www.tomicauto034.rs/models/novi-superb/novi-superb-combi.php | Novo Superb Combi PHEV | 
+https://www.tomicauto034.rs/models/novi-kodiaq/novi-kodiaq.php | Novo Kodiaq PHEV | 
+https://www.tomicauto034.rs/models/range.php | Pogledajte sve automobile | Svi Škoda modeli
+https://www.tomicauto034.rs/ | Poštovani kupci, pred vama je nova web prezentacija kompanije Tomić Auto 034 | Poštovani kupci, pred vama je nova web prezentacija kompanije Tomić Auto 034
+https://www.tomicauto034.rs/news.php | Sve vesti | Najnovije vesti
+https://www.tomicauto034.rs/models/new-octavia/new-octavia.php | Nova Octavia FL | 
+https://www.tomicauto034.rs/models/enyaq/enyaq.php | Škoda Enyaq | 
+https://www.tomicauto034.rs/models/new-fabia/new-fabia.php | Škoda Fabia | 
+https://www.tomicauto034.rs/models/kamiq-fl/kamiq-fl.php | Škoda Kamiq FL | 
+https://www.tomicauto034.rs/models/scala-fl/scala-fl.php | Škoda Scala FL | 
+https://www.tomicauto034.rs/models/novi-kodiaq/novi-kodiaq.php | Novi Kodiaq | 
+https://www.tomicauto034.rs/models/enyaq/enyaq-coupe.php | Škoda Enyaq Coupe | 
+https://www.tomicauto034.rs/models/new-octavia/new-octavia | Nova Octavia FL | 
+https://www.tomicauto034.rs/models/enyaq/enyaq-coupe | Škoda Enyaq Coupe | 
+https://www.tomicauto034.rs/models/new-fabia/new-fabia | Škoda Fabia | 
+https://www.tomicauto034.rs/models/scala-fl/scala-fl.php | Škoda Scala FL | 
+https://www.tomicauto034.rs/models/kamiq-fl/kamiq-fl.php | Škoda Kamiq FL | 
+https://www.tomicauto034.rs/models/enyaq/enyaq | Škoda Enyaq | 
+https://www.tomicauto034.rs/models/novi-kodiaq/novi-kodiaq | Novi Kodiaq | 
+mailto:office@tomicauto034.rs |  | Email
+mailto:office@tomicauto034.rs | office@tomicauto034.rs | Email
+https://www.tomicauto034.rs/# |  | Email
+https://www.tomicauto034.rs/# |  | Email
+https://clg.skoda-auto.com/api/link?bid=457&culture=sr-latn-CS&instanceName=SRB&pageGroup=Website&salesProgram=SRB&tool= | Škoda konfigurator | Škoda konfigurator
+https://www.skoda-auto.rs/apps/retailers/dealer/457-28422 | Pronađite nas | Škoda konfigurator
+https://clg.skoda-auto.com/api/link?bid=457&culture=sr-latn-CS&instanceName=SRB&pageGroup=Website&salesProgram=SRB&tool= | Škoda uputstva | Škoda konfigurator
+https://clg.skoda-auto.com/api/link?bid=457&culture=sr-latn-CS&instanceName=SRB&pageGroup=Website&salesProgram=SRB&tool= | Test vožnja | Škoda konfigurator
+https://clg.skoda-auto.com/api/link?bid=457&culture=sr-latn-CS&instanceName=SRB&pageGroup=Website&salesProgram=SRB&tool= | Škoda Connect | Škoda konfigurator
+https://apps.apple.com/gb/app/skoda-connect/id1161648654 |  | Pogledajte i sledeće
+https://play.google.com/store/apps/details?id=cz.skodaauto.connect&hl=en |  | Pogledajte i sledeće
+https://www.tomicauto034.rs/models/range.php | Pogledajte sve automobile | 
+https://www.tomicauto034.rs/models/teaser/elroq.php | Elroq | 
+https://www.tomicauto034.rs/models/new-fabia/new-fabia.php | Fabia | 
+https://www.tomicauto034.rs/models/new-karoq/new-karoq.php | Karoq | 
+https://www.tomicauto034.rs/models/enyaq/enyaq.php | Enyaq | 
+https://www.tomicauto034.rs/models/enyaq/enyaq-coupe.php | Enyaq Coupé | 
+https://www.tomicauto034.rs/models/kamiq-fl/kamiq-fl.php | Kamiq | 
+https://www.tomicauto034.rs/models/scala-fl/scala-fl.php | Scala | 
+https://www.tomicauto034.rs/models/new-octavia/new-octavia.php | Octavia FL | 
+https://www.tomicauto034.rs/models/new-octavia/new-octavia-combi.php | Octavia Combi FL | 
+https://www.tomicauto034.rs/models/novi-superb/novi-superb.php | Superb | 
+https://www.tomicauto034.rs/models/novi-superb/novi-superb-combi.php | Superb Combi | 
+https://www.tomicauto034.rs/models/novi-kodiaq/novi-kodiaq.php | Kodiaq | 
+https://clg.skoda-auto.com/api/link?bid=457&culture=sr-latn-CS&instanceName=SRB&pageGroup=Website&salesProgram=SRB&tool= | Konfigurator automobila | 
+https://clg.skoda-auto.com/api/link?bid=457&culture=sr-latn-CS&instanceName=SRB&pageGroup=Website&salesProgram=SRB&tool= | Test vožnja | 
+https://www.tomicauto034.rs/# | Zahtev za zakazivanje servisa | 
+https://www.polovniautomobili.com/tomic-auto-034-doo | Polovna vozila | 
+https://www.skoda-auto.rs/apps/retailers/dealer/457-28422 | Pronađite nas | 
+https://www.skoda-auto.rs/apps/retailers/dealer/457-28422 | Pronađite nas | 
+https://www.tomicauto034.rs/other/cenovnici.php | Cenovnici i katalozi | 
+https://clg.skoda-auto.com/api/link?bid=457&culture=sr-latn-CS&instanceName=SRB&pageGroup=Website&salesProgram=SRB&tool= | Test vožnja | 
+https://www.tomicauto034.rs/other/cenovnici.php | Cenovnici i katalozi | 
+https://clg.skoda-auto.com/api/link?bid=457&culture=sr-latn-CS&instanceName=SRB&pageGroup=Website&salesProgram=SRB&tool= | Škoda uputstva | 
+https://www.tomicauto034.rs/# | Zahtev za zakazivanje servisa | 
+https://www.tomicauto034.rs/# | Zahtev za žalbe i sugestije | 
+https://www.tomicauto034.rs/### |  | 
+https://www.skoda-auto.rs/apps/retailers/dealer/457-28422 | Pronađite nas | 
+https://www.polovniautomobili.com/tomic-auto-034-doo | Polovna vozila | 
+https://www.tomicauto034.rs/other/cenovnici.php | Cenovnici i katalozi | 
+https://www.tomicauto034.rs/content/tomicauto034.php | O kompaniji | 
+https://www.tomicauto034.rs/other/kontakti.php | Kontakti | 
+https://www.tomicauto034.rs/other/cenovnici.php | Cenovnici i katalozi | 
+https://www.tomicauto034.rs/other1/personal-data.php | Lični podaci | 
+https://www.tomicauto034.rs/other1/privacy-policy.php | Politika privatnosti | 
+https://www.tomicauto034.rs/_doc/Laura3_Third_Party_Licenses.pdf%3b%20filename_%3dUTF-8%27%27Laura3_Third_Party_Licenses | Pravni disclaimer | 
+https://www.tomicauto034.rs/system/cookie-settings.php | Kolačić | 
+
+====================================================================================================
+https://autocentarcune.rs
+[html, 1124 znakova]
+Automobili
+Auto Centar Cune
+SR
+Novi Škoda Elroq
+Svestrani električni automobil
+Više
+Novi Škoda Elroq
+Svestrani električni automobil
+Više
+Svi Škoda modeli
+SviPoslovniGradskiPorodičniSUVSportskiElektrični
+Novo
+Elroq
+Električni
+Novo
+Kodiaq
+PHEV
+Novo
+Superb
+Novo
+Superb Combi
+PHEV
+Novo
+Octavia
+Novo
+Octavia Combi
+Kamiq
+Scala
+Fabia
+Karoq
+Enyaq
+Električni
+Enyaq Coupé
+Električni
+Pogledajte sve automobile
+Vaš novi Škoda automobil
+Škoda konfigurator automobila
+Zahtev za test vožnju
+Zahtev za ponudu
+Pronađite nas
+Istražite Škoda modele
+
+Nova Octavia FL
+
+Novi Škoda Enyaq
+
+Škoda Fabia
+
+Novi Škoda Elroq
+
+Škoda Scala FL
+
+Novi Kodiaq
+
+Enyaq Coupe
+
+Kontakt za pomoć
++381 23 531 038
+Email
+skodaautozr@gmail.com
+Pogledajte i sledeće
+ŠKODA Konfigurator
+Pronađite nas
+ŠKODA Uputstva
+Test vožnja
+POGLEDAJTE SVE AUTOMOBILE
+Fabia
+Scala
+Kamiq
+Superb
+Superb COMBI
+Octavia
+Octavia COMBI
+Kodiaq
+Karoq
+Enyaq
+Enyaq Coupe
+Elroq
+KONTAKTI
+PONUDE
+KONFIGURATOR AUTOMOBILA
+TEST VOŽNJA
+Pronađite nas
+KONTAKTI
+KONTAKTI
+Pronađite nas
+POLOVNA VOZILA
+Auto Centar Cune
+Kontakt
+Cenovnici i katalozi
+IZJAVA O ODRICANJU OD ODGOVORNOSTI	
+2022 Auto centar Cune
+SR
+
+--- linkovi (href | tekst | naslov kartice) ---
+https://autocentarcune.rs/# |  | 
+https://autocentarcune.rs/index.php |  | 
+https://autocentarcune.rs/# | Automobili | 
+https://autocentarcune.rs/# | Auto Centar Cune | 
+https://autocentarcune.rs/models/elroq/elroq.php | Više | Novi Škoda Elroq
+https://www.autocentarcune.rs/models/elroq/elroq.php | Više | Novi Škoda Elroq
+https://autocentarcune.rs/models/range.php#activeRangeFilterKey=Business | Poslovni | Svi Škoda modeli
+https://autocentarcune.rs/models/range.php#activeRangeFilterKey=City | Gradski | Svi Škoda modeli
+https://autocentarcune.rs/models/range.php#activeRangeFilterKey=Family | Porodični | Svi Škoda modeli
+https://autocentarcune.rs/models/range.php#activeRangeFilterKey=Outdoor | SUV | Svi Škoda modeli
+https://autocentarcune.rs/models/range.php#activeRangeFilterKey=Sport | Sportski | Svi Škoda modeli
+https://autocentarcune.rs/models/range.php#activeRangeFilterKey=Electro | Električni | Svi Škoda modeli
+https://autocentarcune.rs/models/elroq/elroq.php | NovoElroqElektrični | 
+https://autocentarcune.rs/models/novi-kodiaq/novi-kodiaq.php | NovoKodiaqPHEV | 
+https://autocentarcune.rs/models/novi-superb/novi-superb.php | NovoSuperb | 
+https://autocentarcune.rs/models/novi-superb/novi-superb-combi.php | NovoSuperb CombiPHEV | 
+https://autocentarcune.rs/models/new-octavia/new-octavia.php | NovoOctavia | 
+https://autocentarcune.rs/models/new-octavia/new-octavia-combi.php | NovoOctavia Combi | 
+https://autocentarcune.rs/models/kamiq-fl/kamiq-fl.php | Kamiq | 
+https://autocentarcune.rs/models/scala-fl/scala-fl.php | Scala | 
+https://autocentarcune.rs/models/new-fabia/new-fabia.php | Fabia | 
+https://autocentarcune.rs/models/new-karoq/new-karoq.php | Karoq | 
+https://autocentarcune.rs/models/enyaq/enyaq.php | EnyaqElektrični | 
+https://autocentarcune.rs/models/enyaq/enyaq-coupe.php | Enyaq CoupéElektrični | 
+https://autocentarcune.rs/models/elroq/elroq.php | Novo Elroq Električni | 
+https://autocentarcune.rs/models/novi-kodiaq/novi-kodiaq.php | Novo Kodiaq PHEV | 
+https://autocentarcune.rs/models/novi-superb/novi-superb.php | Novo Superb | 
+https://autocentarcune.rs/models/novi-superb/novi-superb-combi.php | Novo Superb Combi PHEV | 
+https://autocentarcune.rs/models/new-octavia/new-octavia.php | Novo Octavia | 
+https://autocentarcune.rs/models/new-octavia/new-octavia-combi.php | Novo Octavia Combi | 
+https://autocentarcune.rs/models/kamiq-fl/kamiq-fl.php | Kamiq | 
+https://autocentarcune.rs/models/scala-fl/scala-fl.php | Scala | 
+https://autocentarcune.rs/models/new-fabia/new-fabia.php | Fabia | 
+https://autocentarcune.rs/models/new-karoq/new-karoq.php | Karoq | 
+https://autocentarcune.rs/models/enyaq/enyaq.php | Enyaq Električni | 
+https://autocentarcune.rs/models/enyaq/enyaq-coupe.php | Enyaq Coupé Električni | 
+https://autocentarcune.rs/models/range.php | Pogledajte sve automobile | Svi Škoda modeli
+https://clg.skoda-auto.com/api/link?bid=457&culture=sr-latn-CS&instanceName=SRB&pageGroup=Website&salesProgram=SRB&tool= | Škoda konfigurator automobila | Vaš novi Škoda automobil
+https://clg.skoda-auto.com/api/link?bid=457&culture=sr-latn-CS&instanceName=SRB&pageGroup=Website&salesProgram=SRB&tool= | Zahtev za test vožnju | Vaš novi Škoda automobil
+https://clg.skoda-auto.com/api/link?bid=457&culture=sr-latn-CS&instanceName=SRB&pageGroup=Website&salesProgram=SRB&tool= | Zahtev za ponudu | Vaš novi Škoda automobil
+https://retailers.skoda-auto.com/457/sr-latn-CS/dealer/457-28417 | Pronađite nas | Vaš novi Škoda automobil
+https://autocentarcune.rs/models/new-octavia/new-octavia.php | Nova Octavia FL | 
+https://autocentarcune.rs/models/teaser/enyaq.php | Novi Škoda Enyaq | 
+https://autocentarcune.rs/models/new-fabia/new-fabia.php | Škoda Fabia | 
+https://autocentarcune.rs/models/elroq/elroq.php | Novi Škoda Elroq | 
+https://www.autocentarcune.rs/models/scala-fl.php | Škoda Scala FL | 
+https://autocentarcune.rs/models/novi-kodiaq/novi-kodiaq.php | Novi Kodiaq | 
+https://autocentarcune.rs/models/enyaq/enyaq-coupe.php | Enyaq Coupe | 
+https://www.autocentarcune.rs/models/new-octavia/new-octavia.php | Nova Octavia FL | 
+https://www.autocentarcune.rs/models/enyaq/enyaq-coupe.php | Enyaq Coupe | 
+https://www.autocentarcune.rs/models/new-fabia/new-fabia.php | Škoda Fabia | 
+https://www.autocentarcune.rs/models/scala-fl.php | Škoda Scala FL | 
+https://www.autocentarcune.rs/models/elroq/elroq.php | Novi Škoda Elroq | 
+https://www.autocentarcune.rs/models/teaser/enyaq.php | Novi Škoda Enyaq | 
+https://www.autocentarcune.rs/models/novi-kodiaq/novi-kodiaq.php | Novi Kodiaq | 
+tel: +381 23 531 038 |  | Kontakt za pomoć
+tel: +381 23 531 038 | +381 23 531 038 | Kontakt za pomoć
+mailto:skodaautozr@gmail.com |  | Email
+mailto:skodaautozr@gmail.com | skodaautozr@gmail.com | Email
+https://www.facebook.com/AutoCentarCune |  | Kontakt za pomoć
+https://autocentarcune.rs/# |  | Kontakt za pomoć
+https://www.youtube.com/channel/UCKjfLqe4iWw7BpdWn5uG7xQ |  | Kontakt za pomoć
+https://clg.skoda-auto.com/api/link?bid=457&culture=sr-latn-CS&instancename=SRB&pageGroup=Website&salesprogram=SRB&tool= | ŠKODA Konfigurator | ŠKODA Konfigurator
+https://retailers.skoda-auto.com/457/sr-latn-CS/dealer/457-28417 | Pronađite nas | ŠKODA Konfigurator
+https://clg.skoda-auto.com/api/link?bid=457&culture=sr-latn-CS&instancename=SRB&pageGroup=Website&salesprogram=SRB&tool= | ŠKODA Uputstva | ŠKODA Konfigurator
+https://clg.skoda-auto.com/api/link?bid=457&culture=sr-latn-CS&instancename=SRB&pageGroup=Website&salesprogram=SRB&tool= | Test vožnja | ŠKODA Konfigurator
+https://apps.apple.com/gb/app/skoda-connect/id1161648654 |  | Pogledajte i sledeće
+https://play.google.com/store/apps/details?id=cz.skodaauto.connect&hl=en |  | Pogledajte i sledeće
+https://www.autocentarcune.rs/models/range.php | POGLEDAJTE SVE AUTOMOBILE | 
+https://www.autocentarcune.rs/models/new-fabia/new-fabia.php | Fabia | 
+https://www.autocentarcune.rs/models/scala-fl/scala-fl.php | Scala | 
+https://www.autocentarcune.rs/models/kamiq-fl/kamiq-fl.php | Kamiq | 
+https://www.autocentarcune.rs/models/novi-superb/novi-superb.php | Superb | 
+https://www.autocentarcune.rs/models/novi-superb/novi-superb-combi.php | Superb COMBI | 
+https://www.autocentarcune.rs/models/new-octavia/new-octavia.php | Octavia | 
+https://www.autocentarcune.rs/models/new-octavia/new-octavia-combi.php | Octavia COMBI | 
+https://www.autocentarcune.rs/models/novi-kodiaq/novi-kodiaq.php | Kodiaq | 
+https://www.autocentarcune.rs/models/new-karoq/new-karoq.php | Karoq | 
+https://www.autocentarcune.rs/models/enyaq/enyaq.php | Enyaq | 
+https://www.autocentarcune.rs/models/enyaq/enyaq-coupe.php | Enyaq Coupe | 
+https://www.autocentarcune.rs/models/elroq/elroq.php | Elroq | 
+https://www.autocentarcune.rs/kontakti/kontakti.php | KONTAKTI | 
+https://clg.skoda-auto.com/api/link?bid=457&culture=sr-latn-CS&instancename=SRB&pageGroup=Website&salesprogram=SRB&tool= | KONFIGURATOR AUTOMOBILA | 
+https://clg.skoda-auto.com/api/link?bid=457&culture=sr-latn-CS&instancename=SRB&pageGroup=Website&salesprogram=SRB&tool= | TEST VOŽNJA | 
+https://retailers.skoda-auto.com/457/sr-latn-CS/dealer/457-28417 | Pronađite nas | 
+https://www.autocentarcune.rs/kontakti/kontakti.php | KONTAKTI | 
+https://retailers.skoda-auto.com/457/sr-latn-CS/dealer/457-28417 | Pronađite nas | 
+https://autocentarcune.rs/#https://www.polovniautomobili.com/auto-centar-cune/ | POLOVNA VOZILA | 
+https://www.autocentarcune.rs/content/o-nama.php | Auto Centar Cune | 
+https://www.autocentarcune.rs/kontakti/kontakti.php | Kontakt | 
+https://www.autocentarcune.rs/kontakti/cenovnik.php | Cenovnici i katalozi | 
+
+====================================================================================================
+https://www.abc-test.rs
+[html, 527 znakova]
+Modeli ▾
+O nama
+Prodaja
+Servis
+Informacije
+Kontakt
+‹
+Detaljnije
+Detaljnije
+Detaljnije
+Detaljnije
+Detaljnije
+›
+ABC-test doo Valjevo
+
+NAJBOLJI ŠKODA DILER 2025. GODINE
+
+Ljubomira Pavlovića 13, 14000 Valjevo, Srbija
+PIB: 100073712; MB: 07658796
+Šifra delatnosti: 4511, ŽR: 160-14995-02 Banka Intesa
+
+ABC-TEST Valjevo osnovano je 1991. godine. Osnovna delatnost je prodaja i postprodaja automobila.
+
+Od 1996. godine ovlašćeni smo prodavac i serviser ŠKODA automobila.
+
+KUPAC JE NAŠA BUDUĆNOST!
+
+© 2026 S&K Tech — Sva prava zadržana
+
+--- linkovi (href | tekst | naslov kartice) ---
+https://abc-test.rs/ |  | ABC-test doo Valjevo  NAJBOLJI ŠKODA DILER 2025. GODINE
+https://www.skoda-auto.rs/models/new-fabia/new-fabia | Fabia | ABC-test doo Valjevo  NAJBOLJI ŠKODA DILER 2025. GODINE
+https://www.skoda-auto.rs/models/scala-fl/scala-fl | Scala | ABC-test doo Valjevo  NAJBOLJI ŠKODA DILER 2025. GODINE
+https://www.skoda-auto.rs/models/kamiq-fl/kamiq-fl | Kamiq | ABC-test doo Valjevo  NAJBOLJI ŠKODA DILER 2025. GODINE
+https://www.skoda-auto.rs/models/new-karoq/new-karoq | Karoq | ABC-test doo Valjevo  NAJBOLJI ŠKODA DILER 2025. GODINE
+https://www.skoda-auto.rs/models/novi-kodiaq/novi-kodiaq | Kodiaq | ABC-test doo Valjevo  NAJBOLJI ŠKODA DILER 2025. GODINE
+https://www.skoda-auto.rs/models/new-octavia/new-octavia | Octavia | ABC-test doo Valjevo  NAJBOLJI ŠKODA DILER 2025. GODINE
+https://www.skoda-auto.rs/models/novi-superb/novi-superb | Superb | ABC-test doo Valjevo  NAJBOLJI ŠKODA DILER 2025. GODINE
+https://www.skoda-auto.rs/ | Upoznajte Škodu | ABC-test doo Valjevo  NAJBOLJI ŠKODA DILER 2025. GODINE
+https://www.abc-test.rs/ | ABC-TEST - ovlašćeni Škoda diler i serviser | ABC-test doo Valjevo  NAJBOLJI ŠKODA DILER 2025. GODINE
+https://www.skoda-auto.rs/kontakti/newslettermagazin | Newsletter & Magazin | ABC-test doo Valjevo  NAJBOLJI ŠKODA DILER 2025. GODINE
+https://www.skoda-auto.rs/kontakti/cenovnik | Cenovnici i katalozi | ABC-test doo Valjevo  NAJBOLJI ŠKODA DILER 2025. GODINE
+https://abc-test.rs/service/ | Zakazivanje i porudžbina delova | ABC-test doo Valjevo  NAJBOLJI ŠKODA DILER 2025. GODINE
+https://www.skoda-auto.rs/owners/accessories | Škoda dodatna oprema | ABC-test doo Valjevo  NAJBOLJI ŠKODA DILER 2025. GODINE
+https://www.skoda-auto.rs/owners/recall-campaigns | Dizel kampanja i pozivne akcije | ABC-test doo Valjevo  NAJBOLJI ŠKODA DILER 2025. GODINE
+https://www.skoda-auto.rs/other1/personal-data | Lični podaci | ABC-test doo Valjevo  NAJBOLJI ŠKODA DILER 2025. GODINE
+https://www.skoda-auto.rs/other1/privacy-policy | Politika privatnosti | ABC-test doo Valjevo  NAJBOLJI ŠKODA DILER 2025. GODINE
+https://abc-test.rs/contact/ | Kontakt | ABC-test doo Valjevo  NAJBOLJI ŠKODA DILER 2025. GODINE
+https://abc-test.rs/contact/ | Detaljnije | 
+https://abc-test.rs/contact/ | Detaljnije | 
+https://abc-test.rs/contact/ | Detaljnije | 
+https://abc-test.rs/contact/ | Detaljnije | 
+https://abc-test.rs/contact/ | Detaljnije | 
+https://www.sik-tech.com/ | S&K Tech | ABC-test doo Valjevo  NAJBOLJI ŠKODA DILER 2025. GODINE
+
+====================================================================================================
+https://autoaca.com
+[html, 1555 znakova]
+Modeli
+Odmah dostupna vozila
+Auto Centar Aca
+Škoda Svet
+Servis
+Konfigurator Automobila
+Test vožnja
+Nova Škoda Kodiaq
+
+Bolji. Smeliji. Veći.
+
+Pogledajte odmah dostupna vozila
+	
+1234
+Auto Centar Aca – dobro činimo boljim.
+
+Dobrodošli u prvi digitalni Škoda salon na ovim prostorima, gde je kupovina novih vozila svedena na par jednostavnih koraka! Za više informacija, nazovite našeg menadžera prodaje.
+
+Novosti
+Olakšava vožnju. Kako funkcioniše tempomat
+
+Tempomat možda izgleda kao jednostavna funkcija koja pomaže vozačima da održe konstantnu brzinu, ali moderne verzije ove asistencije mogu učiniti mnogo više. Pogledajte kako funkcioniše tempomat.
+
+Pametna rešenja za pakovanje prtljaga u prtljažnik
+
+Torbe, koferi, sportski rekviziti, flaše ili možda lubenica – nekada nam je potrebno da transportujemo mnogo stvari, nekad manje. A Škoda prtljažni prostori su prostrani. Kako treba da budemo sigurni da je naš teret, veliki ili mali, obezbeđen?
+
+Superb porodična avantura
+
+Za osećaj slobode koji se otkriva svakim pređenim kilometrom važno je imati partnera koji vrati vaš izabrani pravac. Škoda Superb. Izaberi pravac.
+
+Auto Centar Aca
+
+Ovlašćeni Škoda prodavac i serviser
+
+Adresa:
+
+	
+Tome Živanovića 46
+35250 Paraćin
+Srbija
+Kontakt:
+  035 568 455
+  office@autoaca.com
+Naslovna
+O nama
+Modeli
+Odmah dostupna vozila
+Servis
+
+Škoda modeli
+
+Fabia
+Scala
+Kamiq
+Karoq
+Kodiaq
+Octavia
+Octavia Combi
+Superb
+Superb Combi
+Enyaq
+Enyaq Coupe
+
+Auto Centar Aca
+
+Škoda Svet
+Servis
+Odmah Dostupna Vozila
+Auto Centar Aca
+
+Škoda svet
+
+Konfigurator Automobila
+Test vožnja
+
+
+--- linkovi (href | tekst | naslov kartice) ---
+https://autoaca.com/ |  | Nova Škoda Kodiaq
+https://autoaca.com/# | Modeli | 
+https://autoaca.com/modeli/kodiaq/ |  | 
+https://autoaca.com/modeli/superb/ |  | 
+https://autoaca.com/modeli/superb-combi/ |  | 
+https://autoaca.com/modeli/octavia-fl/ |  | 
+https://autoaca.com/modeli/octavia-combi-fl/ |  | 
+https://autoaca.com/modeli/scala/ |  | 
+https://autoaca.com/modeli/kamiq/ |  | 
+https://autoaca.com/modeli/enyaq-coupe/ |  | 
+https://autoaca.com/modeli/elroq/ |  | 
+https://autoaca.com/modeli/enyaq/ |  | 
+https://autoaca.com/modeli/karoq/ |  | 
+https://autoaca.com/modeli/fabia/ |  | 
+https://autoaca.com/odmah-dostupna-vozila/ | Odmah dostupna vozila | 
+https://autoaca.com/auto-centar-aca/ | Auto Centar Aca | 
+https://autoaca.com/skoda-svet/ | Škoda Svet | 
+https://autoaca.com/servis/ | Servis | 
+https://cc.skoda-auto.com/srb/sr-Latn-CS/ | Konfigurator Automobila | 
+https://autoaca.com/test-voznja/ | Test vožnja | 
+https://autoaca.com/# | Modeli | 
+https://autoaca.com/modeli/kodiaq/ | Kodiaq | 
+https://autoaca.com/modeli/superb/ | Superb | 
+https://autoaca.com/modeli/superb-combi/ | Superb Combi | 
+https://autoaca.com/modeli/octavia-fl/ | Octavia FL | 
+https://autoaca.com/modeli/octavia-combi-fl/ | Octavia Combi FL | 
+https://autoaca.com/modeli/scala/ | Scala | 
+https://autoaca.com/modeli/kamiq/ | Kamiq | 
+https://autoaca.com/modeli/enyaq-coupe/ | Enyaq Coupé | 
+https://autoaca.com/modeli/elroq/ | Elroq | 
+https://autoaca.com/modeli/enyaq/ | Enyaq | 
+https://autoaca.com/modeli/karoq/ | Karoq | 
+https://autoaca.com/modeli/fabia/ | Fabia | 
+https://autoaca.com/# |  | 
+https://autoaca.com/odmah-dostupna-vozila/ | Odmah dostupna vozila | 
+https://autoaca.com/auto-centar-aca/ | Auto Centar Aca | 
+https://autoaca.com/skoda-svet/ | Škoda Svet | 
+https://autoaca.com/servis/ | Servis | 
+https://cc.skoda-auto.com/srb/sr-Latn-CS/ | Konfigurator Automobila | 
+https://autoaca.com/test-voznja/ | Test vožnja | 
+https://autoaca.com/odmah-dostupna-vozila/ | Nova Škoda Kodiaq | 
+https://autoaca.com/odmah-dostupna-vozila/ | Pogledajte odmah dostupna vozila | Nova Škoda Kodiaq
+https://autoaca.com/odmah-dostupna-vozila/ | Nova Škoda Karoq | Nova Škoda Kodiaq
+https://autoaca.com/odmah-dostupna-vozila/ | Pogledajte odmah dostupna vozila | Nova Škoda Karoq
+https://autoaca.com/odmah-dostupna-vozila/ | Nova Škoda Elroq | Nova Škoda Kodiaq
+https://autoaca.com/odmah-dostupna-vozila/ | Pogledajte odmah dostupna vozila | Nova Škoda Elroq
+https://autoaca.com/odmah-dostupna-vozila/ | Nova Škoda Superb | Nova Škoda Kodiaq
+https://autoaca.com/odmah-dostupna-vozila/ | Pogledajte odmah dostupna vozila | Nova Škoda Superb
+https://autoaca.com/# |  | Nova Škoda Kodiaq
+https://autoaca.com/# |  | Nova Škoda Kodiaq
+https://autoaca.com/# | 1 | Nova Škoda Kodiaq
+https://autoaca.com/# | 2 | Nova Škoda Kodiaq
+https://autoaca.com/# | 3 | Nova Škoda Kodiaq
+https://autoaca.com/# | 4 | Nova Škoda Kodiaq
+tel:+38135 568 455 | 035 568 455 | Follow
+mailto:office@autoaca.com | office@autoaca.com | Follow
+https://www.facebook.com/autoaca?mibextid=ZbWKwL | Follow on Facebook | Follow
+https://www.youtube.com/@autocentaraca | Follow on Youtube | Follow
+https://www.instagram.com/autoaca_skoda_paracin | Follow on Instagram | Follow
+https://autoaca.com/ | Naslovna | 
+https://autoaca.com/auto-centar-aca/ | O nama | 
+https://autoaca.com/modeli/ | Modeli | 
+https://autoaca.com/odmah-dostupna-vozila/ | Odmah dostupna vozila | 
+https://autoaca.com/servis/ | Servis | 
+https://autoaca.com/ | Naslovna | 
+https://autoaca.com/auto-centar-aca/ | O nama | 
+https://autoaca.com/modeli/ | Modeli | 
+https://autoaca.com/odmah-dostupna-vozila/ | Odmah dostupna vozila | 
+https://autoaca.com/servis/ | Servis | 
+https://autoaca.com/modeli/fabia/ | Fabia | Follow
+https://autoaca.com/modeli/scala/ | Scala | Follow
+https://autoaca.com/modeli/kamiq/ | Kamiq | Follow
+https://autoaca.com/modeli/karoq/ | Karoq | Follow
+https://autoaca.com/modeli/kodiaq/ | Kodiaq | Follow
+https://autoaca.com/modeli/octavia-fl/ | Octavia | Follow
+https://autoaca.com/modeli/octavia-combi-fl/ | Octavia Combi | Follow
+https://autoaca.com/modeli/superb/ | Superb | Follow
+https://autoaca.com/modeli/superb-combi/ | Superb Combi | Follow
+https://autoaca.com/modeli/enyaq/ | Enyaq | Follow
+https://autoaca.com/modeli/enyaq-coupe/ | Enyaq Coupe | Follow
+https://autoaca.com/skoda-svet/ | Škoda Svet | Follow
+https://autoaca.com/servis/ | Servis | Follow
+https://autoaca.com/odmah-dostupna-vozila/ | Odmah Dostupna Vozila | Follow
+https://autoaca.com/auto-centar-aca/ | Auto Centar Aca | Follow
+https://cc.skoda-auto.com/srb/sr-Latn-CS/ | Konfigurator Automobila | Follow
+https://www.skoda-auto.rs/other1/testdrive | Test vožnja | Follow
+https://retailers.skoda-auto.com/457/sr-latn-CS |  | Follow
+
+====================================================================================================
+https://autoaca.com/odmah-dostupna-vozila/
+[html, 1303 znakova]
+Modeli
+Odmah dostupna vozila
+Auto Centar Aca
+Škoda Svet
+Servis
+Konfigurator Automobila
+Test vožnja
+Odmah dostupna vozila
+
+Osluškujući potrebe kupaca, u Auto Centru Aca uvek imamo odmah dostupna vozila. Sam proces kupovine je pojednostavljen u par koraka, bez obzira gde se u Srbiji nalazite i bez obzira da li auto kupujete sopstvenim sredstvima ili na kredit/lizing.
+Na linku ispod možete videti naša vozila na lageru i vozila sa kratkim rokom isporuke, iako ovo nije naša kompletna ponuda.
+
+Pogledajte odmah dostupna vozila
+
+Nastojimo da se svakom kupcu posvetimo maksimalno, te Vam preporučujemo da se direktno obratite našem menadžeru prodaje kako bi dobili sve neophodne informacije o kupovini novog ili polovnog Škoda vozila.
+
+Pitaj Menadžera Prodaje
+
+Kontakt podaci:
+Ivana Radunović, menadžer prodaje
+Broj telefona: 065/340-12-12
+Mail: ivana.radunovic@autoaca.com
+
+Auto Centar Aca
+
+Ovlašćeni Škoda prodavac i serviser
+
+Adresa:
+
+	
+Tome Živanovića 46
+35250 Paraćin
+Srbija
+Kontakt:
+  035 568 455
+  office@autoaca.com
+Naslovna
+O nama
+Modeli
+Odmah dostupna vozila
+Servis
+
+Škoda modeli
+
+Fabia
+Scala
+Kamiq
+Karoq
+Kodiaq
+Octavia
+Octavia Combi
+Superb
+Superb Combi
+Enyaq
+Enyaq Coupe
+
+Auto Centar Aca
+
+Škoda Svet
+Servis
+Odmah Dostupna Vozila
+Auto Centar Aca
+
+Škoda svet
+
+Konfigurator Automobila
+Test vožnja
+
+
+--- linkovi (href | tekst | naslov kartice) ---
+https://autoaca.com/ |  | Odmah dostupna vozila
+https://autoaca.com/odmah-dostupna-vozila/# | Modeli | 
+https://autoaca.com/modeli/kodiaq/ |  | 
+https://autoaca.com/modeli/superb/ |  | 
+https://autoaca.com/modeli/superb-combi/ |  | 
+https://autoaca.com/modeli/octavia-fl/ |  | 
+https://autoaca.com/modeli/octavia-combi-fl/ |  | 
+https://autoaca.com/modeli/scala/ |  | 
+https://autoaca.com/modeli/kamiq/ |  | 
+https://autoaca.com/modeli/enyaq-coupe/ |  | 
+https://autoaca.com/modeli/elroq/ |  | 
+https://autoaca.com/modeli/enyaq/ |  | 
+https://autoaca.com/modeli/karoq/ |  | 
+https://autoaca.com/modeli/fabia/ |  | 
+https://autoaca.com/odmah-dostupna-vozila/ | Odmah dostupna vozila | 
+https://autoaca.com/auto-centar-aca/ | Auto Centar Aca | 
+https://autoaca.com/skoda-svet/ | Škoda Svet | 
+https://autoaca.com/servis/ | Servis | 
+https://cc.skoda-auto.com/srb/sr-Latn-CS/ | Konfigurator Automobila | 
+https://autoaca.com/test-voznja/ | Test vožnja | 
+https://autoaca.com/odmah-dostupna-vozila/# | Modeli | 
+https://autoaca.com/modeli/kodiaq/ | Kodiaq | 
+https://autoaca.com/modeli/superb/ | Superb | 
+https://autoaca.com/modeli/superb-combi/ | Superb Combi | 
+https://autoaca.com/modeli/octavia-fl/ | Octavia FL | 
+https://autoaca.com/modeli/octavia-combi-fl/ | Octavia Combi FL | 
+https://autoaca.com/modeli/scala/ | Scala | 
+https://autoaca.com/modeli/kamiq/ | Kamiq | 
+https://autoaca.com/modeli/enyaq-coupe/ | Enyaq Coupé | 
+https://autoaca.com/modeli/elroq/ | Elroq | 
+https://autoaca.com/modeli/enyaq/ | Enyaq | 
+https://autoaca.com/modeli/karoq/ | Karoq | 
+https://autoaca.com/modeli/fabia/ | Fabia | 
+https://autoaca.com/odmah-dostupna-vozila/# |  | 
+https://autoaca.com/odmah-dostupna-vozila/ | Odmah dostupna vozila | 
+https://autoaca.com/auto-centar-aca/ | Auto Centar Aca | 
+https://autoaca.com/skoda-svet/ | Škoda Svet | 
+https://autoaca.com/servis/ | Servis | 
+https://cc.skoda-auto.com/srb/sr-Latn-CS/ | Konfigurator Automobila | 
+https://autoaca.com/test-voznja/ | Test vožnja | 
+https://www.polovniautomobili.com/auto-aca-paracin | Pogledajte odmah dostupna vozila | Pitaj Menadžera Prodaje
+mailto:ivana.radunovic@autoaca.com | ivana.radunovic@autoaca.com | Pitaj Menadžera Prodaje
+tel:+38135 568 455 | 035 568 455 | Follow
+mailto:office@autoaca.com | office@autoaca.com | Follow
+https://www.facebook.com/autoaca?mibextid=ZbWKwL | Follow on Facebook | Follow
+https://www.youtube.com/@autocentaraca | Follow on Youtube | Follow
+https://www.instagram.com/autoaca_skoda_paracin | Follow on Instagram | Follow
+https://autoaca.com/ | Naslovna | 
+https://autoaca.com/auto-centar-aca/ | O nama | 
+https://autoaca.com/modeli/ | Modeli | 
+https://autoaca.com/odmah-dostupna-vozila/ | Odmah dostupna vozila | 
+https://autoaca.com/servis/ | Servis | 
+https://autoaca.com/ | Naslovna | 
+https://autoaca.com/auto-centar-aca/ | O nama | 
+https://autoaca.com/modeli/ | Modeli | 
+https://autoaca.com/odmah-dostupna-vozila/ | Odmah dostupna vozila | 
+https://autoaca.com/servis/ | Servis | 
+https://autoaca.com/modeli/fabia/ | Fabia | Follow
+https://autoaca.com/modeli/scala/ | Scala | Follow
+https://autoaca.com/modeli/kamiq/ | Kamiq | Follow
+https://autoaca.com/modeli/karoq/ | Karoq | Follow
+https://autoaca.com/modeli/kodiaq/ | Kodiaq | Follow
+https://autoaca.com/modeli/octavia-fl/ | Octavia | Follow
+https://autoaca.com/modeli/octavia-combi-fl/ | Octavia Combi | Follow
+https://autoaca.com/modeli/superb/ | Superb | Follow
+https://autoaca.com/modeli/superb-combi/ | Superb Combi | Follow
+https://autoaca.com/modeli/enyaq/ | Enyaq | Follow
+https://autoaca.com/modeli/enyaq-coupe/ | Enyaq Coupe | Follow
+https://autoaca.com/skoda-svet/ | Škoda Svet | Follow
+https://autoaca.com/servis/ | Servis | Follow
+https://autoaca.com/odmah-dostupna-vozila/ | Odmah Dostupna Vozila | Follow
+https://autoaca.com/auto-centar-aca/ | Auto Centar Aca | Follow
+https://cc.skoda-auto.com/srb/sr-Latn-CS/ | Konfigurator Automobila | Follow
+https://www.skoda-auto.rs/other1/testdrive | Test vožnja | Follow
+https://retailers.skoda-auto.com/457/sr-latn-CS |  | Follow
