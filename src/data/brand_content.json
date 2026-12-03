@@ -1276,23 +1276,6 @@
     "email": "info@porschecentarbeograd.rs",
     "website": "porsche.rs",
     "hours": "Ponedeljak-Petak 09:00-17:00 (subotom i nedeljom ne radi)"
-   },
-   {
-    "city": "Beograd",
-    "name": "Porsche Ada",
-    "role": "Ovlašćeni partner",
-    "address": "Radnička 4",
-    "zip": "11000 Beograd",
-    "phone": "0800 801 811",
-    "email": "info@porsche-ada.rs",
-    "website": "www.porsche-ada.rs"
-   },
-   {
-    "city": "Novi Sad",
-    "name": "Porsche Novi Sad",
-    "role": "Ovlašćeni partner",
-    "address": "Zrenjaninski put 24",
-    "zip": "21000 Novi Sad"
    }
   ]
  },

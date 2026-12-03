@@ -1566,11 +1566,12 @@
         "since": "2026-12-02",
         "source": "uvoznik",
         "note": "ručno uneo Bojan: Audi konfigurator (audi.rs), najjeftinija verzija od 34.900 €"
-      }
+      },
+      "multi": true
     },
     "audi-q4-e-tron": {
       "name": "Audi Q4 e-tron",
-      "match": "Q4 e-tron",
+      "match": "Q4 SUV e-tron",
       "url": "https://www.audi.rs/elektromobilnost/svi-elektro-modeli-audi?categories=electric",
       "price_eur": 56768,
       "checked": "2026-12-02",
@@ -1584,7 +1585,8 @@
         "since": "2026-12-02",
         "source": "uvoznik",
         "note": "ručno uneo Bojan: Audi konfigurator (audi.rs), najjeftinija verzija od 56.768 €"
-      }
+      },
+      "multi": true
     },
     "audi-q4-sportback-e-tron": {
       "name": "Audi Q4 Sportback e-tron",
@@ -1602,7 +1604,8 @@
         "since": "2026-12-02",
         "source": "uvoznik",
         "note": "ručno uneo Bojan: Audi konfigurator (audi.rs), najjeftinija verzija od 58.803 €"
-      }
+      },
+      "multi": true
     },
     "zeekr-7x": {
       "name": "Zeekr 7X",
