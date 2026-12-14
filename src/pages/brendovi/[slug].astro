@@ -36,12 +36,11 @@ if (cities.length) qa.push([`Gde mogu kupiti ${b.name} električni automobil u S
 
 const ld: unknown[] = [ldBreadcrumbs(crumb), ldFaq(qa), ldItemList(`Električni modeli ${b.name} u Srbiji`, ids),
   ...b.dealers.filter((d) => d.city !== 'Srbija').map((d) => ldDealer(d, [b.name]))];
-const og = ids.length && models[ids[0]].photo ? `img/${models[ids[0]].photo}` : null;
 const modelsHtml = ids.length
   ? `<div class="models${ids.length > 6 ? ' many' : ''}">${ids.map((i) => card(i, pre)).join('')}</div>`
   : '<p class="answer">Podatke o električnim modelima, dometu i bateriji objavićemo čim ih uvoznik za Srbiju objavi.</p>';
 ---
-<Base path={`brendovi/${slug}.html`} title={title} desc={desc} ld={ld} ogImage={og}>
+<Base path={`brendovi/${slug}.html`} title={title} desc={desc} ld={ld}>
 <main id="top">
   <section class="bhero">
     <div class="wrap">

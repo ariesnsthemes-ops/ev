@@ -79,7 +79,7 @@ const ld = [ldBreadcrumbs(crumb), car, ldFaq(qa)];
 const relHtml = rel.length ? rel.map((i) => card(i, pre)).join('')
   : `<div class="models-empty"><strong>Ovo je trenutno jedini električni model brenda ${E(b.name)} u Srbiji.</strong>Pogledajte <a href="../modeli">sve električne modele</a>.</div>`;
 ---
-<Base path={`modeli/${mid}.html`} title={title} desc={desc} ld={ld} ogImage={m.photo ? `img/${m.photo}` : null}>
+<Base path={`modeli/${mid}.html`} title={title} desc={desc} ld={ld}>
 <main id="top">
   <section class="mhero">
     <div class="wrap">

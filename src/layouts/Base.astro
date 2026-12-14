@@ -21,24 +21,24 @@ interface Props {
   title: string;
   desc: string;
   ld?: unknown[];
-  ogImage?: string | null;
   extraJs?: string;
   /** Prefix back to the root; derived from `path` unless given (the 404 page uses "/"). */
   pre?: string;
   /** The 404 page: no canonical, plain noindex. */
   notFound?: boolean;
 }
-const { path, title, ld = [], ogImage = null, extraJs = '', notFound = false } = Astro.props;
+const { path, title, ld = [], extraJs = '', notFound = false } = Astro.props;
 const desc = short(Astro.props.desc);
 const pre = Astro.props.pre ?? '../'.repeat((path.match(/\//g) || []).length);
 const canonical = `${DOMAIN}/` + (path === 'index.html' ? '' : notFound ? path : path.replace(/\.html$/, ''));
-const og = `${DOMAIN}/${ogImage || OG_DEFAULT}`;
+// one shared sharing image for every page (hero photo, dark overlay, logo and tagline)
+const og = `${DOMAIN}/${OG_DEFAULT}`;
 const lds = ld.map((x) => `<script type="application/ld+json">${pyjson(x)}</script>\n`).join('');
 
 // the 404 page is served from any depth, so the consent bar links to the privacy policy from the root
 const consent = consentSrc.replace('__GA__', GA_ID).replace(`href="'+base+'politika`, notFound ? `href="/'+base+'politika` : `href="'+base+'politika`);
 const robotsMeta = !notFound && NOINDEX ? '\n<meta name="robots" content="noindex, nofollow">' : '';
-const ogExtra = og.endsWith(OG_DEFAULT) ? '\n<meta property="og:image:width" content="1200">\n<meta property="og:image:height" content="630">\n<meta property="og:image:alt" content="evomobil.rs – električni automobili u Srbiji">' : '';
+const ogExtra = '\n<meta property="og:image:width" content="1200">\n<meta property="og:image:height" content="630">\n<meta property="og:image:alt" content="evomobil.rs – električni automobili u Srbiji">';
 const js = core + '\n' + cmpbar + '\n' + consent + extraJs;
 ---
 <!doctype html>
