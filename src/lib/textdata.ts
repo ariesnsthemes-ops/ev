@@ -3,19 +3,21 @@ import { ADS_ENABLED, DOMAIN, SITE, UPDATED } from '../config';
 import { CATS } from './lists';
 import { ALL_IDS, DIMS, ORDER, brands, changedOf, citiesOf, kwhTxt, models, rangeTxt } from './site';
 import { joinSr, mm, pyjson } from './util';
+import { blogFiles } from './blog';
 
 /** Every page address (without .html), the way the old build listed them: index first, then sorted. */
 export function pageList(): string[] {
   const pages = ['brendovi', 'distributeri', 'kalkulator-troskova', 'kontakt', 'modeli', 'najveci-domet', 'o-nama', 'politika-privatnosti',
     'punjaci', 'subvencije-elektricni-automobili', 'uporedi', ...(ADS_ENABLED ? ['oglasavanje'] : []), ...CATS.map((c) => c.path),
-    ...ORDER.map((s) => `brendovi/${s}`), ...ALL_IDS.map((i) => `modeli/${i}`)];
+    ...ORDER.map((s) => `brendovi/${s}`), ...ALL_IDS.map((i) => `modeli/${i}`),
+    ...(blogFiles().length ? ['blog', ...blogFiles().map((b) => `blog/${b.slug}`)] : [])];
   return ['index', ...pages.map((p) => p + '.html').sort().map((p) => p.slice(0, -5))];
 }
 
 export function sitemap(): string {
   const pri = (p: string) => (p === 'index' ? '1.0' : p.startsWith('brendovi/') || p.startsWith('modeli/') || p === 'modeli' || p === 'brendovi' ? '0.8' : '0.7');
   return '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
-    + pageList().map((p) => `  <url><loc>${DOMAIN}/${p === 'index' ? '' : p}</loc><lastmod>${(p.startsWith('modeli/') && changedOf(p.slice(7))) || UPDATED}</lastmod><priority>${pri(p)}</priority></url>\n`).join('')
+    + pageList().map((p) => `  <url><loc>${DOMAIN}/${p === 'index' ? '' : p}</loc><lastmod>${(p.startsWith('modeli/') && changedOf(p.slice(7))) || (p.startsWith('blog/') && blogFiles().find((b) => 'blog/' + b.slug === p)?.date) || UPDATED}</lastmod><priority>${pri(p)}</priority></url>\n`).join('')
     + '</urlset>\n';
 }
 
@@ -28,7 +30,7 @@ export function llms(): string {
   const lines = [`# ${SITE}`, '', '> Nezvanični informativni sajt o potpuno električnim automobilima koji se prodaju u Srbiji: modeli, domet (WLTP), baterija i kontakti ovlašćenih distributera. Hibridi nisu uključeni.', '',
     '## Glavne stranice', `- [Svi modeli](${DOMAIN}/modeli): ${ALL_IDS.length} električnih modela`, `- [Brendovi](${DOMAIN}/brendovi)`,
     `- [Najveći domet](${DOMAIN}/najveci-domet)`, `- [Distributeri po gradovima](${DOMAIN}/distributeri)`, `- [Punjači za električne automobile (mapa)](${DOMAIN}/punjaci)`,
-    `- [Subvencije za električne automobile](${DOMAIN}/subvencije-elektricni-automobili)`, `- [Kalkulator troškova](${DOMAIN}/kalkulator-troskova): trošak struje u odnosu na benzin i dizel`, `- [Uporedi modele](${DOMAIN}/uporedi): poređenje do tri modela`,
+    `- [Subvencije za električne automobile](${DOMAIN}/subvencije-elektricni-automobili)`, `- [Blog](${DOMAIN}/blog): vodiči o punjenju, troškovima i kupovini`, `- [Kalkulator troškova](${DOMAIN}/kalkulator-troskova): trošak struje u odnosu na benzin i dizel`, `- [Uporedi modele](${DOMAIN}/uporedi): poređenje do tri modela`,
     `- [O nama](${DOMAIN}/o-nama): izvori podataka i metodologija`, `- [Kontakt](${DOMAIN}/kontakt)`, '',
     '## Kompletni podaci', `- [llms-full.txt](${DOMAIN}/llms-full.txt): svi modeli sa dometom, baterijom, dimenzijama i gradovima distributera, na jednom mestu`,
     `- [modeli.json](${DOMAIN}/podaci/modeli.json): isti podaci u JSON formatu`, '', '## Brendovi'];
