@@ -52,6 +52,7 @@ const ld = [ldBreadcrumbs(crumb), ldItemList(h1, ids, ranked ? 'https://schema.o
     <div class="wrap">
       <Fragment set:html={cmpTable(ids, '', ranked)} />
       <p class="price-note">Domet je po WLTP normi, prema podacima proizvođača ili uvoznika; kod modela sa više verzija naveden je raspon. Proverite aktuelne podatke kod distributera.</p>
+      <h2 class="sr-only">Modeli na listi</h2>
       <div class={`models${ids.length > 6 ? ' many' : ''}`} style="margin-top:40px"><Fragment set:html={ids.map((i) => card(i, '')).join('')} /></div>
     </div>
   </section>
