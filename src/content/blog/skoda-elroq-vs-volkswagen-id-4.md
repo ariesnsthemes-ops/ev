@@ -1,4 +1,5 @@
 ---
+draft: true  # privremeno skriveno: pominje brend koji čeka saglasnost (vidi docs/skriveni-brendovi.md)
 title: "Škoda Elroq, Volkswagen ID.4 ili Škoda Enyaq: poređenje"
 h1: "Škoda Elroq, Volkswagen ID.4 ili Škoda Enyaq: u čemu je razlika?"
 description: "Elroq, ID.4 i Enyaq dele istu tehničku osnovu. Poređenje dometa, baterija i dimenzija tri električna SUV-a koncerna Volkswagen, sa tabelom."

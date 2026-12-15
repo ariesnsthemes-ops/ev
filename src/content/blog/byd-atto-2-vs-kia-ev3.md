@@ -15,7 +15,7 @@ faq:
   - ["Koji ima veći domet, BYD Atto 2 ili Kia EV3?", "Po WLTP normi veći domet ima Kia EV3 sa većom baterijom. Atto 2 u verziji iz našeg kataloga ima jednu bateriju i manji domet."]
   - ["Koji je veći?", "Po dužini su skoro isti, oko 4,3 m. EV3 je malo širi, a Atto 2 primetno viši."]
   - ["Gde mogu da vidim cenu?", "Okvirnu cenu sa datumom provere prikazujemo na stranici svakog modela. Tačnu cenu i opremu proverite kod ovlašćenog distributera."]
-related: ["byd-atto-2-vs-atto-3", "skoda-elroq-vs-volkswagen-id-4", "kineski-elektricni-automobili-u-srbiji"]
+related: ["byd-atto-2-vs-atto-3", "kineski-elektricni-automobili-u-srbiji", "domet-elektricnog-automobila-zimi"]
 ---
 
 U pretragama na Google-u Atto 2 i EV3 se često porede. Oba su kompaktni električni SUV-ovi namenjeni porodici, oba se prodaju u Srbiji preko ovlašćenih distributera, a dele i sličnu dužinu. Tabela iznad prikazuje podatke iz našeg kataloga, preuzete sa zvaničnih sajtova proizvođača i uvoznika.

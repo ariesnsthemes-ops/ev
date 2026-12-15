@@ -7,7 +7,7 @@
 import { ADS_ENABLED as ads, AD_PLACEHOLDER_TEXT as txt, CSS_V, DOMAIN, FAV_V, GA_ID, HERO_LAYOUT, NOINDEX, OG_DEFAULT, PH_STYLE, SITE } from '../config';
 import { card, ldFaq, logoSpan, type QA } from '../lib/html';
 import { ALL_IDS, ORDER, brands, models } from '../lib/site';
-import { E, joinSr, pyjson } from '../lib/util';
+import { E, joinSr, pyjson, pluralBrands } from '../lib/util';
 import Sprite from '../components/Sprite.astro';
 import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
@@ -39,11 +39,11 @@ const nSuv = ALL_IDS.filter((i) => models[i].tags.includes('suv')).length;
 // FAQ: shown on the page and repeated as FAQPage structured data (plain text)
 const faq: [string, string, string][] = [
   ['Koji električni automobili su dostupni u Srbiji?',
-    `Na sajtu trenutno prikazujemo potpuno električne modele ${nBrands} brenda: ${brandNames}. Postepeno dodajemo i električne automobile drugih proizvođača, a nove modele čim ih uvoznici objave.`,
-    `Na sajtu trenutno prikazujemo potpuno električne modele ${nBrands} brenda: ${brandNamesTxt}. Postepeno dodajemo i električne automobile drugih proizvođača, a nove modele čim ih uvoznici objave.`],
+    `Na sajtu trenutno prikazujemo potpuno električne modele ${nBrands} ${pluralBrands(nBrands)}: ${brandNames}. Postepeno dodajemo i električne automobile drugih proizvođača, a nove modele čim ih uvoznici objave.`,
+    `Na sajtu trenutno prikazujemo potpuno električne modele ${nBrands} ${pluralBrands(nBrands)}: ${brandNamesTxt}. Postepeno dodajemo i električne automobile drugih proizvođača, a nove modele čim ih uvoznici objave.`],
   ['Koji električni SUV modeli se prodaju u Srbiji?',
-    `Na sajtu je trenutno ${nSuv} električnih SUV modela, među njima BYD Atto 2, BYD Sealion 7, Kia EV9, Hyundai IONIQ 5, Ford Explorer EV, Porsche Macan 4 i Toyota bZ4X. Kompletan spisak nalazi se na stranici <a href="elektricni-suv">Električni SUV</a>.`,
-    `Na sajtu je trenutno ${nSuv} električnih SUV modela, među njima BYD Atto 2, BYD Sealion 7, Kia EV9, Hyundai IONIQ 5, Ford Explorer EV, Porsche Macan 4 i Toyota bZ4X. Kompletan spisak nalazi se na stranici Električni SUV.`],
+    `Na sajtu je trenutno ${nSuv} električnih SUV modela, među njima BYD Atto 2, BYD Sealion 7, Kia EV9, Hyundai IONIQ 5, Ford Explorer EV i Toyota bZ4X. Kompletan spisak nalazi se na stranici <a href="elektricni-suv">Električni SUV</a>.`,
+    `Na sajtu je trenutno ${nSuv} električnih SUV modela, među njima BYD Atto 2, BYD Sealion 7, Kia EV9, Hyundai IONIQ 5, Ford Explorer EV i Toyota bZ4X. Kompletan spisak nalazi se na stranici Električni SUV.`],
   ['Gde mogu zakazati test vožnju?',
     'Test vožnju zakazujete direktno kod ovlašćenog distributera. Spisak distributera po gradovima nalazi se na stranici <a href="distributeri">Distributeri</a>, a kontakti i na stranici svakog brenda i modela.',
     'Test vožnju zakazujete direktno kod ovlašćenog distributera. Spisak distributera po gradovima nalazi se na stranici Distributeri, a kontakti i na stranici svakog brenda i modela.'],
@@ -312,11 +312,11 @@ const js = cmpbar + consentSrc.replace('__GA__', GA_ID);
         <div>
           <article>
             <h3>Zašto je u Srbiji sve više električnih automobila?</h3>
-            <p>Izbor električnih automobila u Srbiji brzo raste, od malih gradskih modela do SUV vozila i pikapa. Sve više proizvođača nudi modele sa dometom od 400 km i više, Državna subvencija od 5.000 evra za nov električni automobil važila je do 1. decembra 2026, a program za 2027. još nije objavljen. Detalje pročitajte u vodiču <a href="subvencije-elektricni-automobili">Subvencije za električne automobile</a>.</p>
+            <p>Izbor električnih automobila u Srbiji brzo raste, od malih gradskih modela do SUV vozila i pikapa. Sve više proizvođača nudi modele sa dometom od 400 km i više. Državna subvencija od 5.000 evra za nov električni automobil važila je do 1. decembra 2026, a program za 2027. još nije objavljen. Detalje pročitajte u vodiču <a href="subvencije-elektricni-automobili">Subvencije za električne automobile</a>.</p>
           </article>
           <article>
             <h3>Koje brendove pratimo?</h3>
-            <p>Na sajtu su električni modeli {nBrands} brenda prisutna u Srbiji: <Fragment set:html={brandNames} />. Ponuda ide od gradskih modela kao što su Leapmotor T03, Dongfeng Box i BYD Dolphin Surf, preko kompaktnih SUV modela, do električnih pikapa JAC T9 EV i Foton eTunland. Prikazujemo samo potpuno električne modele, bez hibrida.</p>
+            <p>Na sajtu su električni modeli {nBrands} {pluralBrands(nBrands)} {nBrands % 10 === 1 && nBrands % 100 !== 11 ? 'prisutnog' : pluralBrands(nBrands) === 'brenda' ? 'prisutna' : 'prisutnih'} u Srbiji: <Fragment set:html={brandNames} />. Ponuda ide od gradskih modela kao što su Leapmotor T03 i BYD Dolphin Surf, preko kompaktnih SUV modela, do električnog pikapa JAC T9 EV. Prikazujemo samo potpuno električne modele, bez hibrida.</p>
           </article>
         </div>
         <div class="faq">

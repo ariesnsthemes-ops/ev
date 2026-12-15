@@ -19,7 +19,6 @@ faq:
 sources:
   - ["Škoda Storyboard: vožnja električnog automobila zimi", "https://www.skoda-storyboard.com/sr/emobilnost-sr/voznja-elektricnog-automobila-zimi-prakticni-saveti-vozaca-i-strucnjaka/"]
   - ["Biznis.rs: kako zimi ostvariti što veći domet", "https://biznis.rs/biznis/infrastruktura/kako-zimi-ostvariti-sto-veci-domet-elektricnog-automobila/"]
-  - ["Volvo: domet električnog automobila zimi", "https://www.volvocars.com/ba/news/electrification/maximising-range-in-your-electric-car-during-winter/"]
 related: ["javni-punjaci-u-srbiji", "koliko-kosta-punjenje-elektricnog-automobila", "polovni-elektricni-automobil"]
 ---
 

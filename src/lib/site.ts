@@ -11,6 +11,10 @@ import mcontentJson from '../data/model_content.json';
 import dimsJson from '../data/model_dims.json';
 import pricesJson from '../data/prices.json';
 import { asciiKey, num, slugify } from './util';
+import switches from '../../site.config.mjs';
+
+/** Brands hidden site-wide until their importer agrees (site.config.mjs HIDDEN_BRANDS). */
+export const HIDDEN_BRANDS: Set<string> = new Set((switches as any).HIDDEN_BRANDS ?? []);
 
 export interface Dealer {
   city: string; name: string; role?: string; address?: string; zip?: string;
@@ -78,7 +82,7 @@ export const brands: Record<string, Brand> = {};
 export const models: Record<string, Model> = {};
 
 for (const [slug, c] of Object.entries(content)) {
-  if (slug.startsWith('_')) continue;
+  if (slug.startsWith('_') || HIDDEN_BRANDS.has(slug)) continue;
   const d = data[c.data_slug];
   const ids: string[] = [];
   for (const m of d.models) {

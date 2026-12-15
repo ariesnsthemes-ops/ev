@@ -2,7 +2,7 @@
 import { ADS_ENABLED, DOMAIN, SITE, UPDATED } from '../config';
 import { CATS } from './lists';
 import { ALL_IDS, DIMS, ORDER, brands, changedOf, citiesOf, kwhTxt, models, rangeTxt } from './site';
-import { joinSr, mm, pyjson } from './util';
+import { joinSr, mm, pyjson, pluralBrands } from './util';
 import { blogFiles } from './blog';
 
 /** Every page address (without .html), the way the old build listed them: index first, then sorted. */
@@ -58,7 +58,7 @@ export function fullData(): { text: string; json: string } {
   const full = [`# ${SITE}: kompletni podaci`, '',
     '> Nezavisan informativni sajt o potpuno električnim automobilima (BEV) koji se zvanično prodaju u Srbiji. Bez hibrida. Okvirne početne cene sa datumom nalaze se samo na stranicama modela (cene se menjaju; tačnu cenu daje ovlašćeni distributer).',
     '> Domet je po WLTP normi, za verziju sa najvećim dometom. Podaci su sa zvaničnih sajtova proizvođača i uvoznika. Prazno polje znači da proizvođač podatak ne objavljuje.',
-    `> Ukupno: ${ALL_IDS.length} modela, ${nBrands} brendova. Poslednje ažuriranje: ${UPDATED}.`, ''];
+    `> Ukupno: ${ALL_IDS.length} modela, ${nBrands} ${pluralBrands(nBrands)}. Poslednje ažuriranje: ${UPDATED}.`, ''];
   const data: unknown[] = [];
   for (const s of ORDER) {
     const b = brands[s];

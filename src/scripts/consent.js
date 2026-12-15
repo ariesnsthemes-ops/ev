@@ -15,7 +15,7 @@
   var box=null;
   function show(){
     if(!box){box=document.createElement('div');box.className='ck';box.setAttribute('role','dialog');box.setAttribute('aria-live','polite');box.setAttribute('aria-label','Kolačići');
-      var base=/\/(modeli|brendovi)\//.test(location.pathname)?'../':'';
+      var base=/\/(modeli|brendovi|blog)\//.test(location.pathname)?'../':'';
       box.innerHTML='<p>Koristimo kolačiće za anonimnu statistiku poseta (Google Analytics), samo uz vašu saglasnost. <a href="'+base+'politika-privatnosti#kolacici">Saznajte više</a></p>'
         +'<div class="ck-btns"><button type="button" class="btn btn-ghost" data-ck="denied">Odbij</button><button type="button" class="btn btn-dark" data-ck="granted">Prihvati</button></div>';
       box.addEventListener('click',function(e){var b=e.target.closest('[data-ck]');if(!b)return;var c=b.getAttribute('data-ck');save(c);box.hidden=true;
@@ -23,6 +23,9 @@
       document.body.appendChild(box)}
     box.hidden=false}   /* no auto-focus: it drew a focus ring around "Prihvati" before the visitor did anything */
   document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('[data-cookie-settings]');if(a){e.preventDefault();show()}});
+  /* phone and email clicks (dealers, importers): GA's enhanced measurement already counts links to other sites, not these */
+  document.addEventListener('click',function(e){if(!loaded)return;var a=e.target.closest&&e.target.closest('a[href^="tel:"],a[href^="mailto:"]');if(!a)return;
+    var h=a.getAttribute('href');gtag('event','kontakt_klik',{metod:h.indexOf('tel:')===0?'telefon':'email',kontakt:h.replace(/^(tel|mailto):/,''),stranica:location.pathname})});
   function init(){var c=read();if(c==='granted')loadGA();else if(c!=='denied')show()}
   if(document.readyState!=='loading')init();else document.addEventListener('DOMContentLoaded',init);
 })();

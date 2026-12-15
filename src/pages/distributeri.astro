@@ -7,7 +7,7 @@ import { NOTE, SITE } from '../config';
 import { crumbs, dealerCard, ldBreadcrumbs, ldDealer, type Crumb } from '../lib/html';
 import { cityEntries, cityOrder, dealerCount } from '../lib/dealers';
 import { ORDER, brands } from '../lib/site';
-import { E, joinSr, slugify } from '../lib/util';
+import { E, joinSr, slugify, pluralBrands } from '../lib/util';
 import dealersJs from '../scripts/dealers.js?raw';
 
 const cityCnt: Record<string, number> = {}, brandCnt: Record<string, number> = {};
@@ -36,7 +36,7 @@ const crumb: Crumb[] = [['Početna', 'index.html'], ['Distributeri', 'distribute
 const intro = `Spisak ${dealerCount} ovlašćenih distributera električnih automobila u ${cityOrder.length} gradova Srbije: ${joinSr(cityOrder)}. `
   + 'Za svakog distributera navedeni su brendovi, adresa, telefon, email i radno vreme.';
 const nBrands = ORDER.filter((x) => brands[x].dealers.length).length;
-const desc = `Ovlašćeni distributeri električnih automobila u Srbiji za ${nBrands} brendova, od Audija do Volva: adrese, telefoni i radno vreme u gradovima ${joinSr(cityOrder.slice(0, 6))} i drugim.`.slice(0, 300);
+const desc = `Ovlašćeni distributeri električnih automobila u Srbiji za ${nBrands} ${pluralBrands(nBrands)}: adrese, telefoni i radno vreme u gradovima ${joinSr(cityOrder.slice(0, 6))} i drugim.`.slice(0, 300);
 ---
 <Base path="distributeri.html" title={`Distributeri električnih automobila u Srbiji | ${SITE}`} desc={desc} ld={[ldBreadcrumbs(crumb), ...ld]} extraJs={dealersJs}>
 <main id="top">

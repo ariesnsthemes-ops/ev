@@ -1,4 +1,5 @@
 ---
+draft: true  # privremeno skriveno: pominje brend koji čeka saglasnost (vidi docs/skriveni-brendovi.md)
 title: "Električni automobili sa 7 sedišta u Srbiji"
 h1: "Električni automobil sa 7 sedišta: koji modeli se prodaju u Srbiji"
 description: "Električni SUV-ovi sa tri reda sedišta koji se prodaju u Srbiji: Hyundai IONIQ 9, Kia EV9 i Volvo EX90. Domet, baterija i dimenzije jedan pored drugog."

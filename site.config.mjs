@@ -3,7 +3,7 @@ export default {
   /** Public address of the site; change here if it goes live on another domain. */
   DOMAIN: 'https://www.evomobil.rs',
   /** true = private preview: every page gets a noindex tag and _headers sends X-Robots-Tag noindex. false = public. */
-  NOINDEX: true,
+  NOINDEX: false,
   /**
    * false = everything for selling ads is left out: the Oglašavanje page, the demo page (primer-oglasa.html),
    *         oglasi@evomobil.rs, the "Zakupi" buttons, ad codes and links to Oglašavanje; the ad spots on the
@@ -26,6 +26,12 @@ export default {
   HERO_LAYOUT: 'single',
   /** Look of the demo photos in the empty ad spots on the homepage: 'photo', 'fade' or 'multiply'. */
   PH_STYLE: 'photo',
+  /**
+   * Brendovi privremeno skriveni sa celog sajta (stranica brenda, modeli, pretraga, poređenje, liste, sitemap, podaci).
+   * Za vraćanje brenda: obriši njegov slug iz liste i ponovo objavi sajt. Podaci ostaju netaknuti u src/data.
+   * Decembar 2026: čeka se saglasnost uvoznika.
+   */
+  HIDDEN_BRANDS: ['audi', 'bmw', 'changan', 'cupra', 'dacia', 'dongfeng', 'fiat', 'foton', 'mini', 'porsche', 'renault', 'volkswagen', 'volvo'],
   /** Google Analytics 4 measurement ID ('G-...'); empty = analytics never loads. */
-  GA_ID: '',
+  GA_ID: 'G-VX9ZLERVPW',
 };

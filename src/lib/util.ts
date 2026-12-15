@@ -31,6 +31,11 @@ export function joinSr(items: string[]): string {
   return items.length === 1 ? items[0] : items.slice(0, -1).join(', ') + ' i ' + items[items.length - 1];
 }
 
+/** "1 brend", "22 brenda", "19 brendova". */
+export function pluralBrands(n: number): string {
+  const u = n % 10, t = n % 100;
+  return u === 1 && t !== 11 ? 'brend' : u >= 2 && u <= 4 && (t < 12 || t > 14) ? 'brenda' : 'brendova';
+}
 export function pluralModels(n: number): string {
   if (n % 10 === 1 && n % 100 !== 11) return `${n} električni model`;
   if (n % 10 >= 2 && n % 10 <= 4 && !(n % 100 >= 12 && n % 100 <= 14)) return `${n} električna modela`;
