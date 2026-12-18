@@ -177,6 +177,22 @@ def main():
         if not per:
             fail('U obaveštenju nije pronađen period važenja cena (od ... do ...).', src)
         p_start, p_end = per
+        if now < p_start and p_start - now <= dt.timedelta(days=2):
+            # The Ministry often publishes Friday's notice in the morning, valid from 15:00. GitHub also runs
+            # scheduled jobs hours late, so a morning check can land here. The current prices are still valid:
+            # change nothing and leave it to the Friday runs after 15:00.
+            try:
+                nb = price(text, r'(?:evro\s*)?premijum\s*bmb\s*95', 'BMB 95', src)
+                nd = price(text, r'evro\s*dizel', 'Evrodizel', src)
+                upcoming = f'BMB 95 {nb} RSD/l, Evrodizel {nd} RSD/l'
+            except SystemExit:
+                upcoming = 'cene se nisu mogle pročitati'
+            msg = (f'Nove cene su objavljene, ali važe tek od {p_start:%d.%m.%Y. %H:%M} ({upcoming}). '
+                   f'Do tada važe trenutne (BMB 95 {old["benzin"]}, Evrodizel {old["dizel"]} RSD/l); '
+                   'upisaće ih provera posle 15:00. Ništa nije promenjeno.')
+            print(msg)
+            summary('### Cene goriva: nove cene najavljene\n\n' + msg + f'\n\nIzvor: {src}\n')
+            return
         if not p_start <= now < p_end:
             fail(f'Najnovije obaveštenje važi od {p_start:%d.%m.%Y. %H:%M} do {p_end:%d.%m.%Y. %H:%M}, a provera je '
                  f'{now:%d.%m.%Y. %H:%M}. Nove cene još nisu objavljene ili ih skripta ne vidi.', src)

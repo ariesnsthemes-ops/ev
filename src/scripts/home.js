@@ -16,9 +16,9 @@
   const slides=[
     {free:true,b:'SLOBODNO',m:'Pozicija 1',bg:'../img/evomobil-elektricni-automobil.webp'},
     {free:true,b:'SLOBODNO',m:'Pozicija 2',bg:'../img/evomobil-punjac-stanica.webp'},
-    {free:true,b:'SLOBODNO',m:'Pozicija 3',bg:'../img/evomobil-ekran-punjenje.webp'},
+    {free:true,b:'SLOBODNO',m:'Pozicija 3',bg:'../img/evomobil-ekran-punjenje-v2.webp'},
     {free:true,b:'SLOBODNO',m:'Pozicija 4',bg:'../img/evomobil-far-elektricnog-automobila.webp'},
-    {free:true,b:'SLOBODNO',m:'Pozicija 5',bg:'../img/evomobil-kabl-za-punjenje.webp'}
+    {free:true,b:'SLOBODNO',m:'Pozicija 5',bg:'../img/evomobil-kabl-za-punjenje-v2.webp'}
   ];
   // HERO_LAYOUT (site.config.mjs): 'single' = one full-width photo, 4 photos starting with the charging station, 5 s per photo;
   // 'triple' = large photo plus two side tiles, 6 s per photo

@@ -5,6 +5,8 @@
 # the extra run does no harm. Each run writes today's date as "provereno" (shown on the site as
 # "cene na dan ...") and changes the prices only when they changed.
 # When src/data/gorivo.json changed, the run commits it; that push makes Cloudflare rebuild and publish the site.
+# If the newest notice is already published but starts later (Friday morning, valid from 15:00), the run
+# succeeds and changes nothing; the Friday runs after 15:00 write the new prices.
 # If the source can't be read, the newest notice is not for the current week, or the numbers look wrong,
 # the run fails, nothing on the site changes (not even the check date),
 # and GitHub emails you ("Run failed: Cene goriva"). Every run is listed under Actions > Cene goriva.
@@ -18,6 +20,8 @@ on:
     - cron: '10 14 * * 5'    # Friday 15:10 winter time / 16:10 summer time
     - cron: '10 15 * * 5'    # Friday 16:10 winter time (retry) / 17:10 summer time
     - cron: '10 16 * * 5'    # Friday 17:10 winter time (second retry)
+    - cron: '40 17-22 * * 5' # Friday evening, every hour: GitHub often starts scheduled runs hours late,
+                             # so extra runs make sure Friday's new prices are written the same day
   workflow_dispatch:         # "Run workflow" button: leave both fields empty for a normal check,
     inputs:                  # or fill both to write the prices by hand when the source can't be read
       benzin:
