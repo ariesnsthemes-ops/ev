@@ -1,6 +1,5 @@
-# Monthly check of the car "from" prices shown in the footnote of every model page.
-# Runs on the first Wednesday of the month at about 6:20 (Belgrade, winter) / 7:20 (summer).
-# GitHub cron cannot say "first Wednesday", so it starts every Wednesday and stops at once after the 7th.
+# Twice-monthly check of the car "from" prices shown in the footnote of every model page.
+# Runs on the 1st and the 15th of the month at about 6:20 (Belgrade, winter) / 7:20 (summer).
 #
 # The run reads every importer's site and the dealers' sites (scripts/update_prices.py), cross-checks the prices,
 # updates src/data/prices.json and OPENS A PULL REQUEST with the report table: nothing goes live until you merge it
@@ -19,7 +18,7 @@ name: Cene automobila
 
 on:
   schedule:
-    - cron: '20 5 * * 3'     # every Wednesday 05:20 UTC; the first step lets only the first Wednesday through
+    - cron: '20 5 1,15 * *'  # 1st and 15th of the month, 05:20 UTC
   workflow_dispatch: {}
 
 env:
@@ -39,14 +38,9 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 75
     steps:
-      - name: Only the first Wednesday of the month (manual runs always go)
+      - name: Gate (the schedule already runs only on the 1st and 15th; manual runs always go)
         id: gate
-        run: |
-          if [ "${{ github.event_name }}" = "schedule" ] && [ "$(date -u +%-d)" -gt 7 ]; then
-            echo "Nije prva sreda u mesecu, preskačem."; echo "go=false" >> "$GITHUB_OUTPUT"
-          else
-            echo "go=true" >> "$GITHUB_OUTPUT"
-          fi
+        run: echo "go=true" >> "$GITHUB_OUTPUT"
 
       - uses: actions/checkout@v4
         if: steps.gate.outputs.go == 'true'

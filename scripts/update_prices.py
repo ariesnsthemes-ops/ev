@@ -8,7 +8,7 @@ importer and dealers disagree -> review, not applied; no importer price but 2+ d
 one dealer only -> review, not applied. "Agree" = within 100 EUR or 0.5 %.
 Report: scripts/prices-report.md (pull request), .html and .pdf (printable table, workflow artifact).
 The model page shows the price only in a small footnote with the check date (see src/pages/modeli/[id].astro).
-Run by .github/workflows/cene-automobila.yml on the first Wednesday of the month; the run opens a pull request
+Run by .github/workflows/cene-automobila.yml on the 1st and the 15th of the month; the run opens a pull request
 with a report, so every change can be checked before it goes live.
 
 Per model, in src/data/prices.json -> models:

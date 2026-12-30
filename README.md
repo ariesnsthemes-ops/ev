@@ -125,7 +125,7 @@ within the last 120 days; older prices disappear on their own. With a price, the
 `scripts/update_prices.py` reads the prices from the importers' sites (model page, price-list page or PDF) and from
 the dealer sites listed per brand in `brand_content.json`, and cross-checks them: a price counts as confirmed when the
 importer and at least one dealer agree (or two dealers, when the importer shows none). Disagreements are not applied.
-GitHub runs it on the first Wednesday of the month (Actions > Cene automobila) and opens a pull request with the report
+GitHub runs it on the 1st and the 15th of the month (Actions > Cene automobila) and opens a pull request with the report
 table: what changed, what to check, what was not found. The same table as PDF: the run's page > Artifacts > izvestaj-cene.
 Merge the pull request and Cloudflare publishes the site. More dealer websites in `brand_content.json` = more cross-checks.
 
