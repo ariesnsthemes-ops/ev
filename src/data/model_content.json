@@ -148,9 +148,11 @@
  "mg-mgs5-ev": {
   "desc": [
    "MGS5 EV je kompaktni električni SUV iz ponude brenda MG.",
-   "Namenjen je vozačima koji žele povišen položaj sedenja i praktičnost SUV modela uz električni pogon."
+   "Namenjen je vozačima koji žele povišen položaj sedenja i praktičnost SUV modela uz električni pogon.",
+   "Kod nas se nudi sa baterijama od 49 i 64 kWh, za domet od 340 do 480 km po WLTP normi."
   ],
-  "kwh": 64
+  "kwh": "49 / 64",
+  "range_text": "340 / 480 km"
  },
  "dongfeng-box": {
   "desc": [
