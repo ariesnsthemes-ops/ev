@@ -1,0 +1,50 @@
+# Charger map refresh (stranica /punjaci). Sources: Open Charge Map (Serbia and Kosovo and Metohija)
+# and OpenStreetMap (Overpass API). The script is scripts/update_chargers.py.
+# Runs every Monday at about 5:00 (Belgrade); GitHub may start it later than that.
+# Open Charge Map needs a free API key: openchargemap.org > My Profile > My Apps > Register an application,
+# then in GitHub: Settings > Secrets and variables > Actions > New repository secret, name OCM_API_KEY.
+# Without the key only OpenStreetMap is refreshed and the Open Charge Map files stay as they are.
+# A source that doesn't answer, or returns less than half the locations it had before, is skipped and
+# its old file is kept. The run fails (GitHub emails "Run failed: Punjači") only when nothing could be refreshed.
+# When a data file changed, the run commits it; that push makes Cloudflare rebuild and publish the site.
+# Hand-added chargers (src/data/chargers-extra.json) are never changed by this run.
+name: Punjači
+
+on:
+  schedule:
+    - cron: '7 4 * * 1'      # Monday 5:07 winter time / 6:07 summer time
+  workflow_dispatch:         # "Run workflow" button: refresh now
+
+permissions:
+  contents: write
+
+concurrency:
+  group: punjaci
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Read chargers (Open Charge Map, OpenStreetMap)
+        env:
+          OCM_API_KEY: ${{ secrets.OCM_API_KEY }}
+        run: python3 scripts/update_chargers.py
+
+      - name: Commit and push if the charger data changed (Cloudflare then rebuilds)
+        run: |
+          FILES="src/data/chargers-ocm.json src/data/chargers-ocm-kosovo.json src/data/chargers-osm.geojson"
+          if git diff --quiet -- $FILES; then echo "Nema promena."; exit 0; fi
+          git config user.name "evomobil punjaci"
+          git config user.email "office@evomobil.rs"
+          git add $FILES
+          git commit -m "Punjači: osveženi podaci ($(date -u +%Y-%m-%d))"
+          git pull --rebase --autostash
+          git push
