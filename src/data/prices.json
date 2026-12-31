@@ -1416,7 +1416,8 @@
       "note": "samo uvoznik",
       "multi": true,
       "dealer_urls": {},
-      "source": "uvoznik"
+      "source": "uvoznik",
+      "skip": "nije više u ponudi (menja ga ID. Tiguan)"
     },
     "volkswagen-id-5": {
       "name": "Volkswagen ID.5",
@@ -1429,7 +1430,8 @@
       "note": "samo uvoznik",
       "multi": true,
       "dealer_urls": {},
-      "source": "uvoznik"
+      "source": "uvoznik",
+      "skip": "nije više u ponudi (menja ga ID. Tiguan)"
     },
     "volkswagen-id-7": {
       "name": "Volkswagen ID.7",
@@ -1444,6 +1446,19 @@
       "dealer_urls": {},
       "source": "uvoznik"
     },
+    "volkswagen-id-cross": {
+      "name": "Volkswagen ID. Cross",
+      "match": "ID. Cross",
+      "url": "https://www.volkswagen.rs/modeli-i-konfigurator/svi-modeli?FUEL=Elektro",
+      "price_eur": 31185,
+      "checked": "2026-12-31",
+      "changed": "2026-12-31",
+      "status": "ok",
+      "note": "samo uvoznik",
+      "multi": true,
+      "dealer_urls": {},
+      "source": "uvoznik"
+    },
     "volkswagen-id-polo": {
       "name": "Volkswagen ID. Polo",
       "match": "ID. Polo",
@@ -1451,6 +1466,19 @@
       "price_eur": 24995,
       "checked": "2026-11-28",
       "changed": "2026-11-28",
+      "status": "ok",
+      "note": "samo uvoznik",
+      "multi": true,
+      "dealer_urls": {},
+      "source": "uvoznik"
+    },
+    "volkswagen-id-tiguan": {
+      "name": "Volkswagen ID. Tiguan",
+      "match": "ID. Tiguan",
+      "url": "https://www.volkswagen.rs/modeli-i-konfigurator/svi-modeli?FUEL=Elektro",
+      "price_eur": 44415,
+      "checked": "2026-12-31",
+      "changed": "2026-12-31",
       "status": "ok",
       "note": "samo uvoznik",
       "multi": true,

@@ -5,3 +5,8 @@
 # Stranica o subvencijama vise nije vezana za godinu (decembar 2026). 301 = trajno.
 /subvencije-elektricni-automobili-2026 /subvencije-elektricni-automobili 301
 /subvencije-elektricni-automobili-2026.html /subvencije-elektricni-automobili 301
+
+# VW ID.4 i ID.5 vise nisu u ponudi, menja ih ID. Tiguan (decembar 2026). 301 = trajno.
+/modeli/volkswagen-id-4 /modeli/volkswagen-id-tiguan 301
+/modeli/volkswagen-id-5 /modeli/volkswagen-id-tiguan 301
+/blog/skoda-elroq-vs-volkswagen-id-4 /blog/skoda-elroq-vs-volkswagen-id-tiguan 301

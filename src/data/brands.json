@@ -1639,7 +1639,9 @@
           "battery_kwh": [
             58.0,
             79.0
-          ]
+          ],
+          "listed_on_site": false,
+          "hidden_note": "sakriveno 2026-12-31: nije više u ponudi u Srbiji, menja ga ID. Tiguan (Bojan). Vraćanje: obrisati listed_on_site i red u public/_redirects"
         },
         {
           "name": "ID.5",
@@ -1649,7 +1651,9 @@
           "battery_kwh": [
             77.0,
             79.0
-          ]
+          ],
+          "listed_on_site": false,
+          "hidden_note": "sakriveno 2026-12-31: nije više u ponudi u Srbiji, menja ga ID. Tiguan (Bojan). Vraćanje: obrisati listed_on_site i red u public/_redirects"
         },
         {
           "name": "ID.7",
@@ -1669,6 +1673,26 @@
           "battery_kwh": [
             37.0,
             52.0
+          ]
+        },
+        {
+          "name": "ID. Cross",
+          "powertrain": "EV",
+          "body": "SUV",
+          "range_wltp_km": 426,
+          "battery_kwh": [
+            37.0,
+            52.0
+          ]
+        },
+        {
+          "name": "ID. Tiguan",
+          "powertrain": "EV",
+          "body": "SUV",
+          "range_wltp_km": 607,
+          "battery_kwh": [
+            58.0,
+            77.0
           ]
         }
       ],

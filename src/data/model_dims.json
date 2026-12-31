@@ -1303,6 +1303,20 @@
   "notes": "VW Austria, ID.7 Pro: height without roof rails 1534. VW UK lists height 1536 and width 2141. The UK page mislabels 2141 as 'excluding mirrors', but it is presumably the width including mirrors. The UK page also gives 1862 excluding mirrors. No official ground clearance found. | fill: No ground clearance on volkswagen.at (alle-varianten), volkswagen.de tech data, volkswagen.co.uk dimensions, or newsroom press kit PDF. (Seats 5 confirmed at https://www.volkswagen.at/id7/id7/technische-daten/alle-varianten, not requested.)"
  },
  {
+  "id": "volkswagen-id-cross",
+  "length_mm": 4153,
+  "width_mm": 1794,
+  "width_note": "bez retrovizora",
+  "height_mm": 1581,
+  "clearance_mm": 140,
+  "seats": 5,
+  "sources": [
+   "https://www.volkswagen-newsroom.com/en/at-a-glance-id-cross-20525",
+   "https://www.volkswagen.rs/id-cross/id-cross"
+  ],
+  "notes": "Dimensions, seats and ground clearance from the VW newsroom fact sheet. Range 426 km, 105 kW DC, boot and towing from volkswagen.rs; 37 kWh version: 324 km (volkswagen.rs configurator, ID. Cross Trend)."
+ },
+ {
   "id": "volkswagen-id-polo",
   "length_mm": 4053,
   "width_mm": 1816,
@@ -1315,6 +1329,20 @@
    "https://www.volkswagen-newsroom.com/en/at-a-glance-id-polo-20359"
   ],
   "notes": "Dimensions from VW UK; seats from VW newsroom ('seats five people'). No official ground clearance found. | fill: No ground clearance in volkswagen.at technische-daten (trend), newsroom fact sheet, world-premiere and international media drive press kits."
+ },
+ {
+  "id": "volkswagen-id-tiguan",
+  "length_mm": 4618,
+  "width_mm": 1855,
+  "width_note": "bez retrovizora",
+  "height_mm": 1635,
+  "clearance_mm": null,
+  "seats": 5,
+  "sources": [
+   "https://www.volkswagen-newsroom.com/en/volkswagen-id-tiguan-llm-optimized-facts-version-20806",
+   "https://www.volkswagen.rs/id-tiguan/id-tiguan"
+  ],
+  "notes": "VW newsroom: length 4618-4628 depending on version, height 'maximum' 1635. WLTP 454 km for 58 kWh Trend (volkswagen.rs configurator), up to 607 km (77 kWh RWD). volkswagen.rs: more than 600 km, 29 min, boot 534 l, frunk 32 l, towing up to 2000 kg. Ground clearance not stated."
  },
  {
   "id": "volvo-ex30",
