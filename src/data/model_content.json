@@ -27,7 +27,7 @@
   ],
   "kwh": 74.8,
   "intro": [
-   "Atto 3 Evo je temeljno prerađen BYD Atto 3, i razlika se vidi u brojkama. Baterija je porasla na 74,8 kWh (LFP), domet na do 510 km po WLTP normi, a nova arhitektura od 800 V dozvoljava brzo punjenje snagom do 220 kW, pa od 10 do 80 % stiže za oko 25 minuta. Pogon je sada na zadnjim točkovima, a auto je dug 4,46 m. Prtljažnik ima 490 litara, a ispod prednjeg poklopca je još 101 litar. Testovi zameraju nešto manje prostora za glavu pozadi. Poredi se najčešće sa Škodom Enyaq."
+   "Atto 3 Evo je temeljno prerađen BYD Atto 3, i razlika se vidi u brojkama. Baterija je porasla na 74,8 kWh (LFP), domet na do 510 km po WLTP normi, a nova arhitektura od 800 V dozvoljava brzo punjenje snagom do 220 kW, pa od 10 do 80 % stiže za oko 25 minuta. Pogon je sada na zadnjim točkovima, a auto je dug 4,46 m. Prtljažnik ima 490 litara, a ispod prednjeg poklopca je još 101 litar. Testovi zameraju nešto manje prostora za glavu pozadi. Poredi se najčešće sa Škodom Enyaq i VW ID.4."
   ]
  },
  "byd-seal": {
@@ -47,7 +47,7 @@
   ],
   "kwh": "82,5 / 91,3",
   "intro": [
-   "BYD Sealion 7 je veliki porodični SUV kupe oblika, dug 4,83 m. Kod nas se nudi sa baterijama od 82,5 i 91,3 kWh i dometom do 502 km po WLTP normi. Osnovne verzije na brzom punjaču primaju do 150 kW i od 10 do 80 % pune za nešto više od pola sata. Prtljažnik ima oko 500 litara pozadi i 58 litara napred, dovoljno za porodično putovanje. Kosi krov kupe oblika uzima malo prostora za glavu pozadi, pa se pre kupovine isplati sesti na zadnje sedište. U istoj klasi su Škoda Enyaq Coupé i Kia EV6."
+   "BYD Sealion 7 je veliki porodični SUV kupe oblika, dug 4,83 m. Kod nas se nudi sa baterijama od 82,5 i 91,3 kWh i dometom do 502 km po WLTP normi. Osnovne verzije na brzom punjaču primaju do 150 kW i od 10 do 80 % pune za nešto više od pola sata. Prtljažnik ima oko 500 litara pozadi i 58 litara napred, dovoljno za porodično putovanje. Kosi krov kupe oblika uzima malo prostora za glavu pozadi, pa se pre kupovine isplati sesti na zadnje sedište. U istoj klasi su Škoda Enyaq Coupé, VW ID.5 i Kia EV6."
   ]
  },
  "changan-deepal-s05": {
@@ -272,28 +272,28 @@
   "kwh": "58 / 77 / 79",
   "range_text": "444 / 553 / 602 km",
   "intro": [
-   "Električni Ford Explorer nema mnogo veze sa američkim SUV-om istog imena: dug je 4,47 m i napravljen na Volkswagenovoj platformi MEB. U najdužoj verziji domet prelazi 600 km po WLTP normi. Verzija sa zadnjim pogonom puni se od 10 do 80 % za oko 28 minuta, a sa pogonom na sve točkove za oko 26. Prtljažnik ima 470 litara (445 kod pogona na sve točkove), manje od ID.4, a prednjeg prtljažnika nema. Zato je između sedišta pretinac od 17 litara, u koji staje i laptop. U istoj klasi su Škoda Elroq i Kia EV3."
+   "Električni Ford Explorer nema mnogo veze sa američkim SUV-om istog imena: dug je 4,47 m i napravljen na Volkswagenovoj platformi MEB, kao VW ID.4. U najdužoj verziji domet prelazi 600 km po WLTP normi. Verzija sa zadnjim pogonom puni se od 10 do 80 % za oko 28 minuta, a sa pogonom na sve točkove za oko 26. Prtljažnik ima 470 litara (445 kod pogona na sve točkove), manje od ID.4, a prednjeg prtljažnika nema. Zato je između sedišta pretinac od 17 litara, u koji staje i laptop. U istoj klasi su VW ID.4, Škoda Elroq i Kia EV3."
   ]
  },
  "ford-capri": {
   "kwh": "58 / 77 / 79",
   "range_text": "464 / 627 / 592 km",
   "intro": [
-   "Ford Capri nosi ime čuvenog kupea iz sedamdesetih, ali je danas električni SUV kupe linije, dug 4,63 m, napravljen na Volkswagenovoj platformi MEB. Prtljažnik je jedna od jačih strana: 572 litra, više nego kod Forda Explorer. U najdužoj verziji domet ide do 627 km po WLTP normi. Brzo punjenje od 10 do 80 % traje oko 26 do 28 minuta, zavisno od verzije. Tehnički je srodan Škodi Enyaq Coupé, pa se sa njom najčešće i poredi."
+   "Ford Capri nosi ime čuvenog kupea iz sedamdesetih, ali je danas električni SUV kupe linije, dug 4,63 m, napravljen na Volkswagenovoj platformi MEB. Prtljažnik je jedna od jačih strana: 572 litra, više nego kod Forda Explorer. U najdužoj verziji domet ide do 627 km po WLTP normi. Brzo punjenje od 10 do 80 % traje oko 26 do 28 minuta, zavisno od verzije. Tehnički je srodan VW ID.5 i Škodi Enyaq Coupé, pa se sa njima najčešće i poredi."
   ]
  },
  "kia-ev3": {
   "kwh": "58,3 / 81,4",
   "range_text": "436 / 605 km",
   "intro": [
-   "Kia EV3 je kompaktni električni SUV dužine 4,3 metra. Kod nas se prodaje sa dve baterije: 58,3 kWh za domet do 436 km i 81,4 kWh za do 605 km po WLTP normi. Veća baterija je retkost u autu ove veličine i ima smisla ako često vozite duže relacije, recimo Beograd–Niš, i ne želite da stajete na punjenje. Prtljažnik prima 460 litara, a ispod prednjeg poklopca je još 25 litara, taman za kablove. Na brzom punjaču od 10 do 80 % puni za oko pola sata. U istom cenovnom rangu najčešće se poredi sa Škodom Elroq."
+   "Kia EV3 je kompaktni električni SUV dužine 4,3 metra. Kod nas se prodaje sa dve baterije: 58,3 kWh za domet do 436 km i 81,4 kWh za do 605 km po WLTP normi. Veća baterija je retkost u autu ove veličine i ima smisla ako često vozite duže relacije, recimo Beograd–Niš, i ne želite da stajete na punjenje. Prtljažnik prima 460 litara, a ispod prednjeg poklopca je još 25 litara, taman za kablove. Na brzom punjaču od 10 do 80 % puni za oko pola sata. U istom cenovnom rangu najčešće se poredi sa Škodom Elroq i VW ID.4."
   ]
  },
  "kia-ev4": {
   "kwh": "58,3 / 81,4",
   "range_text": "440 / 729 km",
   "intro": [
-   "Kia EV4 je električni hečbek dužine 4,43 m, namenjen onima koji ne žele SUV, a traže domet za duža putovanja. Nudi se sa baterijama od 58,3 i 81,4 kWh. Na brzom punjaču od 10 do 80 % puni za 29 do 31 minut, zavisno od baterije. Prtljažnik ima 435 litara, primetno više nego VW Golf, ali je pod prtljažnika malo previsok. Od Kie EV3 je duži i niži, sa više mesta pozadi. U istoj klasi su Peugeot e-308 i Opel Astra Electric."
+   "Kia EV4 je električni hečbek dužine 4,43 m, namenjen onima koji ne žele SUV, a traže domet za duža putovanja. Nudi se sa baterijama od 58,3 i 81,4 kWh. Na brzom punjaču od 10 do 80 % puni za 29 do 31 minut, zavisno od baterije. Prtljažnik ima 435 litara, primetno više nego VW Golf, ali je pod prtljažnika malo previsok. Od Kie EV3 je duži i niži, sa više mesta pozadi. U istoj klasi su VW ID.3 Neo, Peugeot e-308 i Opel Astra Electric."
   ]
  },
  "kia-ev6": {
@@ -382,7 +382,7 @@
   "kwh": "53 / 77,4",
   "range_text": "429 / 614 km",
   "intro": [
-   "Hyundai Ioniq 6 je električni sedan aerodinamičnog oblika, dug 4,93 m, sa koeficijentom otpora vazduha od svega 0,21. Kod nas se nudi sa baterijama od 53 i 77,4 kWh, za domet od 429 do 614 km po WLTP normi, što je zasluga upravo tog oblika. Punjenje od 10 do 80 % na punjaču od 350 kW traje oko 18 minuta. Prtljažnik ima 401 litar, uz mali prostor napred, ali je plitak i sa uskim otvorom, pa glomazne stvari teško ulaze. Ko traži sedan sa velikim dometom, poredi ga sa BYD Sealom."
+   "Hyundai Ioniq 6 je električni sedan aerodinamičnog oblika, dug 4,93 m, sa koeficijentom otpora vazduha od svega 0,21. Kod nas se nudi sa baterijama od 53 i 77,4 kWh, za domet od 429 do 614 km po WLTP normi, što je zasluga upravo tog oblika. Punjenje od 10 do 80 % na punjaču od 350 kW traje oko 18 minuta. Prtljažnik ima 401 litar, uz mali prostor napred, ali je plitak i sa uskim otvorom, pa glomazne stvari teško ulaze. Ko traži sedan sa velikim dometom, poredi ga sa BYD Sealom i VW ID.7."
   ]
  },
  "hyundai-ioniq-6-n": {
@@ -467,7 +467,7 @@
   "kwh": "58",
   "range_text": "454 km",
   "intro": [
-   "Opel Astra Electric je električna verzija Astre, hečbek dužine 4,37 m. Baterija od 58 kWh daje domet do 454 km po WLTP normi, oko 35 km više nego pre osveženja. Brzo punjenje je ograničeno na 100 kW, pa od 20 do 80 % traje oko pola sata, što je sporije od većine konkurenata. Prtljažnik ima 352 litra, 70 litara manje nego benzinska Astra, a prednjeg prtljažnika nema. Tehnički je blizak Peugeotu e-308, a u klasi je i Kia EV4."
+   "Opel Astra Electric je električna verzija Astre, hečbek dužine 4,37 m. Baterija od 58 kWh daje domet do 454 km po WLTP normi, oko 35 km više nego pre osveženja. Brzo punjenje je ograničeno na 100 kW, pa od 20 do 80 % traje oko pola sata, što je sporije od većine konkurenata. Prtljažnik ima 352 litra, 70 litara manje nego benzinska Astra, a prednjeg prtljažnika nema. Tehnički je blizak Peugeotu e-308, a u klasi su i VW ID.3 Neo i Kia EV4."
   ]
  },
  "opel-frontera-electric": {
@@ -488,7 +488,7 @@
   "kwh": "50",
   "range_text": "362 km",
   "intro": [
-   "Peugeot e-208 je mali električni hečbek dužine 4,06 m i jedan od najprodavanijih električnih automobila u Evropi. Ima bateriju od 50 kWh i domet do 362 km po WLTP normi. Na brzom punjaču prima do 100 kW i od 20 do 80 % puni za oko 25 minuta. Prtljažnik ima 309 litara, isto kao benzinska verzija. Vozačko mesto je specifično: mali volan i instrumenti postavljeni iznad njega (i-Cockpit). Nekim vozačima to odgovara, a nekima volan zaklanja instrumente, pa je probna vožnja ovde posebno važna. Pozadi je nešto tesnije nego kod većine konkurenata. Slične veličine je Citroën ë-C3."
+   "Peugeot e-208 je mali električni hečbek dužine 4,06 m i jedan od najprodavanijih električnih automobila u Evropi. Ima bateriju od 50 kWh i domet do 362 km po WLTP normi. Na brzom punjaču prima do 100 kW i od 20 do 80 % puni za oko 25 minuta. Prtljažnik ima 309 litara, isto kao benzinska verzija. Vozačko mesto je specifično: mali volan i instrumenti postavljeni iznad njega (i-Cockpit). Nekim vozačima to odgovara, a nekima volan zaklanja instrumente, pa je probna vožnja ovde posebno važna. Pozadi je nešto tesnije nego kod većine konkurenata. Slične veličine su Citroën ë-C3 i VW ID.3 Neo."
   ]
  },
  "peugeot-e-2008": {
@@ -510,14 +510,14 @@
   "kwh": "58 / 77",
   "range_text": "451 / 575 km",
   "intro": [
-   "Elroq je Škodin kompaktni električni SUV, dug 4,49 m, i nešto manja, jeftinija alternativa Enyaqu. Nudi se sa baterijama od 58 i 77 kWh, za domet od 451 do 575 km po WLTP normi. Manja baterija je LFP tipa i na brzom punjaču od 10 do 80 % stiže za oko 25 minuta. Prtljažnik ima 470 litara, što je prosečno za klasu, ali je pravilnog oblika. Ako vam je prostor važniji od dimenzija, Enyaq nudi 585 litara prtljažnika. U istom cenovnom rangu kupci ga najčešće porede sa Kiom EV3."
+   "Elroq je Škodin kompaktni električni SUV, dug 4,49 m, i nešto manja, jeftinija alternativa Enyaqu. Nudi se sa baterijama od 58 i 77 kWh, za domet od 451 do 575 km po WLTP normi. Manja baterija je LFP tipa i na brzom punjaču od 10 do 80 % stiže za oko 25 minuta. Prtljažnik ima 470 litara, što je prosečno za klasu, ali je pravilnog oblika. Ako vam je prostor važniji od dimenzija, Enyaq nudi 585 litara prtljažnika. U istom cenovnom rangu kupci ga najčešće porede sa Kiom EV3 i VW ID.4."
   ]
  },
  "skoda-enyaq": {
   "kwh": "58 / 77",
   "range_text": "431 / 582 km",
   "intro": [
-   "Ako vam je prtljažnik na prvom mestu, Škoda Enyaq je teško nadmašiti u ovoj klasi: 585 litara, a sa preklopljenim sedištima 1.710 litara. Auto je dug 4,66 m i nudi se sa baterijama od 58 i 77 kWh, za domet od 431 do 582 km po WLTP normi. Manja baterija se na brzom punjaču napuni od 10 do 80 % za oko 24 minuta, veća za oko 28. Prednjeg prtljažnika nema. Ako vam ovoliko prostora ne treba, Elroq je kraći i jeftiniji, a po tehnici sličan."
+   "Ako vam je prtljažnik na prvom mestu, Škoda Enyaq je teško nadmašiti u ovoj klasi: 585 litara, a sa preklopljenim sedištima 1.710 litara. Auto je dug 4,66 m i nudi se sa baterijama od 58 i 77 kWh, za domet od 431 do 582 km po WLTP normi. Manja baterija se na brzom punjaču napuni od 10 do 80 % za oko 24 minuta, veća za oko 28. Prednjeg prtljažnika nema. Tehnički je blizak VW ID.4, a od njega se razlikuje većim prtljažnikom. Ako vam ovoliko prostora ne treba, Elroq je kraći i jeftiniji, a po tehnici sličan."
   ]
  },
  "skoda-enyaq-coupe": {

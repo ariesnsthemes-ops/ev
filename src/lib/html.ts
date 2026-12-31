@@ -107,7 +107,7 @@ export function dealerCard(d0: Dealer, extraHead = '', attrs = ''): string {
   const emails = d.email ? lst(d.email) : [];
   const longEmail = emails.some((x) => x.length > 20); // too long for half a phone-width card: give it its own full-width row
   const emailRow = emails.length ? `<div${longEmail ? ' class=wide' : ''}><dt>EMAIL</dt><dd>${emails.map(E).join('<br>')}</dd></div>` : '';
-  const hoursRow = '<div><dt>RADNO VREME</dt>' + (d.hours ? `<dd>${E(d.hours)}</dd>` : '<dd class="na">Proverite kod distributera</dd>') + '</div>';
+  const hoursRow = drow('RADNO VREME', d.hours); // no hours known: no row at all
   const rows = drow('ADRESA', d.address) + drow('GRAD', d.zip || (d.city !== 'Srbija' ? d.city : null))
     + drow(d.phone_label || 'TELEFON', d.phone ? lst(d.phone).join(',') : null, d.phone ? lst(d.phone).map(tel).join('<br>') : null)
     + drow('WEBSITE', d.website, d.website ? `<a href="https://${E(d.website)}" target="_blank" rel="nofollow noopener">${E(d.website)} ↗</a>` : null)

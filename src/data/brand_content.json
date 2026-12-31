@@ -626,21 +626,31 @@
     "name": "Autocentar Manik",
     "role": "Ovlašćeni partner",
     "address": "Ibarski put 13, Preljina",
-    "zip": "32212 Čačak"
+    "zip": "32212 Čačak",
+    "phone": "+381 32 380 190",
+    "email": "office@manik.rs",
+    "website": "www.acmanik.co.rs"
    },
    {
     "city": "Beograd",
     "name": "Autokomerc centar Aerodrom",
     "role": "Ovlašćeni partner",
     "address": "Svetog Save 84/C",
-    "zip": "11271 Surčin"
+    "zip": "11271 Surčin",
+    "phone": "+381 11 35 30 300",
+    "email": "office@akcentar.rs",
+    "website": "www.autokomercaerodrom.rs"
    },
    {
     "city": "Niš",
     "name": "Bros Auto",
     "role": "Ovlašćeni partner",
     "address": "Dimitrija Tucovića 185",
-    "zip": "18000 Niš"
+    "zip": "18000 Niš",
+    "phone": "+381 18 456 6800",
+    "email": "office@brosauto.rs",
+    "website": "www.brosauto.rs",
+    "hours": "Ponedeljak-Petak 09:00-17:00, subota 09:00-15:00"
    },
    {
     "city": "Beograd",
@@ -657,7 +667,10 @@
     "name": "Porsche Novi Sad",
     "role": "Ovlašćeni partner",
     "address": "Zrenjaninski put 24",
-    "zip": "21000 Novi Sad"
+    "zip": "21000 Novi Sad",
+    "phone": "0800 801 811",
+    "email": "office@porsche-novisad.rs",
+    "website": "www.porsche-novisad.rs"
    }
   ]
  },
@@ -1274,7 +1287,7 @@
     "zip": "11000 Beograd",
     "phone": "0800 801 811",
     "email": "info@porschecentarbeograd.rs",
-    "website": "porsche.rs",
+    "website": "dealer.porsche.com/rs/beograd",
     "hours": "Ponedeljak-Petak 09:00-17:00 (subotom i nedeljom ne radi)"
    }
   ]
@@ -1542,7 +1555,7 @@
      "+381 15 319 210"
     ],
     "email": "office@vw-petrovic.co.rs",
-    "website": null,
+    "website": "www.vw-petrovic.rs",
     "hours": "Ponedeljak-Petak 08:00-17:00, subota 08:00-14:00"
    },
    {
@@ -1555,8 +1568,8 @@
      "+381 11 30 60 400"
     ],
     "email": "office@autokomerckomision.rs",
-    "website": null,
-    "hours": "Ponedeljak-Petak 08:00-19:00, subota 08:00-14:00"
+    "website": "www.autokomerckomision.rs",
+    "hours": "Ponedeljak-Petak 08:00-19:00"
    },
    {
     "city": "Jagodina",
@@ -1568,7 +1581,7 @@
      "+381 35 815 06 60"
     ],
     "email": "info.ja@aktasic.rs",
-    "website": null,
+    "website": "www.autokucatasic.rs",
     "hours": "Ponedeljak-Petak 08:00-16:00, subota 08:00-13:00"
    },
    {
@@ -1581,7 +1594,7 @@
      "+381 34 617 17 00"
     ],
     "email": "info.kg@aktasic.rs",
-    "website": null,
+    "website": "www.autokucatasic.rs",
     "hours": "Ponedeljak-Petak 08:00-17:00, subota 08:00-13:00"
    },
    {
@@ -1594,7 +1607,7 @@
      "+381 24 415 05 00"
     ],
     "email": "info.su@aktasic.rs",
-    "website": null,
+    "website": "www.autokucatasic.rs",
     "hours": "Ponedeljak-Petak 08:00-16:00, subota 08:00-13:00"
    },
    {
@@ -1604,10 +1617,10 @@
     "address": "Dimitrija Tucovića 185",
     "zip": "18000 Niš",
     "phone": [
-     "+381 18 4566900"
+     "+381 18 456 6800"
     ],
     "email": "office@brosauto.rs",
-    "website": null,
+    "website": "www.brosauto.rs",
     "hours": "Ponedeljak-Petak 09:00-17:00, subota 09:00-15:00"
    },
    {
@@ -1620,7 +1633,7 @@
      "+381 32 5461 028"
     ],
     "email": "office@vwlakeauto.com",
-    "website": null,
+    "website": "www.vwlakeauto.rs",
     "hours": "Ponedeljak-Petak 08:00-17:00, subota 08:00-13:00"
    },
    {
@@ -1633,7 +1646,7 @@
      "0800 801 811"
     ],
     "email": "office@porsche-novisad.rs",
-    "website": null,
+    "website": "www.porsche-novisad.rs",
     "hours": null
    },
    {
@@ -1646,7 +1659,7 @@
      "0800 801 811"
     ],
     "email": "office@porsche-sever.rs",
-    "website": null,
+    "website": "www.porsche-sever.rs",
     "hours": "Ponedeljak-Petak 08:00-17:00"
    }
   ]

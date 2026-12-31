@@ -31,7 +31,7 @@ export default {
    * Za vraćanje brenda: obriši njegov slug iz liste i ponovo objavi sajt. Podaci ostaju netaknuti u src/data.
    * Decembar 2026: čeka se saglasnost uvoznika.
    */
-  HIDDEN_BRANDS: ['audi', 'bmw', 'changan', 'cupra', 'dacia', 'dongfeng', 'fiat', 'foton', 'mini', 'porsche', 'renault', 'volkswagen', 'volvo'],
+  HIDDEN_BRANDS: ['bmw', 'changan', 'dacia', 'dongfeng', 'fiat', 'foton', 'mini', 'renault', 'volvo'],
   /** Google Analytics 4 measurement ID ('G-...'); empty = analytics never loads. */
   GA_ID: 'G-VX9ZLERVPW',
 };
