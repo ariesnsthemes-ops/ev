@@ -31,6 +31,8 @@ Per model, in src/data/prices.json -> models:
   link_word  optional: which links to follow with pdf_label / pdf_match (default: cenovnik|cene|price);
              e.g. "konfigurator" (Mazda), "katalozi" (Ford: list -> model page -> PDF price list, followed automatically)
   extra_sources optional: [{"label": "volvocentar.rs", "url": "...", "match": "EX30"}] more pages to compare with
+             with "pdf_click": "cenovnik" the page's button with that word is clicked in the browser and the PDF it opens
+             or downloads is read (volkswagen.rs/…/infomaterial: the button is a plain "#" link, without a PDF address)
   source_override optional: "dileri" when url is a dealer's page, not the importer's (footnote names it that way)
   skip       optional: true or a reason, e.g. "nema saglasnosti" = not checked, no price shown
   row_anchor optional: read only the price-list rows that start with this text (e.g. "ELEKTRIČNI MOTOR"), so prices of
@@ -215,6 +217,47 @@ class Fetcher:
         links = [(urllib.parse.urljoin(url, h), re.sub(r'<[^>]+>', ' ', t).strip(), '')
                  for h, t in re.findall(r'<a[^>]+href="([^"#]+)"[^>]*>(.*?)</a>', page, re.S)]
         return 'html', html_text(page), links
+
+    def click_pdf(self, url, word):
+        """Open the page, click the link / button whose text contains word and return (address, PDF bytes) of the price
+        list it opens (same tab, new tab) or downloads. For pages whose button has no address (href="#")."""
+        if not self.browser: raise RuntimeError('potreban je Playwright')
+        self.wait(url)
+        page = self.ctx.new_page()
+        got, downloads = [], []
+        def on_response(r):
+            if 'pdf' in r.headers.get('content-type', '').lower() or r.url.lower().split('?')[0].endswith('.pdf'): got.append(r)
+        def on_download(d): downloads.append(d)
+        def on_page(p): p.on('download', on_download)
+        page.on('download', on_download)
+        self.ctx.on('page', on_page); self.ctx.on('response', on_response)
+        try:
+            page.goto(url, wait_until='domcontentloaded', timeout=60000)
+            try: page.wait_for_load_state('networkidle', timeout=15000)
+            except Exception: pass  # noqa: BLE001  pages that never go idle
+            # a click from the page itself: a cookie banner on top can't get in the way
+            hit = page.evaluate('''w => { const e = [...document.querySelectorAll('a,button')]
+                .find(x => (x.innerText || '').toLowerCase().includes(w)); if (e) e.click(); return !!e; }''', word.lower())
+            if not hit: raise RuntimeError(f'nema dugmeta "{word}"')
+            for _ in range(40):
+                if got or downloads: break
+                page.wait_for_timeout(500)
+            page.wait_for_timeout(1000)
+            for d in downloads:
+                try: body = open(d.path(), 'rb').read()
+                except Exception: continue  # noqa: BLE001
+                if body[:5] == b'%PDF-': return d.url, body
+            for r in got:
+                try: body = r.body()
+                except Exception: body = b''  # noqa: BLE001  the PDF viewer keeps the body: ask for the address again
+                if body[:5] != b'%PDF-':
+                    try: body = self.ctx.request.get(r.url, timeout=60000).body()
+                    except Exception: continue  # noqa: BLE001
+                if body[:5] == b'%PDF-': return r.url, body
+            raise RuntimeError('dugme nije otvorilo PDF')
+        finally:
+            self.ctx.remove_listener('page', on_page); self.ctx.remove_listener('response', on_response)
+            for p in list(self.ctx.pages): p.close()
 
     def plain(self, url):
         """Text of a file (sitemap, robots) without rendering; None on any error."""
@@ -507,6 +550,26 @@ def source(f, label, url, site, match, longer, column=None, anchor=None, pdf_lab
     return out
 
 
+def source_click(f, label, url, word, match, anchor=None, column=None):
+    """One extra source whose PDF price list opens only after a click (see Fetcher.click_pdf). Never raises."""
+    out = {'src': label, 'url': url, 'proposed': False, 'state': 'not-found', 'price': None, 'how': ''}
+    try:
+        if not f.allowed(url):
+            out.update(state='blocked', how='robots.txt ne dozvoljava'); return out
+        f.trail.append(url)
+        pdf, body = f.click_pdf(url, word)
+        text = pdf_text(body)
+        if not has_all(norm(text), norm(match).split()):
+            out['how'] = 'cenovnik je za drugi model'; return out
+        price, how = find_price(text, match, True, (), column, anchor)
+        if pdf.startswith('http'): f.evidence[pdf] = ('pdf', body); f.price_url[url] = pdf
+        else: f.evidence[url] = ('pdf', body)
+        out.update(state='ok' if price else 'not-found', price=price, how=f'pdf posle klika, {how}')
+    except Exception as ex:  # noqa: BLE001
+        out['how'] = err(ex)
+    return out
+
+
 def host_of(u):
     return urllib.parse.urlsplit(u if '://' in u else 'https://' + u).netloc.replace('www.', '')
 
@@ -658,6 +721,9 @@ def main():
             srcs = [source(f, 'uvoznik', e.get('url'), sites.get(brand), e['match'], longer, e.get('column'), e.get('row_anchor'),
                            e.get('pdf_label'), e.get('pdf_match'), e.get('link_word'), e.get('multi', False))]
             for x in e.get('extra_sources', []):   # more pages to compare with (e.g. a dealer's stock list)
+                if x.get('pdf_click'):
+                    srcs.append(source_click(f, x['label'], x['url'], x['pdf_click'], x.get('match', e['match']), x.get('row_anchor'), x.get('column')))
+                    continue
                 srcs.append(source(f, x['label'], x['url'], None, x.get('match', e['match']), longer, x.get('column'),
                                    x.get('row_anchor'), x.get('pdf_label'), x.get('pdf_match'), x.get('link_word'), x.get('multi', True)))
             if not a.no_dealers:

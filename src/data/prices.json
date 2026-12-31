@@ -1457,7 +1457,16 @@
       "note": "samo uvoznik",
       "multi": true,
       "dealer_urls": {},
-      "source": "uvoznik"
+      "source": "uvoznik",
+      "extra_sources": [
+        {
+          "label": "cenovnik sa stranice uvoznika",
+          "url": "https://www.volkswagen.rs/id-cross/id-cross/infomaterial",
+          "pdf_click": "cenovnik",
+          "row_anchor": "ID. CROSS",
+          "column": 1
+        }
+      ]
     },
     "volkswagen-id-polo": {
       "name": "Volkswagen ID. Polo",
@@ -1483,7 +1492,22 @@
       "note": "samo uvoznik",
       "multi": true,
       "dealer_urls": {},
-      "source": "uvoznik"
+      "source": "uvoznik",
+      "extra_sources": [
+        {
+          "label": "cenovnik PDF",
+          "url": "https://www.volkswagen.rs/dam/files/5336a64b59c5ba2f84b29fb9d22f0d0a1e0549db/91201b81252f72d5f729466413c479d7/0d794a5a-ead1-4750-9b87-8da3d5520c57/ID.-TIGUAN-SRB.pdf",
+          "row_anchor": "ID. TIGUAN",
+          "column": 1
+        },
+        {
+          "label": "cenovnik sa stranice uvoznika",
+          "url": "https://www.volkswagen.rs/id-tiguan/id-tiguan/infomaterial",
+          "pdf_click": "cenovnik",
+          "row_anchor": "ID. TIGUAN",
+          "column": 1
+        }
+      ]
     },
     "volvo-es90": {
       "name": "Volvo ES90",
