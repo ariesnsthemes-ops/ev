@@ -1266,11 +1266,11 @@
       "name": "Škoda Elroq",
       "match": "Elroq",
       "url": "https://www.skoda-auto.rs/kontakti/cenovnik",
-      "price_eur": 41900,
+      "price_eur": 42400,
       "checked": "2027-01-01",
-      "changed": "2026-11-28",
-      "status": "review",
-      "note": "4/5 dilera se slažu (uvoznik bez cene); RUČNO ZAKLJUČANO 41.900 € (od 2026-11-28); izvori kažu 38.988 €",
+      "changed": "2027-01-01",
+      "status": "ok",
+      "note": "RUČNO ZAKLJUČANO 42.400 € (od 2027-01-01)",
       "dealer_urls": {
         "autocacak-promet.rs": "https://www.autocacak-promet.rs/models/elroq/elroq.php",
         "skoda-alpros.rs": "https://skoda-alpros.rs/skoda-automobil/novi-skoda-elroq/",
@@ -1278,12 +1278,12 @@
         "intersrem.co.rs": "https://www.intersrem.co.rs/elroq/",
         "aks-drive.co.rs": "https://www.aks-drive.co.rs/modeli/elroq.html"
       },
-      "source": "dileri",
+      "source": "uvoznik",
       "lock": {
-        "price_eur": 41900,
-        "since": "2026-11-28",
+        "price_eur": 42400,
+        "since": "2027-01-01",
         "source": "uvoznik",
-        "note": "ručno uneo Bojan: skoda-auto.rs/kontakti/cenovnik, Elroq MY2027 Essence 60"
+        "note": "ručno uneo Bojan, 1. 1. 2027: skoda-auto.rs konfigurator, Elroq Essence: cena od 42.400 €"
       },
       "pdf_label": "Elroq",
       "link_word": "preuzmi|doc|cenovnik"
@@ -1292,22 +1292,22 @@
       "name": "Škoda Enyaq",
       "match": "Enyaq",
       "url": "https://www.skoda-auto.rs/kontakti/cenovnik",
-      "price_eur": 47300,
+      "price_eur": 47800,
       "checked": "2027-01-01",
-      "changed": "2026-11-28",
-      "status": "review",
-      "note": "2/3 dilera se slažu (uvoznik bez cene); RUČNO ZAKLJUČANO 47.300 € (od 2026-11-28); izvori kažu 47.004 €",
+      "changed": "2027-01-01",
+      "status": "ok",
+      "note": "RUČNO ZAKLJUČANO 47.800 € (od 2027-01-01)",
       "dealer_urls": {
         "autocentarstojanovic.rs": "https://autocentarstojanovic.rs/automobili/enyaq/",
         "aks-drive.co.rs": "https://www.aks-drive.co.rs/modeli/Enyaq.html",
         "autocacak-promet.rs": "https://www.autocacak-promet.rs/models/novi-superb/novi-superb"
       },
-      "source": "dileri",
+      "source": "uvoznik",
       "lock": {
-        "price_eur": 47300,
-        "since": "2026-11-28",
+        "price_eur": 47800,
+        "since": "2027-01-01",
         "source": "uvoznik",
-        "note": "ručno uneo Bojan: skoda-auto.rs/kontakti/cenovnik, Novi Enyaq MY2027 Selection 60"
+        "note": "ručno uneo Bojan, 1. 1. 2027: skoda-auto.rs stranica modela: Enyaq od 47.800,00 EUR (puna početna cena)"
       },
       "pdf_label": "Enyaq",
       "link_word": "preuzmi|doc|cenovnik"
@@ -1316,11 +1316,11 @@
       "name": "Škoda Enyaq Coupé",
       "match": "Enyaq Coupé",
       "url": "https://www.skoda-auto.rs/kontakti/cenovnik",
-      "price_eur": 49800,
+      "price_eur": 50400,
       "checked": "2027-01-01",
-      "changed": "2026-11-28",
+      "changed": "2027-01-01",
       "status": "ok",
-      "note": "2/5 dilera se slažu (uvoznik bez cene); RUČNO ZAKLJUČANO 49.800 € (od 2026-11-28); izvori se slažu",
+      "note": "RUČNO ZAKLJUČANO 50.400 € (od 2027-01-01)",
       "dealer_urls": {
         "skoda-alpros.rs": "https://skoda-alpros.rs/skoda-automobil/skoda-enyaq-coupe",
         "autocentarstojanovic.rs": "https://autocentarstojanovic.rs/automobili/enyaq-coupe/",
@@ -1328,14 +1328,14 @@
         "aks-drive.co.rs": "https://www.aks-drive.co.rs/modeli/enyaq-coupe.html",
         "autocacak-promet.rs": "https://www.autocacak-promet.rs/models/novi-superb/novi-superb"
       },
-      "source": "dileri",
+      "source": "uvoznik",
       "pdf_label": "Enyaq Coupé",
       "link_word": "preuzmi|doc|cenovnik",
       "lock": {
-        "price_eur": 49800,
-        "since": "2026-11-28",
+        "price_eur": 50400,
+        "since": "2027-01-01",
         "source": "uvoznik",
-        "note": "ručno uneo Bojan: skoda-auto.rs/kontakti/cenovnik, Novi Enyaq Coupé MY2027 Selection 60 (dileri 49.776 €)",
+        "note": "ručno uneo Bojan, 1. 1. 2027: skoda-auto.rs stranica modela: Enyaq Coupé od 50.400,00 EUR (puna početna cena)",
         "keep": true
       }
     },
