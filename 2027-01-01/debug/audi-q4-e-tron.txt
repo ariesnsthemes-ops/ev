@@ -570,32 +570,32 @@ https://www.instagram.com/autocentar_manik_cacak/ |  |
 https://www.onetrust.com/solutions/consent-and-preferences/?utm_source=cmp&utm_medium=cmpbanner |  | 01_Strogo potrebni kolačići
 https://cookiepedia.co.uk/giving-consent-to-cookies | Додатне информације | Центар за жељене опције о приватности
 https://www.onetrust.com/solutions/consent-and-preferences/?utm_source=cmp&utm_medium=cmpbanner |  | Центар за жељене опције о приватности
-https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2026-0938057-RS&country=RS&inter |  | Nova vozila odmah dostupna Autocentar Manik
-https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2026-0938057-RS&country=RS&inter | Detaljni pregled | 
 https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2026-0938056-RS&country=RS&inter |  | Nova vozila odmah dostupna Autocentar Manik
 https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2026-0938056-RS&country=RS&inter | Detaljni pregled | 
-https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2025-0936853-RS&country=RS&inter |  | Nova vozila odmah dostupna Autocentar Manik
-https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2025-0936853-RS&country=RS&inter | Detaljni pregled | 
-https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2025-0936865-RS&country=RS&inter |  | Nova vozila odmah dostupna Autocentar Manik
-https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2025-0936865-RS&country=RS&inter | Detaljni pregled | 
-https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2026-0938188-RS&country=RS&inter |  | Nova vozila odmah dostupna Autocentar Manik
-https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2026-0938188-RS&country=RS&inter | Detaljni pregled | 
 https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2026-0938053-RS&country=RS&inter |  | Nova vozila odmah dostupna Autocentar Manik
 https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2026-0938053-RS&country=RS&inter | Detaljni pregled | 
-https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2026-0937407-RS&country=RS&inter |  | Nova vozila odmah dostupna Autocentar Manik
-https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2026-0937407-RS&country=RS&inter | Detaljni pregled | 
-https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2026-0938052-RS&country=RS&inter |  | Nova vozila odmah dostupna Autocentar Manik
-https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2026-0938052-RS&country=RS&inter | Detaljni pregled | 
-https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2026-0937403-RS&country=RS&inter |  | Nova vozila odmah dostupna Autocentar Manik
-https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2026-0937403-RS&country=RS&inter | Detaljni pregled | 
-https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2026-0937830-RS&country=RS&inter |  | Nova vozila odmah dostupna Autocentar Manik
-https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2026-0937830-RS&country=RS&inter | Detaljni pregled | 
-https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2025-0936838-RS&country=RS&inter |  | Nova vozila odmah dostupna Autocentar Manik
-https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2025-0936838-RS&country=RS&inter | Detaljni pregled | 
-https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2026-0937908-RS&country=RS&inter |  | Nova vozila odmah dostupna Autocentar Manik
-https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2026-0937908-RS&country=RS&inter | Detaljni pregled | 
 https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2026-0937912-RS&country=RS&inter |  | Nova vozila odmah dostupna Autocentar Manik
 https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2026-0937912-RS&country=RS&inter | Detaljni pregled | 
+https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2026-0938188-RS&country=RS&inter |  | Nova vozila odmah dostupna Autocentar Manik
+https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2026-0938188-RS&country=RS&inter | Detaljni pregled | 
+https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2026-0937908-RS&country=RS&inter |  | Nova vozila odmah dostupna Autocentar Manik
+https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2026-0937908-RS&country=RS&inter | Detaljni pregled | 
+https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2026-0937403-RS&country=RS&inter |  | Nova vozila odmah dostupna Autocentar Manik
+https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2026-0937403-RS&country=RS&inter | Detaljni pregled | 
+https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2026-0938052-RS&country=RS&inter |  | Nova vozila odmah dostupna Autocentar Manik
+https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2026-0938052-RS&country=RS&inter | Detaljni pregled | 
+https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2026-0937830-RS&country=RS&inter |  | Nova vozila odmah dostupna Autocentar Manik
+https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2026-0937830-RS&country=RS&inter | Detaljni pregled | 
+https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2026-0938057-RS&country=RS&inter |  | Nova vozila odmah dostupna Autocentar Manik
+https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2026-0938057-RS&country=RS&inter | Detaljni pregled | 
+https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2025-0936853-RS&country=RS&inter |  | Nova vozila odmah dostupna Autocentar Manik
+https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2025-0936853-RS&country=RS&inter | Detaljni pregled | 
+https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2025-0936838-RS&country=RS&inter |  | Nova vozila odmah dostupna Autocentar Manik
+https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2025-0936838-RS&country=RS&inter | Detaljni pregled | 
+https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2025-0936865-RS&country=RS&inter |  | Nova vozila odmah dostupna Autocentar Manik
+https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2025-0936865-RS&country=RS&inter | Detaljni pregled | 
+https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2026-0937407-RS&country=RS&inter |  | Nova vozila odmah dostupna Autocentar Manik
+https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2026-0937407-RS&country=RS&inter | Detaljni pregled | 
 https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/result-list?country=RS&internetDealerId=21216&stock | Prikazati sve | Nova vozila odmah dostupna Autocentar Manik
 
 ====================================================================================================
@@ -788,66 +788,66 @@ https://www.autokomercaerodrom.rs/smernice-za-cookies | Smernice za cookies |
 https://www.onetrust.com/products/cookie-consent/ |  | 01_Strogo potrebni kolačići
 https://cookiepedia.co.uk/giving-consent-to-cookies | Додатне информације | Центар за жељене опције о приватности
 https://www.onetrust.com/products/cookie-consent/ |  | Центар за жељене опције о приватности
-https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2026-0938026-RS&country=RS&inter |  | Nova vozila odmah dostupna Autokomerc centar Aerodrom
-https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2026-0938026-RS&country=RS&inter | Detaljni pregled | 
-https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2026-0937854-RS&country=RS&inter |  | Nova vozila odmah dostupna Autokomerc centar Aerodrom
-https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2026-0937854-RS&country=RS&inter | Detaljni pregled | 
-https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2026-0937677-RS&country=RS&inter |  | Nova vozila odmah dostupna Autokomerc centar Aerodrom
-https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2026-0937677-RS&country=RS&inter | Detaljni pregled | 
-https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2026-0937953-RS&country=RS&inter |  | Nova vozila odmah dostupna Autokomerc centar Aerodrom
-https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2026-0937953-RS&country=RS&inter | Detaljni pregled | 
-https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2026-0937956-RS&country=RS&inter |  | Nova vozila odmah dostupna Autokomerc centar Aerodrom
-https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2026-0937956-RS&country=RS&inter | Detaljni pregled | 
 https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2026-0937686-RS&country=RS&inter |  | Nova vozila odmah dostupna Autokomerc centar Aerodrom
 https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2026-0937686-RS&country=RS&inter | Detaljni pregled | 
-https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2026-0937960-RS&country=RS&inter |  | Nova vozila odmah dostupna Autokomerc centar Aerodrom
-https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2026-0937960-RS&country=RS&inter | Detaljni pregled | 
-https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2026-0937943-RS&country=RS&inter |  | Nova vozila odmah dostupna Autokomerc centar Aerodrom
-https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2026-0937943-RS&country=RS&inter | Detaljni pregled | 
-https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2026-0937685-RS&country=RS&inter |  | Nova vozila odmah dostupna Autokomerc centar Aerodrom
-https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2026-0937685-RS&country=RS&inter | Detaljni pregled | 
-https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2026-0938141-RS&country=RS&inter |  | Nova vozila odmah dostupna Autokomerc centar Aerodrom
-https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2026-0938141-RS&country=RS&inter | Detaljni pregled | 
-https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2026-0938143-RS&country=RS&inter |  | Nova vozila odmah dostupna Autokomerc centar Aerodrom
-https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2026-0938143-RS&country=RS&inter | Detaljni pregled | 
-https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2026-0938140-RS&country=RS&inter |  | Nova vozila odmah dostupna Autokomerc centar Aerodrom
-https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2026-0938140-RS&country=RS&inter | Detaljni pregled | 
-https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2026-0937493-RS&country=RS&inter |  | Nova vozila odmah dostupna Autokomerc centar Aerodrom
-https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2026-0937493-RS&country=RS&inter | Detaljni pregled | 
-https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2026-0938153-RS&country=RS&inter |  | Nova vozila odmah dostupna Autokomerc centar Aerodrom
-https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2026-0938153-RS&country=RS&inter | Detaljni pregled | 
-https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2026-0937957-RS&country=RS&inter |  | Nova vozila odmah dostupna Autokomerc centar Aerodrom
-https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2026-0937957-RS&country=RS&inter | Detaljni pregled | 
-https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2026-0937857-RS&country=RS&inter |  | Nova vozila odmah dostupna Autokomerc centar Aerodrom
-https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2026-0937857-RS&country=RS&inter | Detaljni pregled | 
-https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2026-0937942-RS&country=RS&inter |  | Nova vozila odmah dostupna Autokomerc centar Aerodrom
-https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2026-0937942-RS&country=RS&inter | Detaljni pregled | 
-https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2026-0937959-RS&country=RS&inter |  | Nova vozila odmah dostupna Autokomerc centar Aerodrom
-https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2026-0937959-RS&country=RS&inter | Detaljni pregled | 
-https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2026-0938144-RS&country=RS&inter |  | Nova vozila odmah dostupna Autokomerc centar Aerodrom
-https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2026-0938144-RS&country=RS&inter | Detaljni pregled | 
-https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2026-0938152-RS&country=RS&inter |  | Nova vozila odmah dostupna Autokomerc centar Aerodrom
-https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2026-0938152-RS&country=RS&inter | Detaljni pregled | 
-https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2026-0938142-RS&country=RS&inter |  | Nova vozila odmah dostupna Autokomerc centar Aerodrom
-https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2026-0938142-RS&country=RS&inter | Detaljni pregled | 
-https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2026-0937676-RS&country=RS&inter |  | Nova vozila odmah dostupna Autokomerc centar Aerodrom
-https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2026-0937676-RS&country=RS&inter | Detaljni pregled | 
+https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2026-0937677-RS&country=RS&inter |  | Nova vozila odmah dostupna Autokomerc centar Aerodrom
+https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2026-0937677-RS&country=RS&inter | Detaljni pregled | 
 https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2025-0936853-RS&country=RS&inter |  | Nova vozila odmah dostupna Autokomerc centar Aerodrom
 https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2025-0936853-RS&country=RS&inter | Detaljni pregled | 
-https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2026-0937858-RS&country=RS&inter |  | Nova vozila odmah dostupna Autokomerc centar Aerodrom
-https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2026-0937858-RS&country=RS&inter | Detaljni pregled | 
-https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2026-0937855-RS&country=RS&inter |  | Nova vozila odmah dostupna Autokomerc centar Aerodrom
-https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2026-0937855-RS&country=RS&inter | Detaljni pregled | 
-https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2025-0936838-RS&country=RS&inter |  | Nova vozila odmah dostupna Autokomerc centar Aerodrom
-https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2025-0936838-RS&country=RS&inter | Detaljni pregled | 
+https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2026-0938143-RS&country=RS&inter |  | Nova vozila odmah dostupna Autokomerc centar Aerodrom
+https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2026-0938143-RS&country=RS&inter | Detaljni pregled | 
+https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2026-0938141-RS&country=RS&inter |  | Nova vozila odmah dostupna Autokomerc centar Aerodrom
+https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2026-0938141-RS&country=RS&inter | Detaljni pregled | 
+https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2026-0937959-RS&country=RS&inter |  | Nova vozila odmah dostupna Autokomerc centar Aerodrom
+https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2026-0937959-RS&country=RS&inter | Detaljni pregled | 
+https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2026-0938026-RS&country=RS&inter |  | Nova vozila odmah dostupna Autokomerc centar Aerodrom
+https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2026-0938026-RS&country=RS&inter | Detaljni pregled | 
+https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2026-0938153-RS&country=RS&inter |  | Nova vozila odmah dostupna Autokomerc centar Aerodrom
+https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2026-0938153-RS&country=RS&inter | Detaljni pregled | 
+https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2026-0938144-RS&country=RS&inter |  | Nova vozila odmah dostupna Autokomerc centar Aerodrom
+https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2026-0938144-RS&country=RS&inter | Detaljni pregled | 
 https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2026-0937862-RS&country=RS&inter |  | Nova vozila odmah dostupna Autokomerc centar Aerodrom
 https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2026-0937862-RS&country=RS&inter | Detaljni pregled | 
 https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2026-0937853-RS&country=RS&inter |  | Nova vozila odmah dostupna Autokomerc centar Aerodrom
 https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2026-0937853-RS&country=RS&inter | Detaljni pregled | 
+https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2026-0938152-RS&country=RS&inter |  | Nova vozila odmah dostupna Autokomerc centar Aerodrom
+https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2026-0938152-RS&country=RS&inter | Detaljni pregled | 
+https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2026-0937953-RS&country=RS&inter |  | Nova vozila odmah dostupna Autokomerc centar Aerodrom
+https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2026-0937953-RS&country=RS&inter | Detaljni pregled | 
+https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2026-0937957-RS&country=RS&inter |  | Nova vozila odmah dostupna Autokomerc centar Aerodrom
+https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2026-0937957-RS&country=RS&inter | Detaljni pregled | 
+https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2026-0937854-RS&country=RS&inter |  | Nova vozila odmah dostupna Autokomerc centar Aerodrom
+https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2026-0937854-RS&country=RS&inter | Detaljni pregled | 
+https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2026-0937943-RS&country=RS&inter |  | Nova vozila odmah dostupna Autokomerc centar Aerodrom
+https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2026-0937943-RS&country=RS&inter | Detaljni pregled | 
 https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2026-0937665-RS&country=RS&inter |  | Nova vozila odmah dostupna Autokomerc centar Aerodrom
 https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2026-0937665-RS&country=RS&inter | Detaljni pregled | 
+https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2026-0937942-RS&country=RS&inter |  | Nova vozila odmah dostupna Autokomerc centar Aerodrom
+https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2026-0937942-RS&country=RS&inter | Detaljni pregled | 
+https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2026-0937685-RS&country=RS&inter |  | Nova vozila odmah dostupna Autokomerc centar Aerodrom
+https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2026-0937685-RS&country=RS&inter | Detaljni pregled | 
+https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2026-0937857-RS&country=RS&inter |  | Nova vozila odmah dostupna Autokomerc centar Aerodrom
+https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2026-0937857-RS&country=RS&inter | Detaljni pregled | 
+https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2026-0937960-RS&country=RS&inter |  | Nova vozila odmah dostupna Autokomerc centar Aerodrom
+https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2026-0937960-RS&country=RS&inter | Detaljni pregled | 
+https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2026-0938140-RS&country=RS&inter |  | Nova vozila odmah dostupna Autokomerc centar Aerodrom
+https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2026-0938140-RS&country=RS&inter | Detaljni pregled | 
+https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2026-0937858-RS&country=RS&inter |  | Nova vozila odmah dostupna Autokomerc centar Aerodrom
+https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2026-0937858-RS&country=RS&inter | Detaljni pregled | 
+https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2026-0937956-RS&country=RS&inter |  | Nova vozila odmah dostupna Autokomerc centar Aerodrom
+https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2026-0937956-RS&country=RS&inter | Detaljni pregled | 
+https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2026-0937676-RS&country=RS&inter |  | Nova vozila odmah dostupna Autokomerc centar Aerodrom
+https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2026-0937676-RS&country=RS&inter | Detaljni pregled | 
+https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2026-0938142-RS&country=RS&inter |  | Nova vozila odmah dostupna Autokomerc centar Aerodrom
+https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2026-0938142-RS&country=RS&inter | Detaljni pregled | 
 https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2026-0937958-RS&country=RS&inter |  | Nova vozila odmah dostupna Autokomerc centar Aerodrom
 https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2026-0937958-RS&country=RS&inter | Detaljni pregled | 
+https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2026-0937493-RS&country=RS&inter |  | Nova vozila odmah dostupna Autokomerc centar Aerodrom
+https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2026-0937493-RS&country=RS&inter | Detaljni pregled | 
+https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2026-0937855-RS&country=RS&inter |  | Nova vozila odmah dostupna Autokomerc centar Aerodrom
+https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2026-0937855-RS&country=RS&inter | Detaljni pregled | 
+https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2025-0936838-RS&country=RS&inter |  | Nova vozila odmah dostupna Autokomerc centar Aerodrom
+https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2025-0936838-RS&country=RS&inter | Detaljni pregled | 
 https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/result-list?country=RS&internetDealerId=21010&stock | Prikazati sve | Nova vozila odmah dostupna Autokomerc centar Aerodrom
 
 ====================================================================================================
@@ -1016,66 +1016,66 @@ https://www.instagram.com/brosautosrbija/ |  |
 https://www.onetrust.com/products/cookie-consent/ |  | 01_Strogo potrebni kolačići
 https://cookiepedia.co.uk/giving-consent-to-cookies | Додатне информације | Центар за жељене опције о приватности
 https://www.onetrust.com/products/cookie-consent/ |  | Центар за жељене опције о приватности
-https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=L-2026-0400385-RS&country=RS&inter |  | Nova vozila odmah dostupna Bros Auto
-https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=L-2026-0400385-RS&country=RS&inter | Detaljni pregled | 
-https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2026-0937979-RS&country=RS&inter |  | Nova vozila odmah dostupna Bros Auto
-https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2026-0937979-RS&country=RS&inter | Detaljni pregled | 
-https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=L-2026-0400584-RS&country=RS&inter |  | Nova vozila odmah dostupna Bros Auto
-https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=L-2026-0400584-RS&country=RS&inter | Detaljni pregled | 
-https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=V-2026-0396839-RS&country=RS&inter |  | Nova vozila odmah dostupna Bros Auto
-https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=V-2026-0396839-RS&country=RS&inter | Detaljni pregled | 
-https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=V-2026-0396190-RS&country=RS&inter |  | Nova vozila odmah dostupna Bros Auto
-https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=V-2026-0396190-RS&country=RS&inter | Detaljni pregled | 
-https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=V-2026-0396870-RS&country=RS&inter |  | Nova vozila odmah dostupna Bros Auto
-https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=V-2026-0396870-RS&country=RS&inter | Detaljni pregled | 
-https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=V-2026-0395995-RS&country=RS&inter |  | Nova vozila odmah dostupna Bros Auto
-https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=V-2026-0395995-RS&country=RS&inter | Detaljni pregled | 
-https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2026-0937981-RS&country=RS&inter |  | Nova vozila odmah dostupna Bros Auto
-https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2026-0937981-RS&country=RS&inter | Detaljni pregled | 
-https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=V-2026-0396989-RS&country=RS&inter |  | Nova vozila odmah dostupna Bros Auto
-https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=V-2026-0396989-RS&country=RS&inter | Detaljni pregled | 
-https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=V-2026-0396103-RS&country=RS&inter |  | Nova vozila odmah dostupna Bros Auto
-https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=V-2026-0396103-RS&country=RS&inter | Detaljni pregled | 
-https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=V-2026-0397512-RS&country=RS&inter |  | Nova vozila odmah dostupna Bros Auto
-https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=V-2026-0397512-RS&country=RS&inter | Detaljni pregled | 
-https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=V-2026-0397234-RS&country=RS&inter |  | Nova vozila odmah dostupna Bros Auto
-https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=V-2026-0397234-RS&country=RS&inter | Detaljni pregled | 
-https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=V-2026-0396731-RS&country=RS&inter |  | Nova vozila odmah dostupna Bros Auto
-https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=V-2026-0396731-RS&country=RS&inter | Detaljni pregled | 
-https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2025-0936838-RS&country=RS&inter |  | Nova vozila odmah dostupna Bros Auto
-https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2025-0936838-RS&country=RS&inter | Detaljni pregled | 
-https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2026-0937977-RS&country=RS&inter |  | Nova vozila odmah dostupna Bros Auto
-https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2026-0937977-RS&country=RS&inter | Detaljni pregled | 
-https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=V-2026-0396709-RS&country=RS&inter |  | Nova vozila odmah dostupna Bros Auto
-https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=V-2026-0396709-RS&country=RS&inter | Detaljni pregled | 
-https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=V-2026-0396284-RS&country=RS&inter |  | Nova vozila odmah dostupna Bros Auto
-https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=V-2026-0396284-RS&country=RS&inter | Detaljni pregled | 
-https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=V-2026-0396873-RS&country=RS&inter |  | Nova vozila odmah dostupna Bros Auto
-https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=V-2026-0396873-RS&country=RS&inter | Detaljni pregled | 
-https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=V-2026-0396988-RS&country=RS&inter |  | Nova vozila odmah dostupna Bros Auto
-https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=V-2026-0396988-RS&country=RS&inter | Detaljni pregled | 
-https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=V-2026-0397021-RS&country=RS&inter |  | Nova vozila odmah dostupna Bros Auto
-https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=V-2026-0397021-RS&country=RS&inter | Detaljni pregled | 
-https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=V-2026-0397022-RS&country=RS&inter |  | Nova vozila odmah dostupna Bros Auto
-https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=V-2026-0397022-RS&country=RS&inter | Detaljni pregled | 
-https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=L-2026-0400368-RS&country=RS&inter |  | Nova vozila odmah dostupna Bros Auto
-https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=L-2026-0400368-RS&country=RS&inter | Detaljni pregled | 
-https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=L-2026-0400851-RS&country=RS&inter |  | Nova vozila odmah dostupna Bros Auto
-https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=L-2026-0400851-RS&country=RS&inter | Detaljni pregled | 
-https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2026-0937707-RS&country=RS&inter |  | Nova vozila odmah dostupna Bros Auto
-https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2026-0937707-RS&country=RS&inter | Detaljni pregled | 
-https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=V-2025-0395038-RS&country=RS&inter |  | Nova vozila odmah dostupna Bros Auto
-https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=V-2025-0395038-RS&country=RS&inter | Detaljni pregled | 
 https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2026-0937341-RS&country=RS&inter |  | Nova vozila odmah dostupna Bros Auto
 https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2026-0937341-RS&country=RS&inter | Detaljni pregled | 
+https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=V-2026-0396103-RS&country=RS&inter |  | Nova vozila odmah dostupna Bros Auto
+https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=V-2026-0396103-RS&country=RS&inter | Detaljni pregled | 
+https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=V-2026-0396873-RS&country=RS&inter |  | Nova vozila odmah dostupna Bros Auto
+https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=V-2026-0396873-RS&country=RS&inter | Detaljni pregled | 
+https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=V-2026-0397512-RS&country=RS&inter |  | Nova vozila odmah dostupna Bros Auto
+https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=V-2026-0397512-RS&country=RS&inter | Detaljni pregled | 
+https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=V-2026-0396190-RS&country=RS&inter |  | Nova vozila odmah dostupna Bros Auto
+https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=V-2026-0396190-RS&country=RS&inter | Detaljni pregled | 
+https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=V-2026-0397021-RS&country=RS&inter |  | Nova vozila odmah dostupna Bros Auto
+https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=V-2026-0397021-RS&country=RS&inter | Detaljni pregled | 
+https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=V-2026-0396709-RS&country=RS&inter |  | Nova vozila odmah dostupna Bros Auto
+https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=V-2026-0396709-RS&country=RS&inter | Detaljni pregled | 
+https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=V-2026-0395995-RS&country=RS&inter |  | Nova vozila odmah dostupna Bros Auto
+https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=V-2026-0395995-RS&country=RS&inter | Detaljni pregled | 
+https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=L-2026-0400368-RS&country=RS&inter |  | Nova vozila odmah dostupna Bros Auto
+https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=L-2026-0400368-RS&country=RS&inter | Detaljni pregled | 
+https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2026-0937977-RS&country=RS&inter |  | Nova vozila odmah dostupna Bros Auto
+https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2026-0937977-RS&country=RS&inter | Detaljni pregled | 
+https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=V-2026-0396839-RS&country=RS&inter |  | Nova vozila odmah dostupna Bros Auto
+https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=V-2026-0396839-RS&country=RS&inter | Detaljni pregled | 
+https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=V-2026-0397234-RS&country=RS&inter |  | Nova vozila odmah dostupna Bros Auto
+https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=V-2026-0397234-RS&country=RS&inter | Detaljni pregled | 
+https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2026-0937979-RS&country=RS&inter |  | Nova vozila odmah dostupna Bros Auto
+https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2026-0937979-RS&country=RS&inter | Detaljni pregled | 
+https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2026-0937707-RS&country=RS&inter |  | Nova vozila odmah dostupna Bros Auto
+https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2026-0937707-RS&country=RS&inter | Detaljni pregled | 
+https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=V-2026-0396989-RS&country=RS&inter |  | Nova vozila odmah dostupna Bros Auto
+https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=V-2026-0396989-RS&country=RS&inter | Detaljni pregled | 
+https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=L-2026-0400584-RS&country=RS&inter |  | Nova vozila odmah dostupna Bros Auto
+https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=L-2026-0400584-RS&country=RS&inter | Detaljni pregled | 
+https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=V-2026-0396870-RS&country=RS&inter |  | Nova vozila odmah dostupna Bros Auto
+https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=V-2026-0396870-RS&country=RS&inter | Detaljni pregled | 
+https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=V-2026-0397022-RS&country=RS&inter |  | Nova vozila odmah dostupna Bros Auto
+https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=V-2026-0397022-RS&country=RS&inter | Detaljni pregled | 
+https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2025-0936838-RS&country=RS&inter |  | Nova vozila odmah dostupna Bros Auto
+https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2025-0936838-RS&country=RS&inter | Detaljni pregled | 
 https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2026-0937336-RS&country=RS&inter |  | Nova vozila odmah dostupna Bros Auto
 https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2026-0937336-RS&country=RS&inter | Detaljni pregled | 
 https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=V-2026-0397223-RS&country=RS&inter |  | Nova vozila odmah dostupna Bros Auto
 https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=V-2026-0397223-RS&country=RS&inter | Detaljni pregled | 
+https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=L-2026-0400385-RS&country=RS&inter |  | Nova vozila odmah dostupna Bros Auto
+https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=L-2026-0400385-RS&country=RS&inter | Detaljni pregled | 
+https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=V-2025-0395038-RS&country=RS&inter |  | Nova vozila odmah dostupna Bros Auto
+https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=V-2025-0395038-RS&country=RS&inter | Detaljni pregled | 
+https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=V-2026-0396988-RS&country=RS&inter |  | Nova vozila odmah dostupna Bros Auto
+https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=V-2026-0396988-RS&country=RS&inter | Detaljni pregled | 
+https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2026-0937981-RS&country=RS&inter |  | Nova vozila odmah dostupna Bros Auto
+https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2026-0937981-RS&country=RS&inter | Detaljni pregled | 
+https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=V-2026-0396284-RS&country=RS&inter |  | Nova vozila odmah dostupna Bros Auto
+https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=V-2026-0396284-RS&country=RS&inter | Detaljni pregled | 
 https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=V-2026-0396564-RS&country=RS&inter |  | Nova vozila odmah dostupna Bros Auto
 https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=V-2026-0396564-RS&country=RS&inter | Detaljni pregled | 
 https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2026-0937710-RS&country=RS&inter |  | Nova vozila odmah dostupna Bros Auto
 https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2026-0937710-RS&country=RS&inter | Detaljni pregled | 
+https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=L-2026-0400851-RS&country=RS&inter |  | Nova vozila odmah dostupna Bros Auto
+https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=L-2026-0400851-RS&country=RS&inter | Detaljni pregled | 
+https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=V-2026-0396731-RS&country=RS&inter |  | Nova vozila odmah dostupna Bros Auto
+https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=V-2026-0396731-RS&country=RS&inter | Detaljni pregled | 
 
 ====================================================================================================
 https://www.porsche-ada.rs
@@ -1387,66 +1387,66 @@ https://www.porsche-ada.rs/zastita-podataka#tab-GTC | Opšti uslovi poslovanja |
 https://www.onetrust.com/solutions/consent-and-preferences/ |  | 01_Strogo potrebni kolačići
 https://cookiepedia.co.uk/giving-consent-to-cookies | Додатне информације | Центар за жељене опције о приватности
 https://www.onetrust.com/solutions/consent-and-preferences/ |  | Центар за жељене опције о приватности
-https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2026-0936923-RS&country=RS&inter |  | Nova vozila odmah dostupna Porsche Ada
-https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2026-0936923-RS&country=RS&inter | Detaljni pregled | 
-https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2026-0937414-RS&country=RS&inter |  | Nova vozila odmah dostupna Porsche Ada
-https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2026-0937414-RS&country=RS&inter | Detaljni pregled | 
-https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2026-0937809-RS&country=RS&inter |  | Nova vozila odmah dostupna Porsche Ada
-https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2026-0937809-RS&country=RS&inter | Detaljni pregled | 
-https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2026-0937415-RS&country=RS&inter |  | Nova vozila odmah dostupna Porsche Ada
-https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2026-0937415-RS&country=RS&inter | Detaljni pregled | 
-https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2026-0938108-RS&country=RS&inter |  | Nova vozila odmah dostupna Porsche Ada
-https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2026-0938108-RS&country=RS&inter | Detaljni pregled | 
-https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2026-0937154-RS&country=RS&inter |  | Nova vozila odmah dostupna Porsche Ada
-https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2026-0937154-RS&country=RS&inter | Detaljni pregled | 
-https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=S-2026-0336382-RS&country=RS&inter |  | Nova vozila odmah dostupna Porsche Ada
-https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=S-2026-0336382-RS&country=RS&inter | Detaljni pregled | 
-https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=S-2026-0336351-RS&country=RS&inter |  | Nova vozila odmah dostupna Porsche Ada
-https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=S-2026-0336351-RS&country=RS&inter | Detaljni pregled | 
-https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2026-0937419-RS&country=RS&inter |  | Nova vozila odmah dostupna Porsche Ada
-https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2026-0937419-RS&country=RS&inter | Detaljni pregled | 
-https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2026-0937973-RS&country=RS&inter |  | Nova vozila odmah dostupna Porsche Ada
-https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2026-0937973-RS&country=RS&inter | Detaljni pregled | 
-https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2026-0937417-RS&country=RS&inter |  | Nova vozila odmah dostupna Porsche Ada
-https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2026-0937417-RS&country=RS&inter | Detaljni pregled | 
-https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2026-0937975-RS&country=RS&inter |  | Nova vozila odmah dostupna Porsche Ada
-https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2026-0937975-RS&country=RS&inter | Detaljni pregled | 
-https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2026-0937808-RS&country=RS&inter |  | Nova vozila odmah dostupna Porsche Ada
-https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2026-0937808-RS&country=RS&inter | Detaljni pregled | 
-https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=S-2026-0336318-RS&country=RS&inter |  | Nova vozila odmah dostupna Porsche Ada
-https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=S-2026-0336318-RS&country=RS&inter | Detaljni pregled | 
-https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=S-2026-0336496-RS&country=RS&inter |  | Nova vozila odmah dostupna Porsche Ada
-https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=S-2026-0336496-RS&country=RS&inter | Detaljni pregled | 
-https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2025-0936498-RS&country=RS&inter |  | Nova vozila odmah dostupna Porsche Ada
-https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2025-0936498-RS&country=RS&inter | Detaljni pregled | 
-https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2026-0937976-RS&country=RS&inter |  | Nova vozila odmah dostupna Porsche Ada
-https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2026-0937976-RS&country=RS&inter | Detaljni pregled | 
-https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2026-0938107-RS&country=RS&inter |  | Nova vozila odmah dostupna Porsche Ada
-https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2026-0938107-RS&country=RS&inter | Detaljni pregled | 
-https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2026-0937153-RS&country=RS&inter |  | Nova vozila odmah dostupna Porsche Ada
-https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2026-0937153-RS&country=RS&inter | Detaljni pregled | 
-https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2026-0937416-RS&country=RS&inter |  | Nova vozila odmah dostupna Porsche Ada
-https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2026-0937416-RS&country=RS&inter | Detaljni pregled | 
-https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2026-0937987-RS&country=RS&inter |  | Nova vozila odmah dostupna Porsche Ada
-https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2026-0937987-RS&country=RS&inter | Detaljni pregled | 
-https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2026-0937990-RS&country=RS&inter |  | Nova vozila odmah dostupna Porsche Ada
-https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2026-0937990-RS&country=RS&inter | Detaljni pregled | 
-https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2026-0938118-RS&country=RS&inter |  | Nova vozila odmah dostupna Porsche Ada
-https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2026-0938118-RS&country=RS&inter | Detaljni pregled | 
-https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2026-0937984-RS&country=RS&inter |  | Nova vozila odmah dostupna Porsche Ada
-https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2026-0937984-RS&country=RS&inter | Detaljni pregled | 
-https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2026-0938160-RS&country=RS&inter |  | Nova vozila odmah dostupna Porsche Ada
-https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2026-0938160-RS&country=RS&inter | Detaljni pregled | 
-https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2026-0937989-RS&country=RS&inter |  | Nova vozila odmah dostupna Porsche Ada
-https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2026-0937989-RS&country=RS&inter | Detaljni pregled | 
-https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=S-2026-0336388-RS&country=RS&inter |  | Nova vozila odmah dostupna Porsche Ada
-https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=S-2026-0336388-RS&country=RS&inter | Detaljni pregled | 
-https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=S-2026-0336319-RS&country=RS&inter |  | Nova vozila odmah dostupna Porsche Ada
-https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=S-2026-0336319-RS&country=RS&inter | Detaljni pregled | 
-https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2026-0938119-RS&country=RS&inter |  | Nova vozila odmah dostupna Porsche Ada
-https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2026-0938119-RS&country=RS&inter | Detaljni pregled | 
 https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2026-0937991-RS&country=RS&inter |  | Nova vozila odmah dostupna Porsche Ada
 https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2026-0937991-RS&country=RS&inter | Detaljni pregled | 
+https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2026-0936923-RS&country=RS&inter |  | Nova vozila odmah dostupna Porsche Ada
+https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2026-0936923-RS&country=RS&inter | Detaljni pregled | 
+https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2026-0937990-RS&country=RS&inter |  | Nova vozila odmah dostupna Porsche Ada
+https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2026-0937990-RS&country=RS&inter | Detaljni pregled | 
+https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=S-2026-0336496-RS&country=RS&inter |  | Nova vozila odmah dostupna Porsche Ada
+https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=S-2026-0336496-RS&country=RS&inter | Detaljni pregled | 
+https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2026-0937419-RS&country=RS&inter |  | Nova vozila odmah dostupna Porsche Ada
+https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2026-0937419-RS&country=RS&inter | Detaljni pregled | 
+https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2026-0937808-RS&country=RS&inter |  | Nova vozila odmah dostupna Porsche Ada
+https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2026-0937808-RS&country=RS&inter | Detaljni pregled | 
+https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=S-2026-0336319-RS&country=RS&inter |  | Nova vozila odmah dostupna Porsche Ada
+https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=S-2026-0336319-RS&country=RS&inter | Detaljni pregled | 
+https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2026-0937984-RS&country=RS&inter |  | Nova vozila odmah dostupna Porsche Ada
+https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2026-0937984-RS&country=RS&inter | Detaljni pregled | 
+https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2026-0937989-RS&country=RS&inter |  | Nova vozila odmah dostupna Porsche Ada
+https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2026-0937989-RS&country=RS&inter | Detaljni pregled | 
+https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2026-0937415-RS&country=RS&inter |  | Nova vozila odmah dostupna Porsche Ada
+https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2026-0937415-RS&country=RS&inter | Detaljni pregled | 
+https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2026-0938160-RS&country=RS&inter |  | Nova vozila odmah dostupna Porsche Ada
+https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2026-0938160-RS&country=RS&inter | Detaljni pregled | 
+https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2026-0938118-RS&country=RS&inter |  | Nova vozila odmah dostupna Porsche Ada
+https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2026-0938118-RS&country=RS&inter | Detaljni pregled | 
+https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2026-0938119-RS&country=RS&inter |  | Nova vozila odmah dostupna Porsche Ada
+https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2026-0938119-RS&country=RS&inter | Detaljni pregled | 
+https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2026-0938107-RS&country=RS&inter |  | Nova vozila odmah dostupna Porsche Ada
+https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2026-0938107-RS&country=RS&inter | Detaljni pregled | 
+https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2026-0937976-RS&country=RS&inter |  | Nova vozila odmah dostupna Porsche Ada
+https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2026-0937976-RS&country=RS&inter | Detaljni pregled | 
+https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2026-0937987-RS&country=RS&inter |  | Nova vozila odmah dostupna Porsche Ada
+https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2026-0937987-RS&country=RS&inter | Detaljni pregled | 
+https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=S-2026-0336318-RS&country=RS&inter |  | Nova vozila odmah dostupna Porsche Ada
+https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=S-2026-0336318-RS&country=RS&inter | Detaljni pregled | 
+https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=S-2026-0336388-RS&country=RS&inter |  | Nova vozila odmah dostupna Porsche Ada
+https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=S-2026-0336388-RS&country=RS&inter | Detaljni pregled | 
+https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2026-0937975-RS&country=RS&inter |  | Nova vozila odmah dostupna Porsche Ada
+https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2026-0937975-RS&country=RS&inter | Detaljni pregled | 
+https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=S-2026-0336351-RS&country=RS&inter |  | Nova vozila odmah dostupna Porsche Ada
+https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=S-2026-0336351-RS&country=RS&inter | Detaljni pregled | 
+https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2026-0937809-RS&country=RS&inter |  | Nova vozila odmah dostupna Porsche Ada
+https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2026-0937809-RS&country=RS&inter | Detaljni pregled | 
+https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2026-0937417-RS&country=RS&inter |  | Nova vozila odmah dostupna Porsche Ada
+https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2026-0937417-RS&country=RS&inter | Detaljni pregled | 
+https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2026-0937154-RS&country=RS&inter |  | Nova vozila odmah dostupna Porsche Ada
+https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2026-0937154-RS&country=RS&inter | Detaljni pregled | 
+https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2026-0937416-RS&country=RS&inter |  | Nova vozila odmah dostupna Porsche Ada
+https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2026-0937416-RS&country=RS&inter | Detaljni pregled | 
+https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2026-0937973-RS&country=RS&inter |  | Nova vozila odmah dostupna Porsche Ada
+https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2026-0937973-RS&country=RS&inter | Detaljni pregled | 
+https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2026-0937414-RS&country=RS&inter |  | Nova vozila odmah dostupna Porsche Ada
+https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2026-0937414-RS&country=RS&inter | Detaljni pregled | 
+https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2026-0938108-RS&country=RS&inter |  | Nova vozila odmah dostupna Porsche Ada
+https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2026-0938108-RS&country=RS&inter | Detaljni pregled | 
+https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2025-0936498-RS&country=RS&inter |  | Nova vozila odmah dostupna Porsche Ada
+https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2025-0936498-RS&country=RS&inter | Detaljni pregled | 
+https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=S-2026-0336382-RS&country=RS&inter |  | Nova vozila odmah dostupna Porsche Ada
+https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=S-2026-0336382-RS&country=RS&inter | Detaljni pregled | 
+https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2026-0937153-RS&country=RS&inter |  | Nova vozila odmah dostupna Porsche Ada
+https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2026-0937153-RS&country=RS&inter | Detaljni pregled | 
 
 ====================================================================================================
 https://www.porsche-novisad.rs
@@ -1810,63 +1810,63 @@ https://www.porsche-novisad.rs/zastita-podataka#tab-GTC | Opšti uslovi poslovan
 https://www.onetrust.com/products/cookie-consent/ |  | 01_Strogo potrebni kolačići
 https://cookiepedia.co.uk/giving-consent-to-cookies | Додатне информације | Центар за жељене опције о приватности
 https://www.onetrust.com/products/cookie-consent/ |  | Центар за жељене опције о приватности
-https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=V-2025-0394297-RS&country=RS&inter |  | Nova vozila odmah dostupna Porsche Novi Sad
-https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=V-2025-0394297-RS&country=RS&inter | Detaljni pregled | 
-https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=V-2026-0396918-RS&country=RS&inter |  | Nova vozila odmah dostupna Porsche Novi Sad
-https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=V-2026-0396918-RS&country=RS&inter | Detaljni pregled | 
-https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=L-2026-0400692-RS&country=RS&inter |  | Nova vozila odmah dostupna Porsche Novi Sad
-https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=L-2026-0400692-RS&country=RS&inter | Detaljni pregled | 
-https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=V-2026-0396814-RS&country=RS&inter |  | Nova vozila odmah dostupna Porsche Novi Sad
-https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=V-2026-0396814-RS&country=RS&inter | Detaljni pregled | 
-https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=V-2025-0394563-RS&country=RS&inter |  | Nova vozila odmah dostupna Porsche Novi Sad
-https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=V-2025-0394563-RS&country=RS&inter | Detaljni pregled | 
-https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2026-0937513-RS&country=RS&inter |  | Nova vozila odmah dostupna Porsche Novi Sad
-https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2026-0937513-RS&country=RS&inter | Detaljni pregled | 
-https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=V-2026-0397197-RS&country=RS&inter |  | Nova vozila odmah dostupna Porsche Novi Sad
-https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=V-2026-0397197-RS&country=RS&inter | Detaljni pregled | 
 https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=V-2026-0396974-RS&country=RS&inter |  | Nova vozila odmah dostupna Porsche Novi Sad
 https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=V-2026-0396974-RS&country=RS&inter | Detaljni pregled | 
-https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2026-0938191-RS&country=RS&inter |  | Nova vozila odmah dostupna Porsche Novi Sad
-https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2026-0938191-RS&country=RS&inter | Detaljni pregled | 
 https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=V-2026-0397001-RS&country=RS&inter |  | Nova vozila odmah dostupna Porsche Novi Sad
 https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=V-2026-0397001-RS&country=RS&inter | Detaljni pregled | 
-https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=V-2026-0397166-RS&country=RS&inter |  | Nova vozila odmah dostupna Porsche Novi Sad
-https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=V-2026-0397166-RS&country=RS&inter | Detaljni pregled | 
-https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=V-2026-0397158-RS&country=RS&inter |  | Nova vozila odmah dostupna Porsche Novi Sad
-https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=V-2026-0397158-RS&country=RS&inter | Detaljni pregled | 
-https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2026-0937392-RS&country=RS&inter |  | Nova vozila odmah dostupna Porsche Novi Sad
-https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2026-0937392-RS&country=RS&inter | Detaljni pregled | 
-https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=V-2026-0397143-RS&country=RS&inter |  | Nova vozila odmah dostupna Porsche Novi Sad
-https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=V-2026-0397143-RS&country=RS&inter | Detaljni pregled | 
-https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2025-0936414-RS&country=RS&inter |  | Nova vozila odmah dostupna Porsche Novi Sad
-https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2025-0936414-RS&country=RS&inter | Detaljni pregled | 
-https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=V-2026-0396971-RS&country=RS&inter |  | Nova vozila odmah dostupna Porsche Novi Sad
-https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=V-2026-0396971-RS&country=RS&inter | Detaljni pregled | 
-https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=V-2026-0397167-RS&country=RS&inter |  | Nova vozila odmah dostupna Porsche Novi Sad
-https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=V-2026-0397167-RS&country=RS&inter | Detaljni pregled | 
-https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2026-0937752-RS&country=RS&inter |  | Nova vozila odmah dostupna Porsche Novi Sad
-https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2026-0937752-RS&country=RS&inter | Detaljni pregled | 
-https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=L-2026-0400716-RS&country=RS&inter |  | Nova vozila odmah dostupna Porsche Novi Sad
-https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=L-2026-0400716-RS&country=RS&inter | Detaljni pregled | 
-https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=V-2026-0397168-RS&country=RS&inter |  | Nova vozila odmah dostupna Porsche Novi Sad
-https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=V-2026-0397168-RS&country=RS&inter | Detaljni pregled | 
-https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=L-2026-0400812-RS&country=RS&inter |  | Nova vozila odmah dostupna Porsche Novi Sad
-https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=L-2026-0400812-RS&country=RS&inter | Detaljni pregled | 
-https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2025-0936420-RS&country=RS&inter |  | Nova vozila odmah dostupna Porsche Novi Sad
-https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2025-0936420-RS&country=RS&inter | Detaljni pregled | 
+https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=V-2026-0396918-RS&country=RS&inter |  | Nova vozila odmah dostupna Porsche Novi Sad
+https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=V-2026-0396918-RS&country=RS&inter | Detaljni pregled | 
+https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2026-0938191-RS&country=RS&inter |  | Nova vozila odmah dostupna Porsche Novi Sad
+https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2026-0938191-RS&country=RS&inter | Detaljni pregled | 
 https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=V-2026-0396377-RS&country=RS&inter |  | Nova vozila odmah dostupna Porsche Novi Sad
 https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=V-2026-0396377-RS&country=RS&inter | Detaljni pregled | 
-https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=V-2026-0397144-RS&country=RS&inter |  | Nova vozila odmah dostupna Porsche Novi Sad
-https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=V-2026-0397144-RS&country=RS&inter | Detaljni pregled | 
-https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=L-2026-0400697-RS&country=RS&inter |  | Nova vozila odmah dostupna Porsche Novi Sad
-https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=L-2026-0400697-RS&country=RS&inter | Detaljni pregled | 
+https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=V-2026-0396814-RS&country=RS&inter |  | Nova vozila odmah dostupna Porsche Novi Sad
+https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=V-2026-0396814-RS&country=RS&inter | Detaljni pregled | 
 https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=L-2026-0400619-RS&country=RS&inter |  | Nova vozila odmah dostupna Porsche Novi Sad
 https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=L-2026-0400619-RS&country=RS&inter | Detaljni pregled | 
-https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=V-2026-0397080-RS&country=RS&inter |  | Nova vozila odmah dostupna Porsche Novi Sad
-https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=V-2026-0397080-RS&country=RS&inter | Detaljni pregled | 
+https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=V-2026-0397168-RS&country=RS&inter |  | Nova vozila odmah dostupna Porsche Novi Sad
+https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=V-2026-0397168-RS&country=RS&inter | Detaljni pregled | 
+https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2026-0937752-RS&country=RS&inter |  | Nova vozila odmah dostupna Porsche Novi Sad
+https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2026-0937752-RS&country=RS&inter | Detaljni pregled | 
+https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=L-2026-0400697-RS&country=RS&inter |  | Nova vozila odmah dostupna Porsche Novi Sad
+https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=L-2026-0400697-RS&country=RS&inter | Detaljni pregled | 
+https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=V-2026-0397158-RS&country=RS&inter |  | Nova vozila odmah dostupna Porsche Novi Sad
+https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=V-2026-0397158-RS&country=RS&inter | Detaljni pregled | 
+https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=V-2026-0397143-RS&country=RS&inter |  | Nova vozila odmah dostupna Porsche Novi Sad
+https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=V-2026-0397143-RS&country=RS&inter | Detaljni pregled | 
+https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=V-2026-0396971-RS&country=RS&inter |  | Nova vozila odmah dostupna Porsche Novi Sad
+https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=V-2026-0396971-RS&country=RS&inter | Detaljni pregled | 
+https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=V-2026-0397197-RS&country=RS&inter |  | Nova vozila odmah dostupna Porsche Novi Sad
+https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=V-2026-0397197-RS&country=RS&inter | Detaljni pregled | 
+https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=V-2026-0397144-RS&country=RS&inter |  | Nova vozila odmah dostupna Porsche Novi Sad
+https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=V-2026-0397144-RS&country=RS&inter | Detaljni pregled | 
+https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2025-0936414-RS&country=RS&inter |  | Nova vozila odmah dostupna Porsche Novi Sad
+https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2025-0936414-RS&country=RS&inter | Detaljni pregled | 
 https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=V-2025-0393861-RS&country=RS&inter |  | Nova vozila odmah dostupna Porsche Novi Sad
 https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=V-2025-0393861-RS&country=RS&inter | Detaljni pregled | 
-https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=V-2025-0394952-RS&country=RS&inter |  | Nova vozila odmah dostupna Porsche Novi Sad
-https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=V-2025-0394952-RS&country=RS&inter | Detaljni pregled | 
+https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=V-2025-0394563-RS&country=RS&inter |  | Nova vozila odmah dostupna Porsche Novi Sad
+https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=V-2025-0394563-RS&country=RS&inter | Detaljni pregled | 
+https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=L-2026-0400692-RS&country=RS&inter |  | Nova vozila odmah dostupna Porsche Novi Sad
+https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=L-2026-0400692-RS&country=RS&inter | Detaljni pregled | 
+https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=V-2026-0397166-RS&country=RS&inter |  | Nova vozila odmah dostupna Porsche Novi Sad
+https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=V-2026-0397166-RS&country=RS&inter | Detaljni pregled | 
+https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=V-2025-0394297-RS&country=RS&inter |  | Nova vozila odmah dostupna Porsche Novi Sad
+https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=V-2025-0394297-RS&country=RS&inter | Detaljni pregled | 
+https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2026-0937513-RS&country=RS&inter |  | Nova vozila odmah dostupna Porsche Novi Sad
+https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2026-0937513-RS&country=RS&inter | Detaljni pregled | 
 https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=V-2026-0397394-RS&country=RS&inter |  | Nova vozila odmah dostupna Porsche Novi Sad
 https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=V-2026-0397394-RS&country=RS&inter | Detaljni pregled | 
+https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2026-0937392-RS&country=RS&inter |  | Nova vozila odmah dostupna Porsche Novi Sad
+https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2026-0937392-RS&country=RS&inter | Detaljni pregled | 
+https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2025-0936420-RS&country=RS&inter |  | Nova vozila odmah dostupna Porsche Novi Sad
+https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=A-2025-0936420-RS&country=RS&inter | Detaljni pregled | 
+https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=L-2026-0400716-RS&country=RS&inter |  | Nova vozila odmah dostupna Porsche Novi Sad
+https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=L-2026-0400716-RS&country=RS&inter | Detaljni pregled | 
+https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=V-2025-0394952-RS&country=RS&inter |  | Nova vozila odmah dostupna Porsche Novi Sad
+https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=V-2025-0394952-RS&country=RS&inter | Detaljni pregled | 
+https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=V-2026-0397167-RS&country=RS&inter |  | Nova vozila odmah dostupna Porsche Novi Sad
+https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=V-2026-0397167-RS&country=RS&inter | Detaljni pregled | 
+https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=V-2026-0397080-RS&country=RS&inter |  | Nova vozila odmah dostupna Porsche Novi Sad
+https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=V-2026-0397080-RS&country=RS&inter | Detaljni pregled | 
+https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=L-2026-0400812-RS&country=RS&inter |  | Nova vozila odmah dostupna Porsche Novi Sad
+https://api.marketplace.porscheinformatik.com/mainframe/api/redirect/car-detail?carId=L-2026-0400812-RS&country=RS&inter | Detaljni pregled | 

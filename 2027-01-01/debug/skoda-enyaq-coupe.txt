@@ -4,10 +4,10 @@ izvor uvoznik: https://www.skoda-auto.rs/kontakti/cenovnik -> not-found: html, c
 izvor autocacak-promet.rs: https://www.autocacak-promet.rs/models/novi-superb/novi-superb -> ok: html, uz "od/cena"
 izvor skoda-alpros.rs: https://skoda-alpros.rs/skoda-automobil/skoda-enyaq-coupe -> ok: html, uz "od/cena"
 izvor autocentarstojanovic.rs: https://autocentarstojanovic.rs/automobili/enyaq-coupe/ -> ok: html, najniža cena na strani
-izvor intersrem.co.rs: https://www.intersrem.co.rs/enyaq/ -> not-found: greška (TimeoutError: Page.goto: Timeout 60000ms exceeded.)
+izvor intersrem.co.rs: https://www.intersrem.co.rs/enyaq/ -> ok: html, najniža cena na strani
 izvor aks-drive.co.rs: https://www.aks-drive.co.rs/modeli/enyaq-coupe.html -> ok: html, uz "od/cena"
 izvor autohermes.rs: https://www.autohermes.rs/skoda/enyaq/enyaq-coupe/index.html -> not-found: html, nema cene u EUR
-izvor tomicauto034.rs: None -> no-url: model nije pronađen na sajtu
+izvor tomicauto034.rs: https://www.tomicauto034.rs/models/enyaq/enyaq-coupe.php -> blocked: robots.txt ne dozvoljava
 izvor autocentarcune.rs: https://www.autocentarcune.rs/models/enyaq/enyaq-coupe.php -> blocked: robots.txt ne dozvoljava
 izvor abc-test.rs: None -> no-url: model nije pronađen na sajtu
 izvor autoaca.com: https://autoaca.com/modeli/enyaq-coupe/ -> not-found: html, nema cene u EUR
@@ -2128,7 +2128,189 @@ https://go.elementor.com/acc-wp-dash-footer-main?utm_source=autocentarstojanovic
 
 ====================================================================================================
 https://www.intersrem.co.rs/enyaq/
-(nije učitano: greška (TimeoutError: Page.goto: Timeout 60000ms exceeded.))
+[html, 2237 znakova]
+Automobili
+ 
+Vozila na Lageru
+ 
+Cenovnici i Katalozi
+ 
+Kontakti
+ZAKAŽI TEST VOŽNJU
+Enyaq
+
+Nešto sasvim novo
+
+Konfigurator
+Test vožnja
+Od
+1
+47.004,00 EUR
+Cenovnik
+1
+
+Cena od na početnom baneru model stranice označava trenutnu početnu punu cenu za najniži paket opreme konkretnog Škoda modela i prikazana je u EUR. U segmentu izbor opreme cena od označava trenutnu početnu punu cenu za dostupne
+pakete opreme za konkretan Škoda model i prikazane su u EUR. Već od cena na promo banerima na naslovnoj strani označava trenutnu promo cenu za određenu verziju Škoda modela i prikazana je u EUR. Zadržavamo pravo izmene cena i
+specifikacija opreme bez prethodne najave. Za konačnu cenu vozila kontaktirajte naše prodajne savetnike. Plaćanje je u dinarskoj protivvrednosti po srednjem kursu Narodne Banke Srbije za devize na dan plaćanja. U cenu vozila je uračunata carina,
+carinske dažbine, svi zavisni troškovi i PDV, do skladišta prodavca. U cenu nije uračunata dodatna oprema.
+
+Dizajn
+Eksterijer
+Enterijer
+Previous
+Next
+Osnovni razlozi da izaberete model
+Previous
+Tehnologija koja vas vodi dalje
+Bezbroj razloga da volite Enyaq
+
+Dizajn koji privlači pažnju
+
+Održivo moderan dizajn
+Udobnost na koju že te se brzo navići
+Potpuna posvećenost bezbednosti
+Tehnologija koja vas vodi dalje
+Bezbroj razloga da volite Enyaq
+
+Dizajn koji privlači pažnju
+
+Održivo moderan dizajn
+Udobnost na koju že te se brzo navići
+Potpuna posvećenost bezbednosti
+Tehnologija koja vas vodi dalje
+Next
+Cenovnik Enyaq
+Enyaq
+
+pdf (209.01 KB)
+
+Preuzmi
+Enyaq Sportline
+
+pdf (170.27 KB)
+
+Preuzmi
+Enyaq L&K
+
+pdf (151.26 KB)
+
+Preuzmi
+Enyaq RS
+
+pdf (162.37 KB)
+
+Preuzmi
+Enyaq Katalog
+
+pdf (18.28 MB)
+
+Preuzmi
+
+Kontakt za pomoc
+
++381 21 6851 800
+
+Kontakt servis
+
++381 21 6851 814
+
+Prodaja
+
++381 62 251 924
+
+Email
+
+nebojsa.ivkovic@intersrem.co.rs
+
+Email
+
+finansije@intersrem.co.rs
+
+Pogledajte i sledeće
+
+ŠKODA Konfigurator
+ŠKODA Partneri
+ŠKODA Uputstva
+Test vožnja
+
+POGLEDAJTE SVE AUTOMOBILE
+
+Fabia
+Scala
+Kamiq
+Superb
+Superb COMBI
+Octavia
+Octavia COMBI
+Kodiaq
+Karoq
+Enyaq
+Enyaq Coupe
+
+PONUDE
+
+KONFIGURATOR AUTOMOBILA
+TEST VOŽNJA
+ŠKODA PARTNERI
+
+KONTAKTI
+
+KONTAKTI
+ŠKODA PARTNERI
+VOZILA NA LAGERU
+Kontakt
+Cenovnici i katalozi
+
+IZJAVA O ODRICANJU OD ODGOVORNOSTI
+
+2025 AC Intersrem
+
+--- linkovi (href | tekst | naslov kartice) ---
+https://www.intersrem.co.rs/ |  | 
+https://www.intersrem.co.rs/automobili/ | Automobili | 
+https://www.intersrem.co.rs/shop/ | Vozila na Lageru | 
+https://www.intersrem.co.rs/cenovnici-i-katalozi/ | Cenovnici i Katalozi | 
+https://www.intersrem.co.rs/kontakti/ | Kontakti | 
+https://www.intersrem.co.rs/test-voznja/ | ZAKAŽI TEST VOŽNJU | 
+https://www.intersrem.co.rs/enyaq/# |  | 
+https://cc.skoda-auto.com/srb/sr-Latn-CS/ | Konfigurator | Enyaq
+http://test@intersrem.co.rs/ | Test vožnja | Enyaq
+https://www.intersrem.co.rs/cenovnici-i-katalozi/ | Cenovnik | Od 1 47.004,00 EUR
+https://www.intersrem.co.rs/wp-content/uploads/2025/06/Enyaq.pdf | Preuzmi | Enyaq
+https://www.intersrem.co.rs/wp-content/uploads/2025/06/Enyaq-Sportline.pdf | Preuzmi | Enyaq Sportline
+https://www.intersrem.co.rs/wp-content/uploads/2025/06/Enyaq-L_K.pdf | Preuzmi | Enyaq L&K
+https://www.intersrem.co.rs/wp-content/uploads/2025/06/Enyaq-RS.pdf | Preuzmi | Enyaq RS
+https://www.intersrem.co.rs/wp-content/uploads/2025/06/Enyaq-katalog-2024_web.pdf | Preuzmi | Enyaq Katalog
+tel:+381 21 6851 800 | +381 21 6851 800 | Kontakt za pomoc
+tel:+381 21 6851 814 | +381 21 6851 814 | Kontakt servis
+tel:+381 62 251 924 | +381 62 251 924 | Prodaja
+mailto:nebojsa.ivkovic@intersrem.co.rs | nebojsa.ivkovic@intersrem.co.rs | Email
+mailto:finansije@intersrem.co.rs | finansije@intersrem.co.rs | Email
+https://www.facebook.com/profile.php?id=100063092957354 |  | Kontakt za pomoc
+https://www.instagram.com/skoda_acintersrem/ |  | Kontakt za pomoc
+https://cc.skoda-auto.com/srb/sr-Latn-CS/ | ŠKODA Konfigurator | Pogledajte i sledeće
+https://www.skoda-auto.rs/apps/retailers/ | ŠKODA Partneri | Pogledajte i sledeće
+https://www.skoda-auto.rs/apps/manuals/Models | ŠKODA Uputstva | Pogledajte i sledeće
+https://www.intersrem.co.rs/test-voznja/ | Test vožnja | Pogledajte i sledeće
+https://www.intersrem.co.rs/fabia/ | Fabia | 
+https://www.intersrem.co.rs/scala/ | Scala | 
+https://www.intersrem.co.rs/kamiq/ | Kamiq | 
+https://www.intersrem.co.rs/superb/ | Superb | 
+https://www.intersrem.co.rs/superb-combi/ | Superb COMBI | 
+https://www.intersrem.co.rs/octavia/ | Octavia | 
+https://www.intersrem.co.rs/octavia-combi/ | Octavia COMBI | 
+https://www.intersrem.co.rs/kodiaq/ | Kodiaq | 
+https://www.intersrem.co.rs/karoq/ | Karoq | 
+https://www.intersrem.co.rs/enyaq-2/ | Enyaq | 
+https://www.intersrem.co.rs/enyaq/ | Enyaq Coupe | 
+https://cc.skoda-auto.com/srb/sr-Latn-CS/ | KONFIGURATOR AUTOMOBILA | 
+https://www.intersrem.co.rs/test-voznja/ | TEST VOŽNJA | 
+https://www.skoda-auto.rs/apps/retailers/ | ŠKODA PARTNERI | 
+https://www.intersrem.co.rs/kontakti/ | KONTAKTI | 
+https://www.skoda-auto.rs/apps/retailers | ŠKODA PARTNERI | 
+https://www.intersrem.co.rs/shop/ | VOZILA NA LAGERU | 
+https://www.intersrem.co.rs/kontakti/ | Kontakt | 
+https://www.intersrem.co.rs/cenovnici-i-katalozi/ | Cenovnici i katalozi | 
 
 ====================================================================================================
 https://www.aks-drive.co.rs/modeli/enyaq-coupe.html
@@ -2997,7 +3179,209 @@ https://www.autohermes.rs/experience/nasledje/index.html | Naše nasleđe |
 
 ====================================================================================================
 https://www.tomicauto034.rs
-(nije učitano: greška (TimeoutError: Page.goto: Timeout 60000ms exceeded.))
+[html, 1416 znakova]
+Automobili
+TOMIĆ AUTO 034
+SR
+Tomić auto 034, Kragujevac
+Ulica Gornjomilanovačka 82a, 34000 Kragujevac
+Cenovnici i katalozi
+Svi Škoda modeli
+SviPoslovniGradskiPorodičniSUVSportskiElektrični
+Fabia
+Karoq
+Enyaq
+Električni
+Enyaq Coupé
+Električni
+Novo
+Kamiq
+Novo
+Scala
+Novo
+Octavia FL
+Novo
+Octavia Combi FL
+Novo
+Superb
+Novo
+Superb Combi
+PHEV
+Novo
+Kodiaq
+PHEV
+Pogledajte sve automobile
+Najnovije vesti
+Poštovani kupci, pred vama je nova web prezentacija kompanije Tomić Auto 034
+1. april 2024.
+Nova web prezentacija u skladu sa Škoda standardom.
+	
+Više
+Sve vesti
+Istražite Škoda modele
+
+Nova Octavia FL
+
+Škoda Enyaq
+
+Škoda Fabia
+
+Škoda Kamiq FL
+
+Škoda Scala FL
+
+Novi Kodiaq
+
+Škoda Enyaq Coupe
+
+Email
+office@tomicauto034.rs
+Pogledajte i sledeće
+Škoda konfigurator
+Pronađite nas
+Škoda uputstva
+Test vožnja
+Škoda Connect
+Pogledajte sve automobile
+Elroq
+Fabia
+Karoq
+Enyaq
+Enyaq Coupé
+Kamiq
+Scala
+Octavia FL
+Octavia Combi FL
+Superb
+Superb Combi
+Kodiaq
+Ponude
+Konfigurator automobila
+Test vožnja
+Zahtev za zakazivanje servisa
+Polovna vozila
+Pronađite nas
+Škoda vozači
+Pronađite nas
+Cenovnici i katalozi
+Test vožnja
+Cenovnici i katalozi
+Škoda uputstva
+Zahtev za zakazivanje servisa
+Zahtev za žalbe i sugestije
+Kontakti
+Pronađite nas
+Polovna vozila
+Cenovnici i katalozi
+O kompaniji
+Kontakti
+Cenovnici i katalozi
+Izjava o odricanju od odgovornosti	
+©2025 Tomić Auto 034
+Lični podaci
+Politika privatnosti
+Pravni disclaimer
+Kolačić
+SR
+
+--- linkovi (href | tekst | naslov kartice) ---
+https://www.tomicauto034.rs/# |  | 
+https://www.tomicauto034.rs/index.php |  | 
+https://www.tomicauto034.rs/# | Automobili | 
+https://www.tomicauto034.rs/# | TOMIĆ AUTO 034 | 
+https://www.tomicauto034.rs/other/cenovnici | Cenovnici i katalozi | Tomić auto 034, Kragujevac
+https://www.tomicauto034.rs/models/range.php#activeRangeFilterKey=Business | Poslovni | Svi Škoda modeli
+https://www.tomicauto034.rs/models/range.php#activeRangeFilterKey=City | Gradski | Svi Škoda modeli
+https://www.tomicauto034.rs/models/range.php#activeRangeFilterKey=Family | Porodični | Svi Škoda modeli
+https://www.tomicauto034.rs/models/range.php#activeRangeFilterKey=Outdoor | SUV | Svi Škoda modeli
+https://www.tomicauto034.rs/models/range.php#activeRangeFilterKey=Sport | Sportski | Svi Škoda modeli
+https://www.tomicauto034.rs/models/range.php#activeRangeFilterKey=Electro | Električni | Svi Škoda modeli
+https://www.tomicauto034.rs/models/new-fabia/new-fabia.php | Fabia | 
+https://www.tomicauto034.rs/models/new-karoq/new-karoq.php | Karoq | 
+https://www.tomicauto034.rs/models/enyaq/enyaq.php | EnyaqElektrični | 
+https://www.tomicauto034.rs/models/enyaq/enyaq-coupe.php | Enyaq CoupéElektrični | 
+https://www.tomicauto034.rs/models/kamiq-fl/kamiq-fl.php | NovoKamiq | 
+https://www.tomicauto034.rs/models/scala-fl/scala-fl.php | NovoScala | 
+https://www.tomicauto034.rs/models/new-octavia/new-octavia.php | NovoOctavia FL | 
+https://www.tomicauto034.rs/models/new-octavia/new-octavia-combi.php | NovoOctavia Combi FL | 
+https://www.tomicauto034.rs/models/novi-superb/novi-superb.php | NovoSuperb | 
+https://www.tomicauto034.rs/models/novi-superb/novi-superb-combi.php | NovoSuperb CombiPHEV | 
+https://www.tomicauto034.rs/models/novi-kodiaq/novi-kodiaq.php | NovoKodiaqPHEV | 
+https://www.tomicauto034.rs/models/new-fabia/new-fabia.php | Fabia | 
+https://www.tomicauto034.rs/models/new-karoq/new-karoq.php | Karoq | 
+https://www.tomicauto034.rs/models/enyaq/enyaq.php | Enyaq Električni | 
+https://www.tomicauto034.rs/models/enyaq/enyaq-coupe.php | Enyaq Coupé Električni | 
+https://www.tomicauto034.rs/models/kamiq-fl/kamiq-fl.php | Novo Kamiq | 
+https://www.tomicauto034.rs/models/scala-fl/scala-fl.php | Novo Scala | 
+https://www.tomicauto034.rs/models/new-octavia/new-octavia.php | Novo Octavia FL | 
+https://www.tomicauto034.rs/models/new-octavia/new-octavia-combi.php | Novo Octavia Combi FL | 
+https://www.tomicauto034.rs/models/novi-superb/novi-superb.php | Novo Superb | 
+https://www.tomicauto034.rs/models/novi-superb/novi-superb-combi.php | Novo Superb Combi PHEV | 
+https://www.tomicauto034.rs/models/novi-kodiaq/novi-kodiaq.php | Novo Kodiaq PHEV | 
+https://www.tomicauto034.rs/models/range.php | Pogledajte sve automobile | Svi Škoda modeli
+https://www.tomicauto034.rs/ | Poštovani kupci, pred vama je nova web prezentacija kompanije Tomić Auto 034 | Poštovani kupci, pred vama je nova web prezentacija kompanije Tomić Auto 034
+https://www.tomicauto034.rs/news.php | Sve vesti | Najnovije vesti
+https://www.tomicauto034.rs/models/new-octavia/new-octavia.php | Nova Octavia FL | 
+https://www.tomicauto034.rs/models/enyaq/enyaq.php | Škoda Enyaq | 
+https://www.tomicauto034.rs/models/new-fabia/new-fabia.php | Škoda Fabia | 
+https://www.tomicauto034.rs/models/kamiq-fl/kamiq-fl.php | Škoda Kamiq FL | 
+https://www.tomicauto034.rs/models/scala-fl/scala-fl.php | Škoda Scala FL | 
+https://www.tomicauto034.rs/models/novi-kodiaq/novi-kodiaq.php | Novi Kodiaq | 
+https://www.tomicauto034.rs/models/enyaq/enyaq-coupe.php | Škoda Enyaq Coupe | 
+https://www.tomicauto034.rs/models/new-octavia/new-octavia | Nova Octavia FL | 
+https://www.tomicauto034.rs/models/enyaq/enyaq-coupe | Škoda Enyaq Coupe | 
+https://www.tomicauto034.rs/models/new-fabia/new-fabia | Škoda Fabia | 
+https://www.tomicauto034.rs/models/scala-fl/scala-fl.php | Škoda Scala FL | 
+https://www.tomicauto034.rs/models/kamiq-fl/kamiq-fl.php | Škoda Kamiq FL | 
+https://www.tomicauto034.rs/models/enyaq/enyaq | Škoda Enyaq | 
+https://www.tomicauto034.rs/models/novi-kodiaq/novi-kodiaq | Novi Kodiaq | 
+mailto:office@tomicauto034.rs |  | Email
+mailto:office@tomicauto034.rs | office@tomicauto034.rs | Email
+https://www.tomicauto034.rs/# |  | Email
+https://www.tomicauto034.rs/# |  | Email
+https://clg.skoda-auto.com/api/link?bid=457&culture=sr-latn-CS&instanceName=SRB&pageGroup=Website&salesProgram=SRB&tool= | Škoda konfigurator | Škoda konfigurator
+https://www.skoda-auto.rs/apps/retailers/dealer/457-28422 | Pronađite nas | Škoda konfigurator
+https://clg.skoda-auto.com/api/link?bid=457&culture=sr-latn-CS&instanceName=SRB&pageGroup=Website&salesProgram=SRB&tool= | Škoda uputstva | Škoda konfigurator
+https://clg.skoda-auto.com/api/link?bid=457&culture=sr-latn-CS&instanceName=SRB&pageGroup=Website&salesProgram=SRB&tool= | Test vožnja | Škoda konfigurator
+https://clg.skoda-auto.com/api/link?bid=457&culture=sr-latn-CS&instanceName=SRB&pageGroup=Website&salesProgram=SRB&tool= | Škoda Connect | Škoda konfigurator
+https://apps.apple.com/gb/app/skoda-connect/id1161648654 |  | Pogledajte i sledeće
+https://play.google.com/store/apps/details?id=cz.skodaauto.connect&hl=en |  | Pogledajte i sledeće
+https://www.tomicauto034.rs/models/range.php | Pogledajte sve automobile | 
+https://www.tomicauto034.rs/models/teaser/elroq.php | Elroq | 
+https://www.tomicauto034.rs/models/new-fabia/new-fabia.php | Fabia | 
+https://www.tomicauto034.rs/models/new-karoq/new-karoq.php | Karoq | 
+https://www.tomicauto034.rs/models/enyaq/enyaq.php | Enyaq | 
+https://www.tomicauto034.rs/models/enyaq/enyaq-coupe.php | Enyaq Coupé | 
+https://www.tomicauto034.rs/models/kamiq-fl/kamiq-fl.php | Kamiq | 
+https://www.tomicauto034.rs/models/scala-fl/scala-fl.php | Scala | 
+https://www.tomicauto034.rs/models/new-octavia/new-octavia.php | Octavia FL | 
+https://www.tomicauto034.rs/models/new-octavia/new-octavia-combi.php | Octavia Combi FL | 
+https://www.tomicauto034.rs/models/novi-superb/novi-superb.php | Superb | 
+https://www.tomicauto034.rs/models/novi-superb/novi-superb-combi.php | Superb Combi | 
+https://www.tomicauto034.rs/models/novi-kodiaq/novi-kodiaq.php | Kodiaq | 
+https://clg.skoda-auto.com/api/link?bid=457&culture=sr-latn-CS&instanceName=SRB&pageGroup=Website&salesProgram=SRB&tool= | Konfigurator automobila | 
+https://clg.skoda-auto.com/api/link?bid=457&culture=sr-latn-CS&instanceName=SRB&pageGroup=Website&salesProgram=SRB&tool= | Test vožnja | 
+https://www.tomicauto034.rs/# | Zahtev za zakazivanje servisa | 
+https://www.polovniautomobili.com/tomic-auto-034-doo | Polovna vozila | 
+https://www.skoda-auto.rs/apps/retailers/dealer/457-28422 | Pronađite nas | 
+https://www.skoda-auto.rs/apps/retailers/dealer/457-28422 | Pronađite nas | 
+https://www.tomicauto034.rs/other/cenovnici.php | Cenovnici i katalozi | 
+https://clg.skoda-auto.com/api/link?bid=457&culture=sr-latn-CS&instanceName=SRB&pageGroup=Website&salesProgram=SRB&tool= | Test vožnja | 
+https://www.tomicauto034.rs/other/cenovnici.php | Cenovnici i katalozi | 
+https://clg.skoda-auto.com/api/link?bid=457&culture=sr-latn-CS&instanceName=SRB&pageGroup=Website&salesProgram=SRB&tool= | Škoda uputstva | 
+https://www.tomicauto034.rs/# | Zahtev za zakazivanje servisa | 
+https://www.tomicauto034.rs/# | Zahtev za žalbe i sugestije | 
+https://www.tomicauto034.rs/### |  | 
+https://www.skoda-auto.rs/apps/retailers/dealer/457-28422 | Pronađite nas | 
+https://www.polovniautomobili.com/tomic-auto-034-doo | Polovna vozila | 
+https://www.tomicauto034.rs/other/cenovnici.php | Cenovnici i katalozi | 
+https://www.tomicauto034.rs/content/tomicauto034.php | O kompaniji | 
+https://www.tomicauto034.rs/other/kontakti.php | Kontakti | 
+https://www.tomicauto034.rs/other/cenovnici.php | Cenovnici i katalozi | 
+https://www.tomicauto034.rs/other1/personal-data.php | Lični podaci | 
+https://www.tomicauto034.rs/other1/privacy-policy.php | Politika privatnosti | 
+https://www.tomicauto034.rs/_doc/Laura3_Third_Party_Licenses.pdf%3b%20filename_%3dUTF-8%27%27Laura3_Third_Party_Licenses | Pravni disclaimer | 
+https://www.tomicauto034.rs/system/cookie-settings.php | Kolačić | 
 
 ====================================================================================================
 https://autocentarcune.rs

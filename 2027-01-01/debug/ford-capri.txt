@@ -1,7 +1,7 @@
 # ford-capri  2027-01-01
 
 izvor uvoznik: https://ford.rs/brochures_and_pricelists/ -> not-found: html, cenovnik se bira po naslovu; pregledano linkova: 1
-izvor autostadmotors.rs: None -> no-url: model nije pronađen na sajtu
+izvor autostadmotors.rs: https://autostadmotors.rs/capri/ -> not-found: html, nema cene u EUR
 izvor fordsabac.rs: https://fordsabac.rs/storage/catalogs/pdfs/50-capri-cenovnik.pdf -> ok: pdf, prva cena posle naziva modela
 
 ====================================================================================================
@@ -682,7 +682,320 @@ https://ford.rs/brochures_and_pricelists/1968/download?name=CAPRI+CENOVNIK
 
 ====================================================================================================
 https://autostadmotors.rs
-(nije učitano: greška (TimeoutError: Page.goto: Timeout 60000ms exceeded.))
+[html, 1943 znakova]
+Mi cenimo privatnost posetioca sajta!
+
+Koristimo kolačiće da bismo poboljšali vaše iskustvo pregledanja, prikazivali personalizovane oglase ili sadržaj i analizirali naš saobraćaj. Klikom na „Prihvati sve“, pristajete na našu upotrebu kolačića. Više o politikama privatnosti i kolićima možete saznati na našoj stranici Politike privatnosti.
+
+Uredi
+Odbij sve
+Prihvati sve
+Skip to content
+Bulevar Tanaska Rajića 176, Čačak
++38132-53-50-420
+office@autostadmotors.rs
+facebook
+instagram
+AUTOSTAD MOTORS
+
+Ovlašćeni distributer Ford i MG – dobrodošli
+
+Home
+Ford 
+MG 
+O nama
+Servis
+Zakazivanje servisa
+Kontakt
+PRODAJA NOVIH VOZILA
+Razmišljate o kupovini novog vozila? Na pravom ste mestu.
+SERVIS VOZILA
+Servisiranje vozila je veoma važno i nikako ne sme biti potcenjeno i stavljeno u drugi plan. Automobili zahtevaju redovno održavanje kako biste ih držali u dobrom stanju i dobili optimalne performanse
+Vidi još...
+ZAKAŽI SERVIS
+Zakažite online servisni termin. Naše ljubazno osoblje će Vas kontaktirati u najkraćem roku za dalji dogovor.
+Vidi još...
+NOVA VOZILA
+Pogledajte naš kompletan asortiman vozila i otkrijte koje najbolje odgovara vašem životnom stilu.
+NAŠ TIM
+Naše profesionalno osoblje Vam je uvek na raspolaganju.
+Miloš Marković
+Direktor
+Miloš Lazović
+Administrator garantnih popravki
+Mirko Trnavac
+Direktor postprodaje
+Milisav Radičević
+Prodaja vozila
+Filip Popović
+Šef servisa
+Miloš Simović
+Prodaja vozila
+DRUGI GOVORE O NAMA
+ Profesionalno i odgovorno. Veoma sam zadovoljan svojim novim vozilom, kao i održavanjem istog.
+Petar Petrović
+Direktor
+ Servisiram svoje vozilo već duži niz godina kod Autostad Motors-a. Tu praksu ću svakako nastaviti jer sam prezadovoljna.
+Ana Stanković
+Preduzetnik
+1000
+Zadovoljnih klijenata
+3800
+Servisiranih vozila
+1500
+Prodatih vozila
+facebook
+instagram
+Politika privatnosti
+Podaci za identifikaciju
+Copyright © 2027 AUTOSTAD MOTORS All rights reserved. Theme: Flash by ThemeGrill. Powered by WordPress
+
+--- linkovi (href | tekst | naslov kartice) ---
+https://autostadmotors.rs/politika-privatnosti/ | Politike privatnosti. | Mi cenimo privatnost posetioca sajta!
+https://autostadmotors.rs/politika-privatnosti/ |  | Mi cenimo privatnost posetioca sajta!
+https://autostadmotors.rs/#content | Skip to content | AUTOSTAD MOTORS
+https://www.facebook.com/autostad.motors.cacak?locale=sr_RS | facebook | 
+https://www.instagram.com/autostad.motors.cacak/ | instagram | 
+https://autostadmotors.rs/ |  | AUTOSTAD MOTORS
+https://autostadmotors.rs/ | AUTOSTAD MOTORS | 
+https://autostadmotors.rs/ | Home | AUTOSTAD MOTORS
+https://autostadmotors.rs/ford/ | Ford | AUTOSTAD MOTORS
+https://autostadmotors.rs/ford/ |  | 
+https://autostadmotors.rs/puma/ |  | 
+https://autostadmotors.rs/puma-2/ |  | 
+https://autostadmotors.rs/novakuga/ |  | 
+https://autostadmotors.rs/explorer/ |  | 
+https://autostadmotors.rs/mustang/ |  | 
+https://autostadmotors.rs/ford/ |  | 
+https://autostadmotors.rs/puma/ |  | 
+https://autostadmotors.rs/explorer/ |  | 
+https://autostadmotors.rs/mustang/ |  | 
+https://autostadmotors.rs/tourneo/ |  | 
+https://autostadmotors.rs/tcustom/ |  | 
+https://autostadmotors.rs/connect/ |  | 
+https://autostadmotors.rs/etransit/ |  | 
+https://autostadmotors.rs/phew/ |  | 
+https://autostadmotors.rs/capri/ |  | 
+https://autostadmotors.rs/ford/ |  | 
+https://autostadmotors.rs/raptor/ |  | 
+https://autostadmotors.rs/mustang/ |  | 
+https://autostadmotors.rs/ford/ |  | 
+https://autostadmotors.rs/raptor/ |  | 
+https://autostadmotors.rs/etransit/ |  | 
+https://autostadmotors.rs/etrcustom/ |  | 
+https://autostadmotors.rs/transit/ |  | 
+https://autostadmotors.rs/trcon/ |  | 
+https://autostadmotors.rs/courier/ |  | 
+https://autostadmotors.rs/trcustom/ |  | 
+https://autostadmotors.rs/sasija-2/ |  | 
+https://autostadmotors.rs/phew/ |  | 
+https://autostadmotors.rs/mg/ | MG | AUTOSTAD MOTORS
+https://autostadmotors.rs/mg/ |  | 
+https://autostadmotors.rs/mg3/ |  | 
+https://autostadmotors.rs/mghs/ |  | 
+https://autostadmotors.rs/mg/ |  | 
+https://autostadmotors.rs/mg3hyb/ |  | 
+https://autostadmotors.rs/mgzs/ |  | 
+https://autostadmotors.rs/mghs-2/ |  | 
+https://autostadmotors.rs/mgphev/ |  | 
+https://autostadmotors.rs/mg/ |  | 
+https://autostadmotors.rs/mg4/ |  | 
+https://autostadmotors.rs/mg5/ |  | 
+https://autostadmotors.rs/mgs5-ev/ |  | 
+https://autostadmotors.rs/o_nama/ | O nama | AUTOSTAD MOTORS
+https://autostadmotors.rs/sservis/ | Servis | AUTOSTAD MOTORS
+https://autostadmotors.rs/contact/ | Zakazivanje servisa | AUTOSTAD MOTORS
+https://autostadmotors.rs/kontakt/ | Kontakt | AUTOSTAD MOTORS
+https://autostadmotors.rs/sservis/ | SERVIS VOZILA | 
+https://autostadmotors.rs/sservis/ | Vidi još... | SERVIS VOZILA
+https://autostadmotors.rs/contact/ | ZAKAŽI SERVIS | 
+https://autostadmotors.rs/contact/ | Vidi još... | ZAKAŽI SERVIS
+https://autostadmotors.rs/ford/ |  | 
+https://autostadmotors.rs/mg/ |  | 
+http://linekdin.com/ |  | Miloš Marković
+http://linekdin.com/ |  | Miloš Lazović
+http://linkedin.com/ |  | Mirko Trnavac
+http://linekdin.com/ |  | Milisav Radičević
+http://linekdin.com/ |  | Filip Popović
+http://linekdin.com/ |  | Miloš Simović
+https://www.facebook.com/autostad.motors.cacak?locale=sr_RS | facebook | 
+https://www.instagram.com/autostad.motors.cacak/ | instagram | 
+https://autostadmotors.rs/politika-privatnosti/ | Politika privatnosti | 
+https://autostadmotors.rs/wp-content/uploads/2026/03/Podaci-za-identifikaciju-Autostad-Motors.pdf | Podaci za identifikaciju | 
+https://autostadmotors.rs/ | AUTOSTAD MOTORS | AUTOSTAD MOTORS
+https://themegrill.com/themes/flash/ | Flash | AUTOSTAD MOTORS
+https://wordpress.org/ | WordPress | AUTOSTAD MOTORS
+https://autostadmotors.rs/#masthead |  | AUTOSTAD MOTORS
+
+====================================================================================================
+https://autostadmotors.rs/capri/
+[html, 7566 znakova]
+Mi cenimo privatnost posetioca sajta!
+
+Koristimo kolačiće da bismo poboljšali vaše iskustvo pregledanja, prikazivali personalizovane oglase ili sadržaj i analizirali naš saobraćaj. Klikom na „Prihvati sve“, pristajete na našu upotrebu kolačića. Više o politikama privatnosti i kolićima možete saznati na našoj stranici Politike privatnosti.
+
+Uredi
+Odbij sve
+Prihvati sve
+Skip to content
+Bulevar Tanaska Rajića 176, Čačak
++38132-53-50-420
+office@autostadmotors.rs
+facebook
+instagram
+
+AUTOSTAD MOTORS
+
+Ovlašćeni distributer Ford i MG – dobrodošli
+
+Home
+Ford 
+MG 
+O nama
+Servis
+Zakazivanje servisa
+Kontakt
+Ford CAPRI
+Home
+Ford CAPRI
+
+
+
+Novi Ford CAPRI
+
+Novi All‑Electric Ford Capri®
+Legenda se vratila
+
+
+
+
+Elektrizirajuće performanse susreću svakodnevnu svestranost. Potpuno električni Ford Capri®: duša sportskog automobila redizajnirana u praktičnom SUV-u.
+Ikonična duša klasičnog Ford Capri® je ponovo rođena, redizajnirana upečatljivim modernim dizajnom. Ova nova era takođe donosi nenadmašne mogućnosti, hvaleći se najvećim dometom i najvećim teretnim prostorom od svih Fordovih električnih vozila.
+Električni stav
+Pogledaj ga iz svih uglova.
+Frozen White
+Superiorne karakteristike
+14.6″ SYNC Move
+Dobijte savršen ugao na velikom SYNC Move ekranu osetljivom na dodir, koji se podešava prema vašem položaju tokom vožnje.
+Sportska sedišta
+Vežite se u grejano vozačevo sedište sa 12 načina podešavanja, kumbar potporom i integrisanim naslonom za glavu.
+Ambijentalno svetlo
+Podesite raspoloženje, od opuštenog do buntovnog, uz personalizovano unutrašnje osvetljenje.
+Do 572 litra prostora u prtljažniku i električno otvaranje vrata prtljažnika bez upotrebe ruku.
+Potpuno napunjeno
+Dobijte pristup preko 800.000 mesta za punjenje ili se priključite kod kuće, tako da je vaš električni Capri® uvek spreman za put.
+Najnovija tehnologija
+Mobilna povezanost
+Budite u toku koristeći Ford SYNC®, sa ugrađenim planerom putovanja za električna vozila i satelitskom navigacijom povezanom sa oblakom.
+Režimi vožnje
+Izaberite između pet režima vožnje – Normal, EKO, Sport, Individual ili Trakšn (samo pogon na sva četiri točka) – kako biste se prilagodili svakom putu.
+Sportski režim
+Uključite sportski režim za brži upravljač i oštriji odziv ubrzanja.
+Individualni režim
+Precizno podesite svoj stil vožnje konfigurisanjem podešavanja, kao što su upravljanje i odziv gasa.
+B&O™ zvučni sistem
+Pojačajte ritam uz impresivni B&O™ zvučni sistem sa 10 zvučnika (10), upotpunjen sabvuferom i integrisanim saundbarom.
+Bezbednost sa pet zvezdica
+Ford Capri® je dobio najvišu ocenu bezbednosti od strane Euro NCAP-a i ocenjen je sa 5 zvezdica, pružajući vam duševni mir na svakom putovanju.® je dobio najvišu ocenu bezbednosti od strane Euro NCAP-a i ocenjen je sa 5 zvezdica, pružajući vam duševni mir na svakom putovanju.
+Standardna Ranger baterija je sada dostupna
+Naša posvećenost poverenju u električna vozila
+Pripremite se za kućno punjenje, pristupite jednostavnom punjenju u pokretu i bezbrižnom vlasništvu električnog vozila. Tu smo za vas u svim oblastima koje su najvažnije.
+Sledeći koraci
+Pogledajte raspoložive zalihe
+Kupujte naš asortiman automobila Kapri na lageru, potpuno novih i spremnih za vožnju.
+Zakažite probnu vožnju
+Isprobajte novi Ford Kapri kod vašeg lokalnog Ford dilera, u vreme i na mestu koje vam odgovara.
+Troškovi vlasništva
+Otkrijte kako se električni Ford Kapri uklapa u vaš život upoređujući troškove vlasništva.
+Otkrijte električni Ford
+Istražite naš kompletan asortiman električnih i hibridnih automobila, saznajte više o opcijama punjenja i otkrijte prednosti električnog načina života.
+Prilagodite Ford Capri® svom stilu
+Emisije CO2
+
+Ford Motor Company Limited is the Credit Broker. The lender is Ford Credit. For Ford Options, we will only introduce you to Ford Credit. Ford Motor Company Limited is Authorised and Regulated by the Financial Conduct Authority under firm reference number 698347. Ford Credit is a trading style of FCE Bank plc. Registered in England: No 772784. Registered Office: FCE Bank plc, Arterial Road, Laindon, Essex, SS15 6EE. FCE Bank plc is authorised by the Prudential Regulation Authority and regulated by the Financial Conduct Authority and the Prudential Regulation Authority under firm reference number 204469.​Ford Motor Company Limited is the Credit Broker. The lender is Ford Credit. For Ford Options, we will only introduce you to Ford Credit. Ford Motor Company Limited is Authorised and Regulated by the Financial Conduct Authority under firm reference number 698347. Ford Credit is a trading style of FCE Bank plc. Registered in England: No 772784. Registered Office: FCE Bank plc, Arterial Road, Laindon, Essex, SS15 6EE. FCE Bank plc is authorised by the Prudential Regulation Authority and regulated by the Financial Conduct Authority and the Prudential Regulation Authority under firm reference number 204469.​
+
+Imagery and information shown throughout this website may not reflect the latest European specifications, colours may vary, options and/or accessories may be featured at additional cost and locations and vehicles used may be outside of Europe.
+[1]Based on Capri Select 77 kWh ER
+[2]Data for Ford Capri Extended Range AWD. Ford test data based on testing methodology from a stationary start.
+[3]Based on full charge of 627 km [390miles] with Capri model RWD with Extended Range battery, no options. Estimated range using Worldwide Harmonised Light Vehicle Test Procedure (WLTP). Figures shown are for comparability purposes and should only be compared with other vehicles tested to the same technical procedures. Actual range varies with conditions such as external elements like temperature, driving behaviours, route profile, vehicle maintenance, and lithium-ion battery age and condition. 627 km [390miles] WLTP Overall Range reflects a combined driving cycle and 482 km WLTP Extra High range reflects motorway driving – both tests are conducted in controlled conditions with an ambient temperature of 23 degrees Celsius and no climate or electrical load.
+[4]High-speed DC (>200kW) public chargers, such as IONITY, can deliver up to 199 km of driving in approx. 10 minutes/ 10%-80% in 26 minutes. For home charging, an EV Home Charger can recharge up to 73 km [45miles] of driving range every hour and complete a full charge overnight.Figures given are based on Explorer model with Extended Range battery and AWD. Actual charge times and charging speeds will vary according to the type of home or public charging station used, as well as other factors (including weather, ambient temperature, driving behaviour, driving profile, vehicle condition, lithium-ion-battery age, condition, and temperature).
+[5]Capri [Select] series comes with a partial Sensico® seat with cloth insert as standard. Explorer Premium comes with full sensico seats as standard.
+[6]Don’t drive while distracted or while using handheld devices. Use voice-operated systems when possible. Some features may be locked out while the vehicle is in gear. Not all features are compatible with all phones.
+[7]Standard on Capri Premium Series
+[8]Cargo and load capacity limited by weight and distribution. Without load floor on Select series. Powered handsfree tail gate, standard on Premium series, available as part of the Driver Assistance Pack.
+[9]Optional feature on Capri Select and Capri Premium series.
+[10]The Final Retail Price – PVs
+facebook
+instagram
+Politika privatnosti
+Podaci za identifikaciju
+Copyright © 2027 AUTOSTAD MOTORS All rights reserved. Theme: Flash by ThemeGrill. Powered by WordPress
+
+--- linkovi (href | tekst | naslov kartice) ---
+https://autostadmotors.rs/politika-privatnosti/ | Politike privatnosti. | Mi cenimo privatnost posetioca sajta!
+https://autostadmotors.rs/politika-privatnosti/ |  | Mi cenimo privatnost posetioca sajta!
+https://autostadmotors.rs/capri/#content | Skip to content | AUTOSTAD MOTORS
+https://www.facebook.com/autostad.motors.cacak?locale=sr_RS | facebook | 
+https://www.instagram.com/autostad.motors.cacak/ | instagram | 
+https://autostadmotors.rs/ |  | AUTOSTAD MOTORS
+https://autostadmotors.rs/ | AUTOSTAD MOTORS | 
+https://autostadmotors.rs/ | Home | AUTOSTAD MOTORS
+https://autostadmotors.rs/ford/ | Ford | AUTOSTAD MOTORS
+https://autostadmotors.rs/ford/ |  | 
+https://autostadmotors.rs/puma/ |  | 
+https://autostadmotors.rs/puma-2/ |  | 
+https://autostadmotors.rs/novakuga/ |  | 
+https://autostadmotors.rs/explorer/ |  | 
+https://autostadmotors.rs/mustang/ |  | 
+https://autostadmotors.rs/ford/ |  | 
+https://autostadmotors.rs/puma/ |  | 
+https://autostadmotors.rs/explorer/ |  | 
+https://autostadmotors.rs/mustang/ |  | 
+https://autostadmotors.rs/tourneo/ |  | 
+https://autostadmotors.rs/tcustom/ |  | 
+https://autostadmotors.rs/connect/ |  | 
+https://autostadmotors.rs/etransit/ |  | 
+https://autostadmotors.rs/phew/ |  | 
+https://autostadmotors.rs/capri/ |  | 
+https://autostadmotors.rs/ford/ |  | 
+https://autostadmotors.rs/raptor/ |  | 
+https://autostadmotors.rs/mustang/ |  | 
+https://autostadmotors.rs/ford/ |  | 
+https://autostadmotors.rs/raptor/ |  | 
+https://autostadmotors.rs/etransit/ |  | 
+https://autostadmotors.rs/etrcustom/ |  | 
+https://autostadmotors.rs/transit/ |  | 
+https://autostadmotors.rs/trcon/ |  | 
+https://autostadmotors.rs/courier/ |  | 
+https://autostadmotors.rs/trcustom/ |  | 
+https://autostadmotors.rs/sasija-2/ |  | 
+https://autostadmotors.rs/phew/ |  | 
+https://autostadmotors.rs/mg/ | MG | AUTOSTAD MOTORS
+https://autostadmotors.rs/mg/ |  | 
+https://autostadmotors.rs/mg3/ |  | 
+https://autostadmotors.rs/mghs/ |  | 
+https://autostadmotors.rs/mg/ |  | 
+https://autostadmotors.rs/mg3hyb/ |  | 
+https://autostadmotors.rs/mgzs/ |  | 
+https://autostadmotors.rs/mghs-2/ |  | 
+https://autostadmotors.rs/mgphev/ |  | 
+https://autostadmotors.rs/mg/ |  | 
+https://autostadmotors.rs/mg4/ |  | 
+https://autostadmotors.rs/mg5/ |  | 
+https://autostadmotors.rs/mgs5-ev/ |  | 
+https://autostadmotors.rs/o_nama/ | O nama | AUTOSTAD MOTORS
+https://autostadmotors.rs/sservis/ | Servis | AUTOSTAD MOTORS
+https://autostadmotors.rs/contact/ | Zakazivanje servisa | AUTOSTAD MOTORS
+https://autostadmotors.rs/kontakt/ | Kontakt | AUTOSTAD MOTORS
+https://autostadmotors.rs/ | Home | Ford CAPRI
+https://www.facebook.com/autostad.motors.cacak?locale=sr_RS | facebook | 
+https://www.instagram.com/autostad.motors.cacak/ | instagram | 
+https://autostadmotors.rs/politika-privatnosti/ | Politika privatnosti | 
+https://autostadmotors.rs/wp-content/uploads/2026/03/Podaci-za-identifikaciju-Autostad-Motors.pdf | Podaci za identifikaciju | 
+https://autostadmotors.rs/ | AUTOSTAD MOTORS | AUTOSTAD MOTORS
+https://themegrill.com/themes/flash/ | Flash | AUTOSTAD MOTORS
+https://wordpress.org/ | WordPress | AUTOSTAD MOTORS
+https://autostadmotors.rs/capri/#masthead |  | AUTOSTAD MOTORS
 
 ====================================================================================================
 https://fordsabac.rs/storage/catalogs/pdfs/50-capri-cenovnik.pdf

@@ -13,7 +13,7 @@ Vercel Security Checkpoint
 
 |
 
-iad1::1798807484-qIRRpSLkTQ2r2i2ZpabWz86l7NiY1gM8-06935997cd73
+iad1::1798811523-162BK1sgO7u0BCsbRlpvANbuk2vS9Pcz-02dc5aa7641b
 
 --- linkovi (href | tekst | naslov kartice) ---
 https://vercel.link/security-checkpoint | Website owner? Click here to fix | 
