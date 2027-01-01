@@ -63,13 +63,13 @@
   "length_mm": 4989,
   "width_mm": 1964,
   "width_note": "bez retrovizora",
-  "height_mm": 1413,
+  "height_mm": 1414,
   "clearance_mm": null,
   "seats": 5,
   "sources": [
-   "https://uploads.audi-mediacenter.com/system/production/car_motorizations/1236/file_en/6d6ceb7f7cd108885f3c22d6922b5cad38407103/eTD_Audi_e-tron_GT_quattro_350kW_231016.pdf"
+   "https://uploads.audi.com/system/production/car_motorizations/1544/file_en/99b3ba2115bf1328f670ae087320f1022152ddcc/eTD-Audi-e-tron-GT-quattro-370kW_260618.pdf"
   ],
-  "notes": "Audi MediaCenter eTD (Germany, 10/2023) e-tron GT quattro 350 kW, battery 93.4 / 83.7 kWh gross/net, WLTP 458 - 501 km (matches audi.rs): length 4989; width 1964 without mirrors / 2158 with mirrors; height 1413 steel springs / 1396 air springs; wheelbase 2900; doors/seats 4/5. This is the pre-2025 version; the 2025 e-tron GT quattro (370 kW) has a 105 / 97 kWh battery."
+  "notes": "Audi Srbija price list, technical table, e-tron GT 370 kW (screenshot from Bojan, 2027-01-01): length 4989, width 2158 incl. mirrors, height 1414, wheelbase 2900, 2-speed automatic. Width without mirrors 1964 from Audi eTD (06/2026), which gives length 4997-5004 and height 1369-1402 depending on equipment. Battery 105 / 97 kWh gross/net."
  },
  {
   "id": "bmw-ix1",

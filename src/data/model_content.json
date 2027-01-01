@@ -226,8 +226,9 @@
   "range_text": "625 km"
  },
  "audi-e-tron-gt-quattro": {
-  "kwh": "83,7",
-  "range_text": "501 km"
+  "kwh": "97",
+  "gearbox": "Automatski, dva stepena prenosa",
+  "range_text": "600 km"
  },
  "audi-rs-e-tron-gt": {
   "kwh": "105",

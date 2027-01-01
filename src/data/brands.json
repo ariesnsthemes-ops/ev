@@ -1042,8 +1042,8 @@
           "name": "e-tron GT quattro",
           "powertrain": "EV",
           "body": "Sedan",
-          "range_wltp_km": 501,
-          "battery_kwh": 83.7
+          "range_wltp_km": 600,
+          "battery_kwh": 97.0
         },
         {
           "name": "RS e-tron GT",
