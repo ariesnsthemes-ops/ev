@@ -1,0 +1,19 @@
+# porsche-macan-4  2027-01-01
+
+izvor uvoznik: https://finder.porsche.com/rs/sr-RS/search?condition=new -> blocked: sajt blokira automatsku proveru
+
+====================================================================================================
+https://finder.porsche.com/rs/sr-RS/search?condition=new
+[html, 133 znakova]
+Failed to verify your browser
+
+Code 10
+
+Vercel Security Checkpoint
+
+|
+
+iad1::1798807484-qIRRpSLkTQ2r2i2ZpabWz86l7NiY1gM8-06935997cd73
+
+--- linkovi (href | tekst | naslov kartice) ---
+https://vercel.link/security-checkpoint | Website owner? Click here to fix | 

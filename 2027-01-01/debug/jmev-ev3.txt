@@ -1,0 +1,54 @@
+# jmev-ev3  2027-01-01
+
+izvor uvoznik: https://www.jmev.rs/ev3.html -> not-found: html, nema cene u EUR
+
+====================================================================================================
+https://www.jmev.rs/ev3.html
+[html, 522 znakova]
+EWIND
+ELIGHT
+EANGEL 03
+EV3
+Galerija
+Kontakt
+EV3
+
+Najbolje performanse upravljanja i najbolja izdržljivost!
+
+VIDI KONFIGURACIJU
+Predivan Klasičan Stil
+
+Pažljivo odabrani materijali i tehnologije za smanjenje buke, kako bi se smanjila buka u vozačkom okruženju.
+
+Transparentniji dizajn kvaliteta
+
+EV3 je osvojio nagradu za pristupačni čisti električni auto zahvaljujući izvanrednom dizajnu, konfiguraciji i performansama.
+
+Modeli
+EWIND
+ELIGHT
+EANGEL 03
+EV3
+Informacije
+Galerija
+Kontakt
+
+© 2027 CUBI JMEV. Sva prava zadržana.
+
+--- linkovi (href | tekst | naslov kartice) ---
+https://www.jmev.rs/index.html |  | EV3
+https://www.jmev.rs/ewind.html | EWIND | EV3
+https://www.jmev.rs/elight.html | ELIGHT | EV3
+https://www.jmev.rs/eangel3.html | EANGEL 03 | EV3
+https://www.jmev.rs/ev3.html | EV3 | EV3
+https://www.jmev.rs/galerija.html | Galerija | EV3
+https://www.jmev.rs/kontakt.html | Kontakt | EV3
+https://www.jmev.rs/ev3.html# | VIDI KONFIGURACIJU | EV3
+https://www.jmev.rs/ewind.html | EWIND | Modeli
+https://www.jmev.rs/elight.html | ELIGHT | Modeli
+https://www.jmev.rs/eangel3.html | EANGEL 03 | Modeli
+https://www.jmev.rs/ev3.html | EV3 | Modeli
+https://www.jmev.rs/galerija.html | Galerija | Informacije
+https://www.jmev.rs/kontakt.html | Kontakt | Informacije
+tel:0692024260 | 069 202 42 60 | Karakteristike vozila
+mailto:cubi@jmev.rs | cubi@jmev.rs | Karakteristike vozila
