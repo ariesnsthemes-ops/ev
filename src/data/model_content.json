@@ -93,7 +93,10 @@
    "JAC T9 EV je potpuno električni pikap, namenjen poslovnim korisnicima i radu na terenu.",
    "Spaja nosivost pikapa sa tihim radom i nultom emisijom izduvnih gasova."
   ],
-  "kwh": 88.02
+  "kwh": 88.02,
+  "intro": [
+   "JAC T9 EV je jedan od retkih potpuno električnih pikapa kod nas. Dug je 5,33 m i visok 1,92 m, pa je namenjen poslu i terenu, a ne gradskom parkiranju. Ima pet sedišta i bateriju od 88 kWh, za domet do 330 km po WLTP normi. Velika baterija uz relativno kratak domet pokazuje koliko energije troši ovako visoko i teško vozilo. Zato se najviše isplati firmama koje voze poznate dnevne rute i pune u svom dvorištu. Nosivost i vuču proverite kod distributera za verziju koju kupujete."
+  ]
  },
  "leapmotor-t03": {
   "desc": [
@@ -122,13 +125,19 @@
    "U Evropi se prodaje preko saradnje Leapmotora i grupe Stellantis."
   ],
   "kwh": "69,9 / 81,9",
-  "range_text": "420 / 510 km"
+  "range_text": "420 / 510 km",
+  "intro": [
+   "Najveći Leapmotor u našoj ponudi je C10, porodični SUV dužine 4,74 m i visine 1,68 m. Baterije su od 69,9 i 81,9 kWh, a domet od 420 do 510 km po WLTP normi. Za toliku bateriju domet nije rekordan, jer je auto velik i visok, ali je veća verzija dovoljna za putovanja uz jedno usputno punjenje. U odnosu na B10 duži je 22 cm, pa razlika ide u prostor pozadi i prtljažnik. Po veličini su mu blizu Toyota bZ4X i BYD Sealion 7."
+  ]
  },
  "lynk-co-02": {
   "kwh": 66,
   "desc": [
    "Lynk & Co 02 je potpuno električni kompaktni crossover i prvi električni model ovog brenda.",
    "Ima bateriju nominalnog kapaciteta 66 kWh i prema podacima proizvođača domet do 445 km po WLTP normi."
+  ],
+  "intro": [
+   "Lynk & Co 02 je potpuno električni crossover i prvi električni model ovog brenda. Dug je 4,46 m, a visok 1,57 m, pa je niži od većine SUV-ova iste dužine. Ima bateriju od 66 kWh i domet do 445 km po WLTP normi. Nudi se sa jednom baterijom, tako da se verzije razlikuju po opremi, a ne po dometu. Brend je kod nas još nov, pa pre kupovine proverite servis i garanciju. Po dužini su mu skoro identični Škoda Elroq i MGS5 EV."
   ]
  },
  "mg-mg4-electric": {
@@ -167,24 +176,42 @@
    "Nudi se sa LFP baterijom od 41 ili 51,5 kWh, a domet prema podacima uvoznika iznosi do 405, odnosno do 505 km."
   ],
   "kwh": "41 / 51,5",
-  "range_text": "405 / 505 km"
+  "range_text": "405 / 505 km",
+  "intro": [
+   "JAC E30X je mali električni hečbek dužine 4,03 m, sa petoro vrata i pet sedišta. Nudi se sa dve baterije, od 41 i 51,5 kWh, obe LFP tipa. Veća ima smisla ako auto koristite i van grada, a za kratke dnevne relacije uz punjenje kod kuće dovoljna je i manja. Visok je 1,56 m, pa se u njemu sedi malo uspravnije nego u klasičnom malom hečbeku. Po dimenzijama je skoro isti kao Citroën ë-C3 i BYD Dolphin Surf, a od Dolphin Surfa ima jedno sedište više."
+  ]
  },
  "jmev-ev3": {
-  "kwh": 30.24
+  "kwh": 30.24,
+  "intro": [
+   "JMEV EV3 je među najkraćim električnim automobilima u našem katalogu: dug je 3,72 m i širok 1,64 m, pa staje na parking mesta na koja kompaktni auto ne može. Baterija je mala, 30,24 kWh, što je u redu za kratke dnevne relacije u gradu i znači kraće punjenje kod kuće. Za duža putovanja nije zamišljen. Ako ste navikli na malo veći gradski auto, pogledajte i Hyundai Inster, koji je duži deset centimetara i nudi se sa većim baterijama. Po veličini mu je najbliži Leapmotor T03."
+  ]
  },
  "jmev-elight": {
-  "kwh": 63
+  "kwh": 63,
+  "intro": [
+   "Limuzina pristupačnije klase retka je među električnim automobilima, a JMEV Elight je upravo to. Dug je 4,68 m, visok 1,48 m i ima pet sedišta. Baterija od 63 kWh prema podacima proizvođača ili uvoznika daje domet do 500 km. Niža karoserija troši manje od SUV-a iste dužine, što se najviše oseti na otvorenom putu. JMEV je kod nas manje poznat brend, pa pre kupovine proverite servisnu mrežu i garanciju. Od limuzina se najčešće meri sa BYD Sealom, koji je duži i ima veću bateriju."
+  ]
  },
  "jmev-ewind": {
-  "kwh": 70.38
+  "kwh": 70.38,
+  "intro": [
+   "JMEV Ewind je električni SUV porodične veličine, dug 4,64 m i visok 1,66 m. Baterija ima 70,38 kWh, a domet je do 460 km prema podacima proizvođača ili uvoznika. U ponudi brenda stoji iznad limuzine Elight: skoro iste je dužine, ali viši 18 cm i sa većom baterijom, uz nešto kraći domet zbog visine. Za kupca koji se dvoumi između ta dva modela izbor se svodi na položaj sedenja ili domet. Po veličini je blizak modelima Geely E5 i GAC Aion V."
+  ]
  },
  "leapmotor-b05": {
   "kwh": "56,2 / 67,1",
-  "range_text": "401 / 482 km"
+  "range_text": "401 / 482 km",
+  "intro": [
+   "Leapmotor B05 je hečbek dužine 4,43 m i visine 1,52 m, za one kojima se dopada tehnika modela B10, ali ne žele SUV. Dele iste baterije, od 56,2 i 67,1 kWh, a B05 zbog niže karoserije prelazi više: od 401 do 482 km po WLTP normi. To je četrdesetak kilometara razlike u korist hečbeka. Ima pet sedišta. Širina od 1,88 m je veća nego kod većine hečbekova, pa je proverite pre kupovine ako imate usku garažu. U istoj klasi su Kia EV4, Opel Astra Electric i GAC Aion UT."
+  ]
  },
  "leapmotor-b03x": {
   "kwh": "39,8 / 53",
-  "range_text": "292 / 382 km"
+  "range_text": "292 / 382 km",
+  "intro": [
+   "Leapmotor B03X je najmanji SUV ovog brenda kod nas, dug 4,27 m i visok 1,64 m. Nudi se sa baterijama od 39,8 i 53 kWh, za domet od 292 do 382 km po WLTP normi. Sa manjom baterijom to je gradski auto, a veća daje oko 90 km više i čini ga upotrebljivim i za vikend putovanja. Stoji ispod modela B10, koji je duži 25 cm i ima veće baterije. Po formatu je blizak Suzukiju e Vitara i BYD-u Atto 2, koji imaju veći domet."
+  ]
  },
  "audi-a6-avant-e-tron": {
   "kwh": "94,9",
@@ -265,7 +292,7 @@
   "kwh": "46,8",
   "range_text": "417 km",
   "intro": [
-   "Ford Puma Gen-E je električna verzija popularnog kompaktnog crossovera, duga 4,21 m. Najveća prednost je prostor za prtljag: 523 litra, uključujući duboku kadu ispod poda koju Ford zove GigaBox, i još 43 litra ispod prednjeg poklopca. To je više nego kod većine automobila ove dužine. Na brzom punjaču snage do 100 kW od 10 do 80 % puni za oko 23 minuta. Toplotna pumpa nije u ponudi, pa zimi treba računati na veći pad dometa. Po veličini i nameni se poredi sa Opel Fronterom i Peugeotom e-2008."
+   "Ford Puma Gen-E je električna verzija popularnog kompaktnog crossovera, duga 4,21 m. Najveća prednost je prostor za prtljag: 523 litra, uključujući duboku kadu ispod poda koju Ford zove GigaBox, i još 43 litra ispod prednjeg poklopca. To je više nego kod većine automobila ove dužine. Na brzom punjaču snage do 100 kW od 10 do 80 % puni za oko 26 minuta. Baterija od 46,8 kWh daje domet do 417 km po WLTP normi. Po veličini i nameni se poredi sa Opel Fronterom i Peugeotom e-2008."
   ]
  },
  "ford-explorer-ev": {
@@ -291,9 +318,9 @@
  },
  "kia-ev4": {
   "kwh": "58,3 / 81,4",
-  "range_text": "440 / 729 km",
+  "range_text": "440 / 625 km",
   "intro": [
-   "Kia EV4 je električni hečbek dužine 4,43 m, namenjen onima koji ne žele SUV, a traže domet za duža putovanja. Nudi se sa baterijama od 58,3 i 81,4 kWh. Na brzom punjaču od 10 do 80 % puni za 29 do 31 minut, zavisno od baterije. Prtljažnik ima 435 litara, primetno više nego VW Golf, ali je pod prtljažnika malo previsok. Od Kie EV3 je duži i niži, sa više mesta pozadi. U istoj klasi su VW ID.3 Neo, Peugeot e-308 i Opel Astra Electric."
+   "Kia EV4 je električni hečbek dužine 4,43 m, namenjen onima koji ne žele SUV, a traže domet za duža putovanja. Nudi se sa baterijama od 58,3 i 81,4 kWh, za domet od 440 do 625 km po WLTP normi. Na brzom punjaču od 10 do 80 % puni za 29 do 31 minut, zavisno od baterije. Prtljažnik ima 435 litara, primetno više nego VW Golf, ali je pod prtljažnika malo previsok. Od Kie EV3 je duži i niži, sa više mesta pozadi. U istoj klasi su VW ID.3 Neo, Peugeot e-308 i Opel Astra Electric."
   ]
  },
  "kia-ev6": {
@@ -312,11 +339,17 @@
  },
  "mazda-6e": {
   "kwh": "68,8 / 80",
-  "range_text": "479 / 552 km"
+  "range_text": "479 / 552 km",
+  "intro": [
+   "Mazda 6e je velika električna limuzina, duga 4,92 m i visoka 1,49 m, sa pet sedišta. Nudi se sa dve baterije: 68,8 kWh daje do 479 km, a 80 kWh do 552 km po WLTP normi. Obe verzije su upotrebljive za duža putovanja, a razlika od sedamdesetak kilometara najviše znači zimi. Zbog dužine nije auto za uske gradske ulice. U istoj klasi su Hyundai IONIQ 6, koji je iste dužine i ima veći domet, i nešto kraći BYD Seal."
+  ]
  },
  "mazda-cx-6e": {
   "kwh": "78",
-  "range_text": "484 km"
+  "range_text": "484 km",
+  "intro": [
+   "Mazda CX-6e je SUV dužine 4,85 m, ali visok samo 1,62 m, pa deluje niže i izduženije od većine porodičnih SUV-ova. Nudi se sa jednom baterijom, od 78 kWh, i dometom do 484 km po WLTP normi. Za ovu veličinu to je prosečan domet, dovoljan za svakodnevicu i putovanja sa jednim punjenjem. Ima pet sedišta. Ko od Mazde traži više kilometara po punjenju, bolje će proći sa limuzinom 6e. Po dužini je vrlo blizu modelu BYD Sealion 7."
+  ]
  },
  "porsche-macan-4": {
   "kwh": "100",
@@ -346,11 +379,17 @@
  },
  "suzuki-e-vitara": {
   "kwh": "49 / 61",
-  "range_text": "344 / 426 km"
+  "range_text": "344 / 426 km",
+  "intro": [
+   "Prvi Suzukijev model na struju je e Vitara, kompaktni SUV dužine 4,28 m i visine 1,64 m. Nudi se sa baterijama od 49 i 61 kWh, za domet od 344 do 426 km po WLTP normi. Manja baterija odgovara gradu i kraćim relacijama, a veća daje osamdesetak kilometara rezerve za put. Ima pet sedišta i dimenzije koje su praktične za gradski parking. Po dužini je vrlo blizak BYD-u Atto 2 i Kiji EV3, a od njih dve EV3 sa većom baterijom ima znatno veći domet."
+  ]
  },
  "toyota-bz4x": {
   "range_text": "444 / 569 km",
-  "kwh": "57,7 / 73,1"
+  "kwh": "57,7 / 73,1",
+  "intro": [
+   "Toyota bZ4X je porodični električni SUV dužine 4,69 m, visok 1,65 m i sa pet sedišta. Baterije su od 57,7 i 73,1 kWh, a domet od 444 do 569 km po WLTP normi. Veća baterija donosi 125 km više, što na dužem putu može da uštedi jedno zaustavljanje. Ako vam treba više mesta pozadi, postoji i produžena verzija bZ4X Touring, a ako želite kompaktniji auto, tu je C-HR+. Po veličini se poredi sa modelima BYD Sealion 7 i Škoda Enyaq."
+  ]
  },
  "volkswagen-id-4": {
   "kwh": "58 / 79",
@@ -437,9 +476,9 @@
  },
  "kia-ev2": {
   "kwh": "42,2 / 61",
-  "range_text": "435 / 670 km",
+  "range_text": "317 / 453 km",
   "intro": [
-   "Kia EV2 je najmanji Kijin električni SUV, dug 4,06 m, i ulazna tačka u njen električni program. Nudi se sa baterijama od 42,2 i 61 kWh, a na brzom punjaču od 10 do 80 % puni za oko 29, odnosno 30 minuta. Zanimljiv je raspored unutra: zadnja sedišta se pomeraju napred, pa prtljažnik raste sa 362 na 403 litra, a ispod prednjeg poklopca je još 15 litara za kablove. Za četvoročlanu porodicu na dužem putu prostor je ipak ograničen, kao kod svih automobila ove veličine. Po veličini i ceni se poredi sa BYD Atto 2 i Opel Fronterom."
+   "Kia EV2 je najmanji Kijin električni SUV, dug 4,06 m, i ulazna tačka u njen električni program. Nudi se sa baterijama od 42,2 i 61 kWh, za domet od 317 do 453 km po WLTP normi. Na brzom punjaču od 10 do 80 % puni za oko 29, odnosno 30 minuta. Zanimljiv je raspored unutra: zadnja sedišta se pomeraju napred, pa prtljažnik raste sa 362 na 403 litra, a ispod prednjeg poklopca je još 15 litara za kablove. Za četvoročlanu porodicu na dužem putu prostor je ipak ograničen, kao kod svih automobila ove veličine. Po veličini i ceni se poredi sa BYD Atto 2 i Opel Fronterom."
   ]
  },
  "citroen-e-c3": {
@@ -451,19 +490,31 @@
  },
  "citroen-e-c3-aircross": {
   "kwh": "44",
-  "range_text": "302 km"
+  "range_text": "302 km",
+  "intro": [
+   "Citroën ë-C3 Aircross je veći i porodičniji od modela ë-C3: dug je 4,40 m, skoro 40 cm više, i visok 1,66 m. Baterija je ista, 44 kWh, pa je zbog veće karoserije domet nešto manji, do 302 km po WLTP normi. To je dovoljno za svakodnevnu vožnju i kraće izlete, ali za česta duža putovanja treba računati na usputno punjenje. Ima pet sedišta. Dobijate mnogo prostora za dužinu, a plaćate ga dometom. Najbliži mu je Opel Frontera Electric, skoro iste veličine."
+  ]
  },
  "citroen-e-c5-aircross": {
   "kwh": "73,7 / 97",
-  "range_text": "520 / 679 km"
+  "range_text": "520 / 679 km",
+  "intro": [
+   "Najveći električni Citroën u našem katalogu je ë-C5 Aircross, SUV dužine 4,65 m i širine 1,90 m. Nudi se sa baterijama od 73,7 i 97 kWh, za domet od 520 do 679 km po WLTP normi. I manja baterija je dovoljna za većinu porodičnih putovanja, a veća spada među modele sa najvećim dometom u klasi SUV-ova. Ima pet sedišta. Ako vam je ovo preveliko, manji je ë-C3 Aircross, ali sa upola kraćim dometom. U sličnom formatu i sa sličnim dometom nudi se Peugeot e-3008."
+  ]
  },
  "citroen-e-c4": {
   "kwh": "50 / 54",
-  "range_text": "354 / 416 km"
+  "range_text": "354 / 416 km",
+  "intro": [
+   "Citroën ë-C4 je hečbek dužine 4,35 m sa malo višom karoserijom, 1,53 m, pa se u njega ulazi lakše nego u niske hečbekove. Baterije su od 50 i 54 kWh i razlikuju se malo po kapacitetu, ali više po dometu: 354 ili 416 km po WLTP normi. Zato pre kupovine proverite koja je verzija u ponudi. Ima pet sedišta. Za duža putovanja postoje modeli sa većim dometom, a ë-C4 je najprirodniji kao auto za grad i region. Verzija sa dužim zadnjim delom je ë-C4 X."
+  ]
  },
  "citroen-e-c4-x": {
   "kwh": "50 / 54",
-  "range_text": "354 / 416 km"
+  "range_text": "354 / 416 km",
+  "intro": [
+   "ë-C4 X je Citroën ë-C4 sa produženim zadnjim delom: dug je 4,58 m, 23 cm više od hečbeka, a širina i visina su iste. Dele i baterije, od 50 i 54 kWh, pa je i domet isti, od 354 do 416 km po WLTP normi. Birate ga, dakle, zbog oblika i prostora pozadi, a ne zbog tehnike. Ima pet sedišta. Ako parkirate u gradu svaki dan, tih 23 cm je dobro izmeriti pre odluke. Od limuzina u katalogu duži su i sa većim dometom BYD Seal i JMEV Elight."
+  ]
  },
  "mini-cooper": {
   "kwh": "36,6 / 49,2",
@@ -514,11 +565,17 @@
  },
  "peugeot-e-308": {
   "kwh": "58,3",
-  "range_text": "450 km"
+  "range_text": "450 km",
+  "intro": [
+   "Peugeot e-308 je klasičan hečbek, dug 4,37 m i visok samo 1,44 m, među najnižim automobilima u svojoj klasi. Baterija od 58,3 kWh daje domet do 450 km po WLTP normi. Niska karoserija troši manje od SUV-a, ali se u nju teže ulazi, pa probna vožnja ovde znači više nego obično. Ima pet sedišta. U odnosu na e-208 duži je 31 cm i prelazi skoro 90 km više. Tehnički i po dimenzijama najbliži mu je Opel Astra Electric, sa gotovo istim dometom."
+  ]
  },
  "peugeot-e-3008": {
   "kwh": "73 / 96,9",
-  "range_text": "526 / 701 km"
+  "range_text": "526 / 701 km",
+  "intro": [
+   "Sa većom baterijom Peugeot e-3008 prelazi do 701 km po WLTP normi, što je među najboljim rezultatima u našem katalogu, pogotovo za SUV. Ta verzija ima 96,9 kWh, a osnovna 73 kWh i domet do 526 km. Auto je dug 4,54 m i širok 1,90 m, sa pet sedišta, pa je kraći od većine SUV-ova sa ovako velikom baterijom. Manja baterija je za većinu kupaca dovoljna, a veća ima smisla ako često vozite auto-putem. Najbliži su mu Citroën ë-C5 Aircross i Škoda Enyaq."
+  ]
  },
  "skoda-elroq": {
   "kwh": "58 / 77",
@@ -567,11 +624,17 @@
  },
  "toyota-bz4x-touring": {
   "range_text": "591 km",
-  "kwh": 74.7
+  "kwh": 74.7,
+  "intro": [
+   "Touring je produžena verzija Toyote bZ4X: dug je 4,83 m, 14 cm više od osnovnog modela, a viši je za dva i po centimetra. Razlika je pozadi, pa je namenjen porodicama i onima koji često prevoze stvari. Nudi se sa jednom baterijom, od 74,7 kWh, i dometom do 591 km po WLTP normi, dvadesetak više od osnovnog bZ4X sa većom baterijom. Ima pet sedišta. Ako vam dodatni prostor ne treba svake nedelje, obični bZ4X je lakši za parkiranje."
+  ]
  },
  "toyota-c-hr-plus": {
   "range_text": "458 / 607 km",
-  "kwh": "57,7 / 77"
+  "kwh": "57,7 / 77",
+  "intro": [
+   "Toyota C-HR+ je najkraći električni SUV ove marke kod nas, dug 4,53 m i visok 1,60 m, ali ima najveći domet među njima: do 607 km po WLTP normi sa baterijom od 77 kWh. Osnovna verzija ima 57,7 kWh i domet do 458 km. Niža i kraća karoserija troši manje od modela bZ4X, pa je C-HR+ zanimljiv vozačima koji mnogo voze, a ne treba im najveći prtljažnik. Ima pet sedišta. Po dužini i dometu mu je blizu Škoda Elroq, a po dometu i Kia EV3."
+  ]
  },
  "fiat-grande-panda": {
   "kwh": 44,
@@ -593,26 +656,44 @@
  },
  "zeekr-7x": {
   "kwh": "75 / 100",
-  "range_text": "482 / 627 km"
+  "range_text": "482 / 627 km",
+  "intro": [
+   "Zeekr 7X je porodični električni SUV dužine 4,79 m i širine 1,93 m. Nudi se sa baterijama od 75 i 100 kWh, za domet od 482 do 627 km po WLTP normi. Razlika od 145 km je velika, pa veća baterija ima smisla za česta duža putovanja, dok je manja sasvim dovoljna za gradsku i prigradsku upotrebu. Ima pet sedišta. U ponudi brenda stoji iznad kompaktnog modela X. Po veličini i dometu se poredi sa modelima Audi Q6 SUV e-tron i Porsche Macan 4."
+  ]
  },
  "zeekr-7gt": {
   "kwh": "75 / 100",
-  "range_text": "519 / 655 km"
+  "range_text": "519 / 655 km",
+  "intro": [
+   "Zeekr 7GT je niski karavan: dug je 4,82 m, a visok samo 1,46 m. Baterije su iste kao kod SUV-a 7X, od 75 i 100 kWh, ali niža karoserija donosi veći domet, od 519 do 655 km po WLTP normi. Ako vam viši položaj sedenja nije važan, ovo je efikasniji izbor u istoj marki. Ima pet sedišta. Ponuda električnih karavana je mala, pa su mu pravi rivali malobrojni: Audi A6 Avant e-tron, koji je duži i ima nešto veći domet, i Zeekr 001 iz iste kuće."
+  ]
  },
  "zeekr-x": {
   "kwh": "61 / 69",
-  "range_text": "405 / 415 km"
+  "range_text": "405 / 415 km",
+  "intro": [
+   "Zeekr X je najmanji model ovog brenda kod nas, kompaktni SUV dužine 4,43 m i visine 1,57 m. Baterije su od 61 i 69 kWh, a domet od 405 do 415 km po WLTP normi. Razlika u dometu je svega deset kilometara, pa veća baterija sama po sebi nije razlog za skuplju verziju; pitajte distributera po čemu se još razlikuju. Ima pet sedišta. Za domet iznad 500 km treba gledati druge modele ove dužine, na primer Škodu Elroq ili BYD Atto 3 Evo."
+  ]
  },
  "zeekr-001": {
   "kwh": "100",
-  "range_text": "585 / 620 km"
+  "range_text": "585 / 620 km",
+  "intro": [
+   "Zeekr 001 je najduži model ovog brenda u našem katalogu: 4,96 m, uz širinu od dva metra. Karoserija je između karavana i niskog SUV-a, visoka 1,56 m, sa pet sedišta. Baterija od 100 kWh daje domet od 585 do 620 km po WLTP normi, zavisno od verzije. Isti kapacitet u modelu 7GT daje malo više kilometara, jer je 7GT manji i niži. 001 zato biraju oni kojima je važniji prostor. Pre kupovine izmerite garažu, jer je ovo jedan od najširih automobila u ponudi."
+  ]
  },
  "gac-aion-ut": {
   "kwh": "60",
-  "range_text": "430 km"
+  "range_text": "430 km",
+  "intro": [
+   "GAC Aion UT je električni hečbek dužine 4,27 m, sa neuobičajeno velikom širinom za tu dužinu, 1,85 m. Baterija od 60 kWh daje domet do 430 km po WLTP normi. Nudi se sa jednom baterijom, pa je izbor verzije jednostavan. Ima pet sedišta. Po veličini je između gradskih automobila i kompaktnih SUV-ova, pa odgovara i onima kojima je auto od četiri metra mali. GAC je na našem tržištu nov, pa pre kupovine pitajte za servis i rok isporuke delova. U istoj klasi su Leapmotor B05 i Volkswagen ID.3 Neo."
+  ]
  },
  "gac-aion-v": {
   "kwh": "75",
-  "range_text": "510 km"
+  "range_text": "510 km",
+  "intro": [
+   "Drugi model GAC-a kod nas je Aion V, porodični električni SUV dužine 4,61 m i visine 1,69 m. Baterija od 75 kWh daje domet do 510 km po WLTP normi. Od modela Aion UT je duži 34 cm i prelazi osamdesetak kilometara više, pa je bolji izbor za porodicu koja putuje. Ima pet sedišta. Brend je kod nas nov, zato pre kupovine proverite gde je najbliži ovlašćeni servis. Po veličini i dometu mu je blizak BYD Atto 3 Evo, a malo je duži i od modela MGS5 EV."
+  ]
  }
 }

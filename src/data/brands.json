@@ -1319,6 +1319,16 @@
       "description_sr": "Kia je južnokorejski proizvođač automobila, deo grupe Hyundai Motor Group.",
       "models": [
         {
+          "name": "EV2",
+          "powertrain": "EV",
+          "body": "SUV",
+          "battery_kwh": [
+            42.2,
+            61
+          ],
+          "range_wltp_km": 453
+        },
+        {
           "name": "EV3",
           "powertrain": "EV",
           "body": "SUV",
@@ -1332,7 +1342,7 @@
           "name": "EV4",
           "powertrain": "EV",
           "body": "Hečbek",
-          "range_wltp_km": 729,
+          "range_wltp_km": 625,
           "battery_kwh": [
             58.3,
             81.4
@@ -1354,16 +1364,6 @@
           "body": "SUV",
           "range_wltp_km": 563,
           "battery_kwh": 99.8
-        },
-        {
-          "name": "EV2",
-          "powertrain": "EV",
-          "body": "SUV",
-          "battery_kwh": [
-            42.2,
-            61
-          ],
-          "range_wltp_km": 670
         }
       ],
       "social": {},

@@ -5,6 +5,7 @@ import { DOMAIN, SITE } from '../../config';
 import { card, crumbs, dealerSection, ldBreadcrumbs, ldFaq, logoSpan, picture, qaBlock, type Crumb, type QA } from '../../lib/html';
 import { ALL_IDS, CLS_WORD, DIMS, brands, citiesOf, kwhTxt, models, priceOf, rangeTxt } from '../../lib/site';
 import { E, inCities, joinSr, mm } from '../../lib/util';
+import { pairLinks, pairsOf } from '../../lib/pairs';
 
 export const getStaticPaths = () => ALL_IDS.map((id) => ({ params: { id } }));
 
@@ -115,6 +116,7 @@ const relHtml = rel.length ? rel.map((i) => card(i, pre)).join('')
       <dl class="specs-tbl"><Fragment set:html={specs.map(([k, v]) => `<div><dt>${k}</dt><dd${v ? '' : ' class=na'}>${E(v || 'Na upit')}</dd></div>`).join('')} /></dl>
       <p class="price-note">Domet je po WLTP normi, prema podacima proizvođača ili uvoznika. Opremu i tehničke podatke proverite kod distributera.</p>
       <p class="calc-link"><a href={`../kalkulator-troskova?model=${mid}`}>Koliko košta vožnja ovim modelom? Uporedite trošak struje i goriva <span class="arr">→</span></a></p>
+      <Fragment set:html={pairsOf(mid).length ? `<h3 class="cmp-h">Poređenja sa modelom ${E(m.full)}</h3>${pairLinks(pairsOf(mid), pre)}` : ''} />
     </div>
   </section>
 <Fragment set:html={dealerSection(m.b, `Kontaktirajte distributera za ${m.full}`)} />

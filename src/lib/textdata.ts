@@ -4,12 +4,13 @@ import { CATS } from './lists';
 import { ALL_IDS, DIMS, ORDER, brands, changedOf, citiesOf, kwhTxt, models, rangeTxt } from './site';
 import { joinSr, mm, pyjson, pluralBrands } from './util';
 import { blogFiles } from './blog';
+import { PAIRS, pairSlug, pairTitle } from './pairs';
 
 /** Every page address (without .html), the way the old build listed them: index first, then sorted. */
 export function pageList(): string[] {
   const pages = ['brendovi', 'distributeri', 'kalkulator-troskova', 'kontakt', 'modeli', 'najveci-domet', 'o-nama', 'politika-privatnosti',
     'punjaci', 'subvencije-elektricni-automobili', 'uporedi', ...(ADS_ENABLED ? ['oglasavanje'] : []), ...CATS.map((c) => c.path),
-    ...ORDER.map((s) => `brendovi/${s}`), ...ALL_IDS.map((i) => `modeli/${i}`),
+    ...ORDER.map((s) => `brendovi/${s}`), ...ALL_IDS.map((i) => `modeli/${i}`), ...PAIRS.map((p) => `uporedi/${pairSlug(p)}`),
     ...(blogFiles().length ? ['blog', ...blogFiles().map((b) => `blog/${b.slug}`)] : [])];
   return ['index', ...pages.map((p) => p + '.html').sort().map((p) => p.slice(0, -5))];
 }
@@ -35,6 +36,7 @@ export function llms(): string {
     '## Kompletni podaci', `- [llms-full.txt](${DOMAIN}/llms-full.txt): svi modeli sa dometom, baterijom, dimenzijama i gradovima distributera, na jednom mestu`,
     `- [modeli.json](${DOMAIN}/podaci/modeli.json): isti podaci u JSON formatu`, '', '## Brendovi'];
   lines.push(...ORDER.map((s) => `- [${brands[s].name}](${DOMAIN}/brendovi/${s}): ` + brands[s].models.map((i) => models[i].full).join(', ')));
+  lines.push('', '## Poređenja modela', ...PAIRS.map((p) => `- [${pairTitle(p)}](${DOMAIN}/uporedi/${pairSlug(p)})`));
   lines.push('', '## Modeli');
   lines.push(...ALL_IDS.map((i) => `- [${models[i].full}](${DOMAIN}/modeli/${i}): ${models[i].cls || 'električni automobil'}`
     + (models[i].r ? `, domet ${rangeTxt(models[i], true)} (WLTP)` : '') + (models[i].kwh ? `, baterija ${kwhTxt(models[i])}` : '')));

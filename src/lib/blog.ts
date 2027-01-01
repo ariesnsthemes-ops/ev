@@ -47,13 +47,13 @@ export function postImage(d: Post['data'], pre: string, cls: string, size: 'big'
 }
 
 /** Side-by-side table of 2-3 models from the catalogue data (same figures as the Uporedi page). */
-export function compareTable(ids: string[], pre: string): string {
+export function compareTable(ids: string[], pre: string, allVersions = false): string {
   const ms = ids.filter((i) => models[i]);
   const row = (label: string, f: (i: string) => string | null | undefined) => `<tr><th scope="row">${label}</th>${ms.map((i) => { const v = f(i); return `<td>${v ? E(String(v)) : '–'}</td>`; }).join('')}</tr>`;
   const d = (i: string) => DIMS[i] ?? ({} as any);
   return `<div class="b-cmp"><div class="tbl"><table><thead><tr><th></th>${ms.map((i) => `<th scope="col"><a href="${pre}modeli/${i}">${E(models[i].full)}</a></th>`).join('')}</tr></thead><tbody>`
     + row('Karoserija', (i) => models[i].cls)
-    + row('Domet (WLTP)', (i) => rangeTxt(models[i]))
+    + row('Domet (WLTP)', (i) => rangeTxt(models[i], allVersions))
     + row('Baterija', (i) => kwhTxt(models[i]))
     + row('Dužina', (i) => d(i).length_txt || mm(d(i).length_mm))
     + row('Širina', (i) => mm(d(i).width_mm))

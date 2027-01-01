@@ -1,0 +1,81 @@
+---
+/** Two models side by side on a page of their own (data/comparisons.json): table, differences, who each one suits, where to buy. */
+import Base from '../../layouts/Base.astro';
+import { SITE } from '../../config';
+import { compareTable } from '../../lib/blog';
+import { crumbs, ldBreadcrumbs, ldFaq, qaBlock, type Crumb, type QA } from '../../lib/html';
+import { PAIRS, pairDiffs, pairLinks, pairSlug, pairTitle, pairsOf, type Pair } from '../../lib/pairs';
+import { DIMS, brands, citiesOf, models, priceOf, rangeTxt } from '../../lib/site';
+import { E, inCities, mm } from '../../lib/util';
+
+export const getStaticPaths = () => PAIRS.map((p) => ({ params: { pair: pairSlug(p) }, props: { p } }));
+const { p } = Astro.props as { p: Pair };
+const pre = '../', A = models[p.a], B = models[p.b], name = pairTitle(p);
+const path = `uporedi/${pairSlug(p)}.html`;
+const crumb: Crumb[] = [['Početna', 'index.html'], ['Uporedi modele', 'uporedi.html'], [name, path]];
+const diffs = pairDiffs(p);
+const long = `${name}: poređenje dometa i baterije | ${SITE}`, mid = `${name}: poređenje | ${SITE}`;
+const title = [long, mid, `${name}: poređenje`].find((t) => t.length <= 65) ?? name;
+const more1 = (id: string) => (priceOf(id) ? 'Podaci, distributeri i okvirna cena' : 'Podaci i distributeri');
+const photo = (m: typeof A) => {
+  if (!m.photo) return '';
+  const big = `${pre}img/${m.photo}`, small = big.slice(0, -5) + '-640.webp';
+  return `<a class="pair-pic" href="${pre}modeli/${m.id}"><img src="${small}" srcset="${small} 640w, ${big} 1280w" sizes="(max-width: 700px) 46vw, 560px" alt="${E(m.full)}" decoding="async"><span>${E(m.full)}</span></a>`;
+};
+const buy = (m: typeof A) => {
+  const c = citiesOf(m.b);
+  return c.length ? `${m.full} prodaju ovlašćeni distributeri brenda ${brands[m.b].name} ${inCities(c)}.` : `Kontakte za ${m.full} potražite na stranici modela.`;
+};
+const qa: QA[] = [];
+if (A.r && B.r) {
+  const ab = A.r === B.r ? null : A.r > B.r ? [A, B] : [B, A];
+  qa.push([`Koji ima veći domet, ${name}?`, ab ? `${ab[0].full}, sa dometom do ${ab[0].r} km po WLTP normi. ${ab[1].full} ima domet do ${ab[1].r} km. Poređene su verzije sa najvećim dometom.` : `Oba modela imaju domet do ${A.r} km po WLTP normi.`]);
+}
+const la = DIMS[p.a]?.length_mm, lb = DIMS[p.b]?.length_mm;
+if (la && lb) qa.push([`Koji je duži, ${name}?`, la === lb ? `Oba su duga ${mm(la)}.` : `${la > lb ? A.full : B.full}. ${A.full} je dug ${mm(la)}, a ${B.full} ${mm(lb)}.`]);
+qa.push([`Gde mogu da kupim ${A.full} i ${B.full} u Srbiji?`, A.b === B.b ? buy(A).replace(A.full, `${A.full} i ${B.full}`) : `${buy(A)} ${buy(B)}`]);
+const more = [...new Set([...pairsOf(p.a), ...pairsOf(p.b)])].filter((x) => x !== p);
+const desc = `${A.full} i ${B.full} jedan pored drugog: domet ${rangeTxt(A)} i ${rangeTxt(B)}, baterija, dimenzije, sedišta i ko prodaje ova dva modela u Srbiji.`;
+---
+<Base path={path} title={title} desc={desc} ld={[ldBreadcrumbs(crumb), ldFaq(qa)]}>
+<main id="top">
+  <section class="phero" style="padding-bottom:32px">
+    <div class="wrap">
+      <Fragment set:html={crumbs(crumb, pre)} />
+      <h1>{name}: poređenje</h1>
+      <p class="answer">{p.lead}</p>
+      <div class="pair-pics"><Fragment set:html={photo(A) + photo(B)} /></div>
+    </div>
+  </section>
+  <section class="sec" style="padding-top:0">
+    <div class="wrap">
+      <h2 class="h2s">Podaci jedan pored drugog</h2>
+      <Fragment set:html={compareTable([p.a, p.b], pre, true)} />
+      <p class="price-note">Domet je po WLTP normi, a više vrednosti znači više verzija baterije. Podaci su sa zvaničnih sajtova proizvođača i uvoznika. Polje sa crticom znači da podatak nije objavljen.</p>
+    </div>
+  </section>
+  <section class="sec alt">
+    <div class="wrap">
+      <h2 class="h2s">Glavne razlike</h2>
+      <dl class="specs-tbl">{diffs.map(([k, v]) => <div><dt>{k}</dt><dd>{v}</dd></div>)}</dl>
+    </div>
+  </section>
+  <section class="sec">
+    <div class="wrap">
+      <h2 class="h2s">Koji model kome odgovara</h2>
+      <div class="pair-fit">
+        <div><h3>{A.full}</h3><p>Izaberite ga ako {p.pa}</p><a href={`${pre}modeli/${p.a}`}>{more1(p.a)} <span class="arr">→</span></a></div>
+        <div><h3>{B.full}</h3><p>Izaberite ga ako {p.pb}</p><a href={`${pre}modeli/${p.b}`}>{more1(p.b)} <span class="arr">→</span></a></div>
+      </div>
+      <p class="price-note">Opremu, garanciju i rok isporuke proverite kod ovlašćenog distributera pre odluke.</p>
+    </div>
+  </section>
+  <section class="sec alt">
+    <div class="wrap">
+      <h2 class="h2s">Česta pitanja</h2>
+      <Fragment set:html={qaBlock(qa)} />
+    </div>
+  </section>
+  {more.length > 0 && <section class="sec"><div class="wrap"><h2 class="h2s">Povezana poređenja</h2><Fragment set:html={pairLinks(more, pre)} /></div></section>}
+</main>
+</Base>
